@@ -1,0 +1,1242 @@
+{
+  "id": "g11-u09",
+  "grade": 11,
+  "unitNumber": 9,
+  "title": "SOCIAL ISSUES",
+  "schoolInfo": "SỞ GD&ĐT THANH HÓA • TRƯỜNG THPT HÀM RỒNG • TỔ TIẾNG ANH",
+  "academicYear": "2026 – 2027",
+  "grammarTopic": "LINKING WORDS AND PHRASES",
+  "audioFile": "audio/grade11/Unit_9_Social_Issues_Listening_Complete.mp3",
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "alcohol",
+        "pos": "n",
+        "ipa": "/ˈælkəhɒl/",
+        "meaning": "đồ uống có cồn"
+      },
+      {
+        "word": "offensive",
+        "pos": "adj",
+        "ipa": "/əˈfensɪv/",
+        "meaning": "gây xúc phạm"
+      },
+      {
+        "word": "anxiety",
+        "pos": "n",
+        "ipa": "/æŋˈzaɪəti/",
+        "meaning": "sự lo âu, lo lắng"
+      },
+      {
+        "word": "overpopulation",
+        "pos": "n",
+        "ipa": "/ˌəʊvəˌpɒpjuˈleɪʃn/",
+        "meaning": "sự bùng nổ dân số"
+      },
+      {
+        "word": "body shaming",
+        "pos": "n",
+        "ipa": "/ˈbɒdi ʃeɪmɪŋ/",
+        "meaning": "miệt thị ngoại hình"
+      },
+      {
+        "word": "peer pressure",
+        "pos": "n",
+        "ipa": "/ˈpɪə preʃə(r)/",
+        "meaning": "áp lực đồng trang lứa"
+      },
+      {
+        "word": "bullying",
+        "pos": "n",
+        "ipa": "/ˈbʊliɪŋ/",
+        "meaning": "bắt nạt"
+      },
+      {
+        "word": "poverty",
+        "pos": "n",
+        "ipa": "/ˈpɒvəti/",
+        "meaning": "sự nghèo đói"
+      },
+      {
+        "word": "campaign",
+        "pos": "n",
+        "ipa": "/kæmˈpeɪn/",
+        "meaning": "chiến dịch"
+      },
+      {
+        "word": "self-confidence",
+        "pos": "n",
+        "ipa": "/ˌself ˈkɒnfɪdəns/",
+        "meaning": "sự tự tin"
+      },
+      {
+        "word": "crime",
+        "pos": "n",
+        "ipa": "/kraɪm/",
+        "meaning": "tội phạm"
+      },
+      {
+        "word": "skip",
+        "pos": "v",
+        "ipa": "/skɪp/",
+        "meaning": "trốn (học), bỏ qua"
+      },
+      {
+        "word": "cyberbullying",
+        "pos": "n",
+        "ipa": "/ˈsaɪbəbʊliɪŋ/",
+        "meaning": "bắt nạt qua mạng"
+      },
+      {
+        "word": "struggle",
+        "pos": "v/n",
+        "ipa": "/ˈstrʌɡl/",
+        "meaning": "vật lộn; khó khăn"
+      },
+      {
+        "word": "depression",
+        "pos": "n",
+        "ipa": "/dɪˈpreʃn/",
+        "meaning": "chứng trầm cảm"
+      },
+      {
+        "word": "sympathy",
+        "pos": "n",
+        "ipa": "/ˈsɪmpəθi/",
+        "meaning": "sự đồng cảm"
+      },
+      {
+        "word": "frighten",
+        "pos": "v",
+        "ipa": "/ˈfraɪtn/",
+        "meaning": "làm hoảng sợ"
+      },
+      {
+        "word": "victim",
+        "pos": "n",
+        "ipa": "/ˈvɪktɪm/",
+        "meaning": "nạn nhân"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "word": "fit in",
+        "pos": "phr v",
+        "ipa": "/fɪt ɪn/",
+        "meaning": "hòa nhập"
+      },
+      {
+        "word": "give in",
+        "pos": "phr v",
+        "ipa": "/ɡɪv ɪn/",
+        "meaning": "nhượng bộ, đầu hàng"
+      },
+      {
+        "word": "hang out",
+        "pos": "phr v",
+        "ipa": "/hæŋ aʊt/",
+        "meaning": "đi chơi, tụ tập"
+      },
+      {
+        "word": "look down on",
+        "pos": "phr v",
+        "ipa": "/lʊk daʊn ɒn/",
+        "meaning": "coi thường"
+      },
+      {
+        "word": "speak out",
+        "pos": "phr v",
+        "ipa": "/spiːk aʊt/",
+        "meaning": "lên tiếng phản đối"
+      },
+      {
+        "word": "stand up to",
+        "pos": "phr v",
+        "ipa": "/stænd ʌp tuː/",
+        "meaning": "đứng lên chống lại"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "word": "against the law",
+        "pos": "phr",
+        "ipa": "/əˈɡenst ðə lɔː/",
+        "meaning": "vi phạm pháp luật"
+      },
+      {
+        "word": "at risk of",
+        "pos": "phr",
+        "ipa": "/æt rɪsk əv/",
+        "meaning": "có nguy cơ bị"
+      },
+      {
+        "word": "in need of",
+        "pos": "phr",
+        "ipa": "/ɪn niːd əv/",
+        "meaning": "đang cần"
+      },
+      {
+        "word": "on purpose",
+        "pos": "phr",
+        "ipa": "/ɒn ˈpɜːpəs/",
+        "meaning": "cố ý, có chủ đích"
+      },
+      {
+        "word": "under the influence",
+        "pos": "phr",
+        "ipa": "/ˈʌndə ði ˈɪnfluəns/",
+        "meaning": "dưới sự ảnh hưởng"
+      },
+      {
+        "word": "with sympathy",
+        "pos": "phr",
+        "ipa": "/wɪð ˈsɪmpəθi/",
+        "meaning": "với sự cảm thông"
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "anxious",
+        "rootPos": "adj",
+        "rootRaw": "anxious (adj)",
+        "derivatives": [
+          {
+            "word": "anxiety",
+            "pos": "n",
+            "ipa": "/æŋˈzaɪəti/",
+            "raw": "anxiety (n) /æŋˈzaɪəti/"
+          },
+          {
+            "word": "anxiously",
+            "pos": "adv",
+            "ipa": "",
+            "raw": "anxiously (adv)"
+          }
+        ],
+        "pattern": "raise awareness of (sth): nâng cao nhận thức về"
+      },
+      {
+        "root": "bully",
+        "rootPos": "v/n",
+        "rootRaw": "bully (v/n)",
+        "derivatives": [
+          {
+            "word": "bullying",
+            "pos": "n",
+            "ipa": "/ˈbʊliɪŋ/",
+            "raw": "bullying (n) /ˈbʊliɪŋ/"
+          },
+          {
+            "word": "cyberbullying",
+            "pos": "n",
+            "ipa": "",
+            "raw": "cyberbullying (n)"
+          }
+        ],
+        "pattern": "suffer from (depression): chịu đựng"
+      },
+      {
+        "root": "depress",
+        "rootPos": "v",
+        "rootRaw": "depress (v)",
+        "derivatives": [
+          {
+            "word": "depression",
+            "pos": "n",
+            "ipa": "/dɪˈpreʃn/",
+            "raw": "depression (n) /dɪˈpreʃn/"
+          },
+          {
+            "word": "depressed",
+            "pos": "adj",
+            "ipa": "",
+            "raw": "depressed (adj)"
+          }
+        ],
+        "pattern": "make fun of (sb): chế giễu ai"
+      },
+      {
+        "root": "offend",
+        "rootPos": "v",
+        "rootRaw": "offend (v)",
+        "derivatives": [
+          {
+            "word": "offensive",
+            "pos": "adj",
+            "ipa": "/əˈfensɪv/",
+            "raw": "offensive (adj) /əˈfensɪv/"
+          },
+          {
+            "word": "offence",
+            "pos": "n",
+            "ipa": "",
+            "raw": "offence (n)"
+          }
+        ],
+        "pattern": "draw attention to (sth): thu hút sự chú ý tới"
+      },
+      {
+        "root": "poor",
+        "rootPos": "adj",
+        "rootRaw": "poor (adj)",
+        "derivatives": [
+          {
+            "word": "poverty",
+            "pos": "n",
+            "ipa": "/ˈpɒvəti/",
+            "raw": "poverty (n) /ˈpɒvəti/"
+          }
+        ],
+        "pattern": "deal with (peer pressure): đối phó với"
+      },
+      {
+        "root": "sympathize",
+        "rootPos": "v",
+        "rootRaw": "sympathize (v)",
+        "derivatives": [
+          {
+            "word": "sympathy",
+            "pos": "n",
+            "ipa": "/ˈsɪmpəθi/",
+            "raw": "sympathy (n) /ˈsɪmpəθi/"
+          },
+          {
+            "word": "sympathetic",
+            "pos": "adj",
+            "ipa": "",
+            "raw": "sympathetic (adj)"
+          }
+        ],
+        "pattern": "hesitate to (do sth): ngần ngại làm gì"
+      },
+      {
+        "root": "violate",
+        "rootPos": "v",
+        "rootRaw": "violate (v)",
+        "derivatives": [
+          {
+            "word": "violence",
+            "pos": "n",
+            "ipa": "/ˈvaɪələns/",
+            "raw": "violence (n) /ˈvaɪələns/"
+          },
+          {
+            "word": "violent",
+            "pos": "adj",
+            "ipa": "",
+            "raw": "violent (adj)"
+          }
+        ],
+        "pattern": "approve of (sth): tán thành"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "ex-a",
+        "letter": "A",
+        "title": "Complete using the words in the box: cyberbullying, campaign, peer pressure, anxiety, victim, offensive",
+        "type": "fill",
+        "wordBank": [
+          "cyberbullying",
+          "campaign",
+          "peer pressure",
+          "anxiety",
+          "victim",
+          "offensive"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Schools should launch an anti-bullying ____________ to teach students kindness online and offline.",
+            "cue": "",
+            "answer": "campaign"
+          },
+          {
+            "number": 2,
+            "promptHtml": "Posting cruel comments about a classmate&#x27;s photo is a form of ____________.",
+            "cue": "",
+            "answer": "cyberbullying"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Positive ____________ can encourage teenagers to study harder and join sports clubs.",
+            "cue": "",
+            "answer": "peer pressure"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Constant comparison on social media often increases ____________ among high school students.",
+            "cue": "",
+            "answer": "anxiety"
+          },
+          {
+            "number": 5,
+            "promptHtml": "Never blame the ____________ of bullying; instead, report the harmful behaviour to a teacher.",
+            "cue": "",
+            "answer": "victim"
+          }
+        ]
+      },
+      {
+        "id": "ex-b",
+        "letter": "B",
+        "title": "Complete using the correct form of the phrasal verbs: fit in, give in, look down on, speak out, stand up to",
+        "type": "fill",
+        "wordBank": [
+          "fit in",
+          "give in",
+          "look down on",
+          "speak out",
+          "stand up to"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Students should ____________ against body shaming instead of staying silent.",
+            "cue": "",
+            "answer": "speak out"
+          },
+          {
+            "number": 2,
+            "promptHtml": "Do not ____________ to pressure from friends if they ask you to skip class.",
+            "cue": "",
+            "answer": "give in"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Many teenagers buy expensive brands just because they want to ____________ with their group.",
+            "cue": "",
+            "answer": "fit in"
+          },
+          {
+            "number": 4,
+            "promptHtml": "It is wrong to ____________ classmates who come from poorer families.",
+            "cue": "",
+            "answer": "look down on"
+          },
+          {
+            "number": 5,
+            "promptHtml": "When friends support one another, it is easier to ____________ bullies safely.",
+            "cue": "",
+            "answer": "stand up to"
+          }
+        ]
+      },
+      {
+        "id": "ex-c",
+        "letter": "C",
+        "title": "Complete using the prepositional phrases: against the law, at risk of, in need of, on purpose, under the influence",
+        "type": "fill",
+        "wordBank": [
+          "against the law",
+          "at risk of",
+          "in need of",
+          "on purpose",
+          "under the influence"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Spreading false rumours to hurt someone online was done ____________, not by accident.",
+            "cue": "",
+            "answer": "on purpose"
+          },
+          {
+            "number": 2,
+            "promptHtml": "Selling alcohol or tobacco to anyone under 18 is strictly ____________ in Viet Nam.",
+            "cue": "",
+            "answer": "against the law"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Teenagers who spend over five hours gaming at night are ____________ poor mental health.",
+            "cue": "",
+            "answer": "at risk of"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Students struggling with stress are often ____________ a trusted adult who will listen.",
+            "cue": "",
+            "answer": "in need of"
+          },
+          {
+            "number": 5,
+            "promptHtml": "Driving ____________ of alcohol puts both the driver and pedestrians in serious danger.",
+            "cue": "",
+            "answer": "under the influence"
+          }
+        ]
+      },
+      {
+        "id": "ex-d",
+        "letter": "D",
+        "title": "Write the correct form of the word in brackets.",
+        "type": "fill",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Untreated ____________ can affect a teenager&#x27;s sleep, appetite, and school grades. (DEPRESS)",
+            "cue": "DEPRESS",
+            "answer": "depression"
+          },
+          {
+            "number": 2,
+            "promptHtml": "Community libraries help reduce educational gaps caused by ____________. (POOR)",
+            "cue": "POOR",
+            "answer": "poverty"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Online platforms must remove ____________ messages that target young users. (OFFEND)",
+            "cue": "OFFEND",
+            "answer": "offensive"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Listening with ____________ makes bullied students feel supported rather than alone. (SYMPATHIZE)",
+            "cue": "SYMPATHIZE",
+            "answer": "sympathy"
+          },
+          {
+            "number": 5,
+            "promptHtml": "Raising awareness helps prevent school ____________ before conflicts get worse. (VIOLENT)",
+            "cue": "VIOLENT",
+            "answer": "violence"
+          }
+        ]
+      },
+      {
+        "id": "ex-e",
+        "letter": "E",
+        "title": "Fill in each blank with ONE suitable preposition.",
+        "type": "fill",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Our youth union organized a poster contest to raise awareness _____ cyberbullying.",
+            "cue": "",
+            "answer": "of"
+          },
+          {
+            "number": 2,
+            "promptHtml": "It is unkind to make fun _____ someone&#x27;s accent or appearance.",
+            "cue": "",
+            "answer": "of"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Never hesitate _____ ask your school counsellor for help when you feel overwhelmed.",
+            "cue": "",
+            "answer": "to"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Good parents do not approve _____ teenagers staying out past midnight on school nights.",
+            "cue": "",
+            "answer": "of"
+          },
+          {
+            "number": 5,
+            "promptHtml": "Many adolescents suffer _____ exam stress during Grade 11 and Grade 12.",
+            "cue": "",
+            "answer": "from"
+          }
+        ]
+      }
+    ]
+  },
+  "grammar": {
+    "topic": "LINKING WORDS AND PHRASES",
+    "referenceNotes": [],
+    "referenceTable": {
+      "headers": [
+        "Function / Chức năng",
+        "Linking Words & Phrases",
+        "Example"
+      ],
+      "rows": [
+        [
+          "Addition (Bổ sung ý)",
+          "besides, moreover, in addition, furthermore (+ clause); besides / in addition to (+ N/V-ing)",
+          "Cyberbullying hurts grades; moreover, it causes anxiety."
+        ],
+        [
+          "Contrast (Tương phản)",
+          "however, nevertheless (+ clause); although / though (+ S+V); despite / in spite of (+ N/V-ing)",
+          "Although peer pressure is strong, Minh stayed true to his values."
+        ],
+        [
+          "Reason (Nguyên nhân)",
+          "because / since / as (+ S+V); because of / due to (+ N/V-ing)",
+          "Because of online rumours, Lan felt afraid to go to school."
+        ],
+        [
+          "Result (Kết quả)",
+          "therefore, as a result, consequently, so (+ clause)",
+          "Our school banned hate speech; therefore, students feel safer."
+        ]
+      ]
+    },
+    "exercises": [
+      {
+        "id": "ex-a",
+        "letter": "A",
+        "title": "Complete the sentences with because, because of, although, despite, or therefore.",
+        "type": "fill",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "______________ heavy peer pressure, Nam refused to skip his afternoon chemistry class.",
+            "cue": "",
+            "answer": "Despite"
+          },
+          {
+            "number": 2,
+            "promptHtml": "Many teens hide cyberbullying ______________ they fear their parents might take away their phones.",
+            "cue": "",
+            "answer": "because"
+          },
+          {
+            "number": 3,
+            "promptHtml": "______________ the anti-bullying workshop was short, it gave students practical advice.",
+            "cue": "",
+            "answer": "Although"
+          },
+          {
+            "number": 4,
+            "promptHtml": "The campaign reached thousands of students; ______________, fewer offensive posts appeared.",
+            "cue": "",
+            "answer": "therefore"
+          },
+          {
+            "number": 5,
+            "promptHtml": "______________ rising living costs, several families needed extra scholarship support.",
+            "cue": "",
+            "answer": "Because of"
+          }
+        ]
+      },
+      {
+        "id": "ex-b",
+        "letter": "B",
+        "title": "Choose the correct option (A, B, C, or D) to complete each sentence.",
+        "type": "mcq",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Social media helps teens stay connected; ______, excessive scrolling can harm sleep.",
+            "options": {
+              "A": "however",
+              "B": "therefore",
+              "C": "moreover",
+              "D": "because"
+            },
+            "answer": "A"
+          },
+          {
+            "number": 2,
+            "promptHtml": "______ of the strict school rules, some students still brought energy drinks to class.",
+            "options": {
+              "A": "Although",
+              "B": "In spite",
+              "C": "Despite",
+              "D": "Because"
+            },
+            "answer": "B"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Volunteering builds empathy. ______, it allows young people to make positive friends.",
+            "options": {
+              "A": "However",
+              "B": "As a result",
+              "C": "In addition",
+              "D": "Despite"
+            },
+            "answer": "C"
+          },
+          {
+            "number": 4,
+            "promptHtml": "______ Hoa spoke out bravely, the teacher stopped the teasing immediately.",
+            "options": {
+              "A": "Because of",
+              "B": "Since",
+              "C": "In spite of",
+              "D": "However"
+            },
+            "answer": "B"
+          },
+          {
+            "number": 5,
+            "promptHtml": "He felt lonely at his new school; ______, he joined the music club to meet peers.",
+            "options": {
+              "A": "although",
+              "B": "due to",
+              "C": "besides",
+              "D": "consequently"
+            },
+            "answer": "D"
+          }
+        ]
+      },
+      {
+        "id": "ex-c",
+        "letter": "C",
+        "title": "Find and correct ONE mistake in each sentence.",
+        "type": "mistake",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Despite she felt nervous, Mai reported the threatening message to her teacher.",
+            "answer": "Despite -> Although"
+          },
+          {
+            "number": 2,
+            "promptHtml": "Because the heavy rain, the outdoor anti-smoking campaign was moved into the hall.",
+            "answer": "Because -> Because of"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Cyberbullying is harmful; however, schools must teach digital kindness.",
+            "answer": "however -> therefore"
+          },
+          {
+            "number": 4,
+            "promptHtml": "In addition to raise awareness, our club also designed support posters.",
+            "answer": "raise -> raising"
+          },
+          {
+            "number": 5,
+            "promptHtml": "Although the programme&#x27;s success, more counsellors are still needed in rural schools.",
+            "answer": "Although -> Despite"
+          }
+        ]
+      },
+      {
+        "id": "ex-d",
+        "letter": "D",
+        "title": "Rewrite or combine the sentences using the words in brackets. (10 sentences)",
+        "type": "rewrite",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Peer pressure was strong. Minh refused to try vaping. (ALTHOUGH)",
+            "starter": "",
+            "answer": "Although peer pressure was strong, Minh refused to try vaping."
+          },
+          {
+            "number": 2,
+            "promptHtml": "They faced financial difficulties. They still donated books to rural children. (DESPITE)",
+            "starter": "",
+            "answer": "Despite facing financial difficulties, they still donated books to rural children."
+          },
+          {
+            "number": 3,
+            "promptHtml": "She received supportive messages from friends. She felt much more confident. (BECAUSE OF)",
+            "starter": "",
+            "answer": "Because of receiving supportive messages from friends, she felt much more confident."
+          },
+          {
+            "number": 4,
+            "promptHtml": "Cyberbullying leaves a digital footprint. Teachers can collect evidence to stop it. (THEREFORE)",
+            "starter": "",
+            "answer": "Cyberbullying leaves a digital footprint; therefore, teachers can collect evidence to stop it."
+          },
+          {
+            "number": 5,
+            "promptHtml": "Volunteering helps poor communities. It also improves students&#x27; teamwork skills. (BESIDES)",
+            "starter": "",
+            "answer": "Besides helping poor communities, volunteering also improves students' teamwork skills."
+          },
+          {
+            "number": 6,
+            "promptHtml": "Although social media connects friends, it can create unrealistic beauty standards. (HOWEVER)",
+            "starter": "",
+            "answer": "Social media connects friends; however, it can create unrealistic beauty standards."
+          },
+          {
+            "number": 7,
+            "promptHtml": "Because the school set up a helpline, students could report bullying anonymously. (AS A RESULT)",
+            "starter": "",
+            "answer": "The school set up a helpline; as a result, students could report bullying anonymously."
+          },
+          {
+            "number": 8,
+            "promptHtml": "In spite of his shyness, Tuan spoke out against teasing in his class. (ALTHOUGH)",
+            "starter": "",
+            "answer": "Although he was shy, Tuan spoke out against teasing in his class."
+          },
+          {
+            "number": 9,
+            "promptHtml": "Regular exercise reduces anxiety. It also improves concentration in class. (MOREOVER)",
+            "starter": "",
+            "answer": "Regular exercise reduces anxiety; moreover, it improves concentration in class."
+          },
+          {
+            "number": 10,
+            "promptHtml": "Many teens feel tired at school because they browse social media late at night. (DUE TO)",
+            "starter": "",
+            "answer": "Many teens feel tired at school due to browsing social media late at night."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "audioFile": "audio/grade11/Unit_9_Social_Issues_Listening_Complete.mp3",
+    "instructions": [
+      "Do NOT open or begin answering the listening tasks until you are told to do so.",
+      "Answer ALL questions (1–15) while you are listening; you will hear each recording ONCE only.",
+      "Before each section, you will be given time to read the questions and check your answers afterwards.",
+      "Write your answers clearly in the spaces provided on this question paper. Spelling counts for completion tasks."
+    ],
+    "section1": {
+      "title": "Section 1 • Questions 1–5",
+      "prompt": "Complete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "items": [
+        {
+          "text": "1. Campaign name: Safe ____________ Week",
+          "questionNumber": 1,
+          "answer": "Internet"
+        },
+        {
+          "text": "2. Target audience: Grades 10 to ____________",
+          "questionNumber": 2,
+          "answer": "12"
+        },
+        {
+          "text": "3. Main activity: Students design anti-bullying ____________",
+          "questionNumber": 3,
+          "answer": "posters"
+        },
+        {
+          "text": "4. Guest speaker: A child ____________ from the city hospital",
+          "questionNumber": 4,
+          "answer": "psychologist"
+        },
+        {
+          "text": "5. Anonymous help box location: Near the school ____________",
+          "questionNumber": 5,
+          "answer": "library"
+        }
+      ]
+    },
+    "section2": {
+      "title": "Section 2 • Questions 6–10",
+      "prompt": "Listen to a youth mentor discussing peer pressure and choose the correct letter, A, B, or C.",
+      "questions": [
+        {
+          "number": 6,
+          "question": "What does the mentor say about peer pressure?",
+          "options": {
+            "A": "It is always negative for teenagers.",
+            "B": "It can also encourage good habits.",
+            "C": "It only happens on social media."
+          },
+          "answer": "B"
+        },
+        {
+          "number": 7,
+          "question": "How should a student respond when pressured to do something unsafe?",
+          "options": {
+            "A": "Say 'no' firmly and change the topic",
+            "B": "Argue loudly in front of everyone",
+            "C": "Pretend to agree and leave later"
+          },
+          "answer": "A"
+        },
+        {
+          "number": 8,
+          "question": "Why is having one supportive friend helpful?",
+          "options": {
+            "A": "They can do your homework for you.",
+            "B": "They make it easier to resist a crowd.",
+            "C": "They will report you to the principal."
+          },
+          "answer": "B"
+        },
+        {
+          "number": 9,
+          "question": "What activity does the mentor recommend for building real confidence?",
+          "options": {
+            "A": "Buying trendy clothes",
+            "B": "Joining sports or volunteer clubs",
+            "C": "Posting daily selfies online"
+          },
+          "answer": "B"
+        },
+        {
+          "number": 10,
+          "question": "When is the mentor's open advice session held?",
+          "options": {
+            "A": "Every Tuesday afternoon",
+            "B": "Every Friday morning",
+            "C": "Every Sunday evening"
+          },
+          "answer": "A"
+        }
+      ]
+    },
+    "section3": {
+      "title": "Section 3 • Questions 11–15",
+      "prompt": "Complete the summary below. Write ONE WORD ONLY for each answer.",
+      "summary": "Two students, Linh and Ben, are planning a school survey on social media habits. Linh notices that many peers feel stressed after seeing edited (11) ____________ online. Ben suggests asking students how many (12) ____________ they spend scrolling each evening. They agree to keep the questionnaire completely (13) ____________ so classmates will answer honestly. Next week, they will share the results during the Monday (14) ____________ and invite the school (15) ____________ to suggest healthy screen limits.",
+      "answers": {
+        "11": "photos",
+        "12": "hours",
+        "13": "anonymous",
+        "14": "assembly",
+        "15": "counsellor"
+      }
+    },
+    "tapescripts": {
+      "section1": {
+        "narrator": "Narrator: You will hear a teacher and a student leader discussing a school anti-bullying campaign. First, you have 30 seconds to look at questions 1 to 5.",
+        "dialogue": [
+          {
+            "speaker": "Teacher",
+            "text": "Let's finalize Safe Internet Week for all students from Grades 10 to 12."
+          },
+          {
+            "speaker": "Student",
+            "text": "Great! Classes will design anti-bullying posters for the hallways."
+          },
+          {
+            "speaker": "Teacher",
+            "text": "Yes, and a child psychologist from the city hospital will give a talk on Thursday. We'll also place an anonymous help box near the school library."
+          }
+        ]
+      },
+      "section2": {
+        "narrator": "Narrator: You will hear a youth mentor discussing peer pressure. First, you have 30 seconds to look at questions 6 to 10.",
+        "dialogue": [
+          {
+            "speaker": "Mentor",
+            "text": "Peer pressure isn't always negative; good friends can inspire healthy study and exercise habits. However, if peers push you to do something unsafe, say 'no' firmly and change the topic. Having even one supportive friend makes it much easier to resist a crowd. Joining sports or volunteer clubs also builds genuine confidence. My open advice session runs every Tuesday afternoon."
+          }
+        ]
+      },
+      "section3": {
+        "narrator": "Narrator: You will hear two students, Linh and Ben, planning a school survey. First, you have 30 seconds to look at questions 11 to 15.",
+        "dialogue": [
+          {
+            "speaker": "Linh",
+            "text": "Many classmates feel stressed after seeing edited photos online."
+          },
+          {
+            "speaker": "Ben",
+            "text": "Let's ask how many hours they spend scrolling each evening. We'll make the survey anonymous so everyone answers honestly."
+          },
+          {
+            "speaker": "Linh",
+            "text": "Good plan! We can share the results at Monday assembly and ask the school counsellor to suggest healthy screen limits."
+          }
+        ]
+      }
+    }
+  },
+  "reading": {
+    "passages": [
+      {
+        "number": 1,
+        "instruction": "Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions from 1 to 8.",
+        "title": "PROTECTING ADOLESCENTS FROM BULLYING AND VIOLENCE",
+        "paragraphsHtml": [
+          "Adolescence is a critical stage of physical, emotional, and social development, yet many young people face serious social challenges at school and in their communities. According to the World Health Organization (WHO), almost one-third of young teenagers aged 11 to 17 worldwide have experienced bullying, with boys slightly more at risk of school bullying than girls.",
+          "Preventing violence among adolescents requires coordinated action across schools, families, and public services. <u class=\"u-hl\">Life-skills programmes are essential because they teach young people how to manage anger, communicate respectfully, and resolve conflicts peacefully.</u> When schools combine clear anti-bullying policies with supportive counselling, students feel safer and more willing to report harmful behaviour before it escalates.",
+          "Alongside violence prevention, WHO highlights the need to protect teenagers&#x27; daily health habits. Encouraging regular physical activity, sufficient sleep, and limited screen time helps reduce anxiety and improve emotional resilience. Restricting the sale and marketing of alcohol, tobacco, and overly sugary products to minors also shields adolescents from unhealthy peer pressures."
+        ],
+        "source": "(Adapted from World Health Organization (WHO), \"Six actions to improve adolescent health\", who.int, 2024)",
+        "questions": [
+          {
+            "number": 1,
+            "questionHtml": "Which of the following is NOT mentioned in paragraph 3 as a habit that supports adolescent mental health?",
+            "options": {
+              "A": "Regular physical activity",
+              "B": "Sufficient sleep",
+              "C": "Limited screen time",
+              "D": "Studying late at night"
+            },
+            "answer": "D"
+          },
+          {
+            "number": 2,
+            "questionHtml": "The word <strong>&quot;they&quot;</strong> in paragraph 2 refers to _________.",
+            "options": {
+              "A": "schools",
+              "B": "life-skills programmes",
+              "C": "policies",
+              "D": "conflicts"
+            },
+            "answer": "B"
+          },
+          {
+            "number": 3,
+            "questionHtml": "The word <strong>&quot;escalates&quot;</strong> in paragraph 2 is closest in meaning to _________.",
+            "options": {
+              "A": "worsens",
+              "B": "disappears",
+              "C": "improves",
+              "D": "slows"
+            },
+            "answer": "A"
+          },
+          {
+            "number": 4,
+            "questionHtml": "The word <strong>&quot;supportive&quot;</strong> in paragraph 2 is OPPOSITE in meaning to _________.",
+            "options": {
+              "A": "helpful",
+              "B": "caring",
+              "C": "hostile",
+              "D": "gentle"
+            },
+            "answer": "C"
+          },
+          {
+            "number": 5,
+            "questionHtml": "Which of the following best paraphrases the underlined sentence in paragraph 2?",
+            "options": {
+              "A": "Life-skills education is vital for helping teenagers control anger and settle disputes calmly.",
+              "B": "Teenagers should solve every school conflict without talking to adults.",
+              "C": "Only university students need training in respectful communication.",
+              "D": "Managing anger makes it harder for students to make friends at school."
+            },
+            "answer": "A"
+          },
+          {
+            "number": 6,
+            "questionHtml": "According to paragraph 1, what proportion of teenagers aged 11–17 worldwide have experienced bullying?",
+            "options": {
+              "A": "Nearly one-third",
+              "B": "Exactly half",
+              "C": "Over eighty percent",
+              "D": "Less than five percent"
+            },
+            "answer": "A"
+          },
+          {
+            "number": 7,
+            "questionHtml": "Which of the following is TRUE according to the passage?",
+            "options": {
+              "A": "Boys are slightly more at risk of school bullying than girls.",
+              "B": "Clear anti-bullying policies discourage students from reporting problems.",
+              "C": "Marketing alcohol to teenagers reduces unhealthy peer pressure.",
+              "D": "Families play no role in preventing adolescent violence."
+            },
+            "answer": "A"
+          },
+          {
+            "number": 8,
+            "questionHtml": "In which paragraph does the writer mention restricting the sale of alcohol and tobacco to minors?",
+            "options": {
+              "A": "Paragraph 1",
+              "B": "Paragraph 2",
+              "C": "Paragraph 3",
+              "D": "None of them"
+            },
+            "answer": "C"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "instruction": "Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions from 9 to 18.",
+        "title": "SOCIAL MEDIA, CYBERBULLYING, AND TEEN MENTAL HEALTH",
+        "paragraphsHtml": [
+          "In moderation, social media allows teenagers to stay in touch with classmates, friends, and relatives, strengthening offline relationships. [I] However, problems arise when online interaction replaces face-to-face communication or when teens spend hours passively scrolling through other people&#x27;s posts. [II] Rather than encouraging genuine conversation, the &quot;like&quot; button can turn into a public ranking system that leaves adolescents feeling judged and excluded. [III] For teenagers who are already sensitive about their appearance or popularity, this constant comparison can quickly trigger self-doubt. [IV]",
+          "Social media can also magnify cyberbullying—repeated harmful behaviour using digital devices. Bullies can spread rumours, post embarrassing photos, or send threatening messages with a single tap. Although the abuse happens on a screen, its consequences are deeply real. Research cited by UNICEF shows that victims of cyberbullying are more likely to skip school, experience declining grades, and suffer from low self-esteem or health problems.",
+          "Fortunately, digital platforms also leave a record that can help stop the abuse. <u class=\"u-hl\">Saving screenshots and reporting hurtful accounts provides concrete evidence for parents, teachers, and platform moderators to take action.</u> Unlike face-to-face teasing, cyberbullying leaves a digital footprint that makes perpetrators easier to trace when victims speak out.",
+          "Building healthy digital habits is essential to protecting teen mental well-being. Experts advise turning off non-essential notifications during study and sleep, unfollowing accounts that trigger anxiety, and talking openly with trusted adults whenever online interactions turn hurtful. With awareness and mutual support, young people can enjoy technology safely without sacrificing their self-confidence."
+        ],
+        "source": "(Adapted from UNICEF Viet Nam, \"Is social media bad for teens' mental health?\" & \"Cyberbullying: What is it and how to stop it\", unicef.org)",
+        "questions": [
+          {
+            "number": 9,
+            "questionHtml": "Where in paragraph 1 does the following sentence best fit? <em>&quot;As a result, many teens begin measuring their personal worth by how many reactions their photos receive.&quot;</em>",
+            "options": {
+              "A": "[I]",
+              "B": "[II]",
+              "C": "[III]",
+              "D": "[IV]"
+            },
+            "answer": "C"
+          },
+          {
+            "number": 10,
+            "questionHtml": "The word <strong>&quot;genuine&quot;</strong> in paragraph 1 is OPPOSITE in meaning to _________.",
+            "options": {
+              "A": "sincere",
+              "B": "fake",
+              "C": "honest",
+              "D": "warm"
+            },
+            "answer": "B"
+          },
+          {
+            "number": 11,
+            "questionHtml": "The word <strong>&quot;its&quot;</strong> in paragraph 2 refers to _________.",
+            "options": {
+              "A": "a screen's",
+              "B": "the abuse's",
+              "C": "a tap's",
+              "D": "research's"
+            },
+            "answer": "B"
+          },
+          {
+            "number": 12,
+            "questionHtml": "Which of the following is NOT mentioned in paragraph 2 as a consequence of cyberbullying?",
+            "options": {
+              "A": "Skipping school",
+              "B": "Declining grades",
+              "C": "Low self-esteem",
+              "D": "Winning scholarships"
+            },
+            "answer": "D"
+          },
+          {
+            "number": 13,
+            "questionHtml": "According to paragraph 3, why can cyberbullying be easier to prove than face-to-face teasing?",
+            "options": {
+              "A": "Bullies always apologize publicly.",
+              "B": "It leaves a traceable digital footprint.",
+              "C": "Schools monitor every private phone.",
+              "D": "Victims never feel upset online."
+            },
+            "answer": "B"
+          },
+          {
+            "number": 14,
+            "questionHtml": "Which of the following best paraphrases the underlined sentence in paragraph 3?",
+            "options": {
+              "A": "Keeping screenshots and reporting abusive accounts gives adults clear proof to intervene.",
+              "B": "Deleting all photos immediately stops cyberbullies from creating new accounts.",
+              "C": "Teachers cannot help cyberbullying victims unless they delete their social media.",
+              "D": "Platform moderators automatically ban users without any evidence."
+            },
+            "answer": "A"
+          },
+          {
+            "number": 15,
+            "questionHtml": "What healthy habit does paragraph 4 recommend during study and sleep?",
+            "options": {
+              "A": "Creating multiple social accounts",
+              "B": "Turning off non-essential notifications",
+              "C": "Checking likes every ten minutes",
+              "D": "Posting personal secrets online"
+            },
+            "answer": "B"
+          },
+          {
+            "number": 16,
+            "questionHtml": "Which of the following is TRUE according to the passage?",
+            "options": {
+              "A": "Moderate social media use with offline friends can support real-life relationships.",
+              "B": "Cyberbullying only affects teenagers' phones and never harms school performance.",
+              "C": "Passive scrolling always increases teenagers' self-confidence.",
+              "D": "Victims of cyberbullying should keep the problem secret from adults."
+            },
+            "answer": "A"
+          },
+          {
+            "number": 17,
+            "questionHtml": "What can be inferred from the passage about the &#x27;like&#x27; button?",
+            "options": {
+              "A": "It can pressure adolescents into competing for online approval.",
+              "B": "It guarantees meaningful, deep conversations among classmates.",
+              "C": "It has been removed from all social media platforms.",
+              "D": "It protects teenagers from experiencing self-doubt."
+            },
+            "answer": "A"
+          },
+          {
+            "number": 18,
+            "questionHtml": "Which of the following best summarizes the passage?",
+            "options": {
+              "A": "Teenagers should be banned from using smartphones until age twenty.",
+              "B": "While social media has benefits, overuse and cyberbullying harm teen mental health unless healthy habits and reporting are practised.",
+              "C": "Offline bullying is completely harmless compared with online comments.",
+              "D": "UNICEF recommends using social media for at least six hours daily."
+            },
+            "answer": "B"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "tasks": [
+      {
+        "id": "task1",
+        "number": 1,
+        "meta": "Paragraph – 120–150 words",
+        "prompt": "Write a paragraph suggesting practical ways for high school students to stop cyberbullying.",
+        "outline": "Suggested outline: Topic sentence -> Solution 1 (think before posting; avoid offensive comments) -> Solution 2 (save screenshots and report/block bullies) -> Solution 3 (support victims and tell trusted teachers/parents) -> Concluding sentence.",
+        "sample": "High school students can take several practical steps to stop cyberbullying. First, everyone should think carefully before commenting or sharing photos online, avoiding offensive jokes that hurt others' feelings. Second, if a student witnesses or experiences online harassment, they should save screenshots immediately and report or block the abusive account rather than replying angrily. Finally, supporting victims with kind messages and informing trusted teachers or parents ensures the problem is solved safely. Together, these actions help create a respectful, welcoming digital environment for all students."
+      },
+      {
+        "id": "task2",
+        "number": 2,
+        "meta": "Formal Proposal Email – 150–180 words",
+        "prompt": "Write an email (150–180 words) to your school principal proposing a \"Kindness Online, Safe School\" awareness week.",
+        "outline": "Required structure: Salutation (Dear Principal,) -> Purpose -> Proposed activities (poster contest, counsellor talk, anonymous help box) -> Expected benefits -> Polite closing.",
+        "sample": "Dear Principal, I am writing on behalf of Class 11A to propose organizing a \"Kindness Online, Safe School\" awareness week next month. As social media use grows, some students face stress from hurtful comments and peer pressure. During the week, we could hold an anti-bullying poster contest, invite our school counsellor to share tips on digital safety, and set up an anonymous help box for students seeking advice. This initiative would raise empathy, reduce online conflict, and strengthen our supportive school culture. We hope you will approve our proposal. Yours sincerely, Tran Thu Ha."
+      }
+    ]
+  },
+  "speaking": {
+    "topics": [
+      {
+        "number": 1,
+        "title": "Dealing with negative peer pressure",
+        "ideas": [
+          "Say 'no' clearly and calmly without feeling guilty.",
+          "Suggest a healthy alternative activity such as sports or studying together.",
+          "Choose friends who respect your personal boundaries and values."
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Preventing cyberbullying at school",
+        "ideas": [
+          "Never forward embarrassing photos or mean rumours in group chats.",
+          "Support victims by checking in on them and encouraging them to speak up.",
+          "Save evidence and report harmful accounts to teachers or parents."
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Positive effects of peer pressure",
+        "ideas": [
+          "Seeing classmates work hard motivates you to improve your own grades.",
+          "Friends can encourage you to join volunteer work or sports clubs.",
+          "Healthy competition builds discipline and teamwork."
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Body shaming among teenagers",
+        "ideas": [
+          "Unrealistic edited photos online make teens dissatisfied with their appearance.",
+          "Teasing classmates about weight or height hurts their self-confidence.",
+          "Schools should promote respect for diversity and healthy lifestyles instead."
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Balancing social media and mental health",
+        "ideas": [
+          "Set a daily screen-time limit and keep phones away from the bed at night.",
+          "Follow inspiring educational pages rather than comparing yourself to influencers.",
+          "Spend more quality time talking face-to-face with family and friends."
+        ]
+      }
+    ]
+  }
+}

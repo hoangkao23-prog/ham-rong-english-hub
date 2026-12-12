@@ -1,0 +1,1213 @@
+{
+  "id": "g11-u05",
+  "grade": 11,
+  "unitNumber": 5,
+  "title": "GLOBAL WARMING",
+  "schoolInfo": "SỞ GD&ĐT THANH HÓA • TRƯỜNG THPT HÀM RỒNG • TỔ TIẾNG ANH",
+  "academicYear": "2026 – 2027",
+  "grammarTopic": "Present Participle Clauses (V-ing) vs. Past Participle Clauses (V3/ed)",
+  "audioFile": "audio/grade11/Unit_5_Global_Warming_Listening_Complete.mp3",
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "atmosphere",
+        "pos": "n",
+        "ipa": "/ˈætməsfɪə(r)/",
+        "meaning": "bầu khí quyển"
+      },
+      {
+        "word": "fossil fuel",
+        "pos": "n",
+        "ipa": "/ˈfɒsl fjuːəl/",
+        "meaning": "nhiên liệu hóa thạch"
+      },
+      {
+        "word": "carbon dioxide",
+        "pos": "n",
+        "ipa": "/ˌkɑːbən daɪˈɒksaɪd/",
+        "meaning": "khí CO2"
+      },
+      {
+        "word": "global warming",
+        "pos": "n",
+        "ipa": "/ˌɡləʊbl ˈwɔːmɪŋ/",
+        "meaning": "sự nóng lên toàn cầu"
+      },
+      {
+        "word": "carbon footprint",
+        "pos": "n",
+        "ipa": "/ˌkɑːbən ˈfʊtprɪnt/",
+        "meaning": "dấu chân cacbon"
+      },
+      {
+        "word": "greenhouse gas",
+        "pos": "n",
+        "ipa": "/ˈɡriːnhaʊs ɡæs/",
+        "meaning": "khí nhà kính"
+      },
+      {
+        "word": "coal",
+        "pos": "n",
+        "ipa": "/kəʊl/",
+        "meaning": "than đá"
+      },
+      {
+        "word": "heat-trapping",
+        "pos": "adj",
+        "ipa": "/ˈhiːt træpɪŋ/",
+        "meaning": "giữ nhiệt"
+      },
+      {
+        "word": "consequence",
+        "pos": "n",
+        "ipa": "/ˈkɒnsɪkwəns/",
+        "meaning": "hậu quả"
+      },
+      {
+        "word": "methane",
+        "pos": "n",
+        "ipa": "/ˈmiːθeɪn/",
+        "meaning": "khí mê-tan (CH4)"
+      },
+      {
+        "word": "deforestation",
+        "pos": "n",
+        "ipa": "/ˌdiːˌfɒrɪˈsteɪʃn/",
+        "meaning": "nạn phá rừng"
+      },
+      {
+        "word": "pollutant",
+        "pos": "n",
+        "ipa": "/pəˈluːtənt/",
+        "meaning": "chất gây ô nhiễm"
+      },
+      {
+        "word": "emission",
+        "pos": "n",
+        "ipa": "/ɪˈmɪʃn/",
+        "meaning": "sự phát thải, khí thải"
+      },
+      {
+        "word": "release",
+        "pos": "v/n",
+        "ipa": "/rɪˈliːs/",
+        "meaning": "thải ra; sự giải phóng"
+      },
+      {
+        "word": "farming",
+        "pos": "n",
+        "ipa": "/ˈfɑːmɪŋ/",
+        "meaning": "nông nghiệp, chăn nuôi"
+      },
+      {
+        "word": "renewable",
+        "pos": "adj",
+        "ipa": "/rɪˈnjuːəbl/",
+        "meaning": "có thể tái tạo"
+      },
+      {
+        "word": "flood",
+        "pos": "n/v",
+        "ipa": "/flʌd/",
+        "meaning": "lũ lụt; gây ngập lụt"
+      },
+      {
+        "word": "sea level",
+        "pos": "n",
+        "ipa": "/ˈsiː levl/",
+        "meaning": "mực nước biển"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "word": "burn down",
+        "pos": "phr v",
+        "ipa": "/bɜːn daʊn/",
+        "meaning": "thiêu rụi"
+      },
+      {
+        "word": "cut down",
+        "pos": "phr v",
+        "ipa": "/kʌt daʊn/",
+        "meaning": "chặt phá (cây); cắt giảm"
+      },
+      {
+        "word": "give off",
+        "pos": "phr v",
+        "ipa": "/ɡɪv ɒf/",
+        "meaning": "tỏa ra, thải ra (khí)"
+      },
+      {
+        "word": "run out of",
+        "pos": "phr v",
+        "ipa": "/rʌn aʊt əv/",
+        "meaning": "cạn kiệt"
+      },
+      {
+        "word": "slow down",
+        "pos": "phr v",
+        "ipa": "/sləʊ daʊn/",
+        "meaning": "làm chậm lại"
+      },
+      {
+        "word": "use up",
+        "pos": "phr v",
+        "ipa": "/juːz ʌp/",
+        "meaning": "dùng hết, tiêu thụ hết"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "word": "as a result of",
+        "pos": "phr",
+        "ipa": "/æz ə rɪˈzʌlt əv/",
+        "meaning": "do, bởi vì"
+      },
+      {
+        "word": "at risk",
+        "pos": "phr",
+        "ipa": "/æt rɪsk/",
+        "meaning": "gặp nguy cơ"
+      },
+      {
+        "word": "in contrast to",
+        "pos": "phr",
+        "ipa": "/ɪn ˈkɒntrɑːst tuː/",
+        "meaning": "trái ngược với"
+      },
+      {
+        "word": "in the long term",
+        "pos": "phr",
+        "ipa": "/ɪn ðə lɒŋ tɜːm/",
+        "meaning": "về lâu dài"
+      },
+      {
+        "word": "on a global scale",
+        "pos": "phr",
+        "ipa": "/ɒn ə ˈɡləʊbl skeɪl/",
+        "meaning": "trên quy mô toàn cầu"
+      },
+      {
+        "word": "under threat",
+        "pos": "phr",
+        "ipa": "/ˈʌndə θret/",
+        "meaning": "đang bị đe dọa"
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "consequent",
+        "rootPos": "adj",
+        "rootRaw": "consequent (adj)",
+        "derivatives": [
+          {
+            "word": "consequence",
+            "pos": "n",
+            "ipa": "/ˈkɒnsɪkwəns/",
+            "raw": "consequence (n) /ˈkɒnsɪkwəns/"
+          },
+          {
+            "word": "consequently",
+            "pos": "adv",
+            "ipa": "",
+            "raw": "consequently (adv)"
+          }
+        ],
+        "pattern": "contribute to (global warming): góp phần vào"
+      },
+      {
+        "root": "emit",
+        "rootPos": "v",
+        "rootRaw": "emit (v)",
+        "derivatives": [
+          {
+            "word": "emission",
+            "pos": "n",
+            "ipa": "/ɪˈmɪʃn/",
+            "raw": "emission (n) /ɪˈmɪʃn/"
+          }
+        ],
+        "pattern": "switch to (solar energy): chuyển sang"
+      },
+      {
+        "root": "pollute",
+        "rootPos": "v",
+        "rootRaw": "pollute (v)",
+        "derivatives": [
+          {
+            "word": "pollutant",
+            "pos": "n",
+            "ipa": "/pəˈluːtənt/",
+            "raw": "pollutant (n) /pəˈluːtənt/"
+          },
+          {
+            "word": "pollution",
+            "pos": "n",
+            "ipa": "",
+            "raw": "pollution (n)"
+          }
+        ],
+        "pattern": "stop sth from (escaping): ngăn không cho"
+      },
+      {
+        "root": "renew",
+        "rootPos": "v",
+        "rootRaw": "renew (v)",
+        "derivatives": [
+          {
+            "word": "renewable",
+            "pos": "adj",
+            "ipa": "/rɪˈnjuːəbl/",
+            "raw": "renewable (adj) /rɪˈnjuːəbl/"
+          }
+        ],
+        "pattern": "result in (extreme weather): dẫn đến"
+      },
+      {
+        "root": "respond",
+        "rootPos": "v",
+        "rootRaw": "respond (v)",
+        "derivatives": [
+          {
+            "word": "responsible",
+            "pos": "adj",
+            "ipa": "/rɪˈspɒnsəbl/",
+            "raw": "responsible (adj) /rɪˈspɒnsəbl/"
+          },
+          {
+            "word": "responsibility",
+            "pos": "n",
+            "ipa": "",
+            "raw": "responsibility (n)"
+          }
+        ],
+        "pattern": "be responsible for (sth): chịu trách nhiệm về"
+      },
+      {
+        "root": "warm",
+        "rootPos": "adj",
+        "rootRaw": "warm (adj)",
+        "derivatives": [
+          {
+            "word": "warming",
+            "pos": "n",
+            "ipa": "/ˈwɔːmɪŋ/",
+            "raw": "warming (n) /ˈwɔːmɪŋ/"
+          },
+          {
+            "word": "warmth",
+            "pos": "n",
+            "ipa": "",
+            "raw": "warmth (n)"
+          }
+        ],
+        "pattern": "impact on (the climate): tác động lên"
+      },
+      {
+        "root": "forest",
+        "rootPos": "n",
+        "rootRaw": "forest (n)",
+        "derivatives": [
+          {
+            "word": "deforestation",
+            "pos": "n",
+            "ipa": "/ˌdiːˌfɒrɪˈsteɪʃn/",
+            "raw": "deforestation (n) /ˌdiːˌfɒrɪˈsteɪʃn/"
+          }
+        ],
+        "pattern": "depend on (fossil fuels): phụ thuộc vào"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "ex-a",
+        "letter": "A",
+        "title": "Complete using the words in the box: fossil fuels, deforestation, methane, carbon footprint, renewable, sea levels",
+        "type": "fill",
+        "wordBank": [
+          "fossil fuels",
+          "deforestation",
+          "methane",
+          "carbon footprint",
+          "renewable",
+          "sea levels"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Walking or cycling to school is an easy way to shrink your personal ____________.",
+            "cue": "",
+            "answer": "carbon footprint"
+          },
+          {
+            "number": 2,
+            "promptHtml": "Burning ____________ such as coal and oil releases large amounts of CO2.",
+            "cue": "",
+            "answer": "fossil fuels"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Melting polar glaciers add water to the oceans, causing ____________ to rise.",
+            "cue": "",
+            "answer": "sea levels"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Rapid ____________ removes trees that naturally absorb carbon dioxide from the air.",
+            "cue": "",
+            "answer": "deforestation"
+          },
+          {
+            "number": 5,
+            "promptHtml": "Governments are investing in ____________ energy sources like wind and solar power.",
+            "cue": "",
+            "answer": "renewable"
+          }
+        ]
+      },
+      {
+        "id": "ex-b",
+        "letter": "B",
+        "title": "Circle the correct phrasal verb.",
+        "type": "inline-choice",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Old coal power plants (give off / run out of) huge quantities of heat-trapping gases.",
+            "choices": [
+              "give off",
+              "run out of"
+            ],
+            "answer": "give off"
+          },
+          {
+            "number": 2,
+            "promptHtml": "If we keep wasting oil and gas, the planet will eventually (run out of / slow down) them.",
+            "choices": [
+              "run out of",
+              "slow down"
+            ],
+            "answer": "run out of"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Illegal loggers (cut down / burn down) thousands of hectares of rainforest every year.",
+            "choices": [
+              "cut down",
+              "burn down"
+            ],
+            "answer": "cut down"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Cutting methane emissions can quickly (slow down / use up) near-term global warming.",
+            "choices": [
+              "slow down",
+              "use up"
+            ],
+            "answer": "slow down"
+          },
+          {
+            "number": 5,
+            "promptHtml": "Turning off unused lights helps households avoid (using up / giving off) extra electricity.",
+            "choices": [
+              "using up",
+              "giving off"
+            ],
+            "answer": "using up"
+          }
+        ]
+      },
+      {
+        "id": "ex-c",
+        "letter": "C",
+        "title": "Complete each sentence using a prepositional phrase from Section A.2.",
+        "type": "fill",
+        "wordBank": [
+          "as a result of",
+          "at risk",
+          "in contrast to",
+          "in the long term",
+          "on a global scale",
+          "under threat"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "____________ rising temperatures, coastal cities face more frequent floods.",
+            "cue": "",
+            "answer": "As a result of"
+          },
+          {
+            "number": 2,
+            "promptHtml": "Coral reefs around the world are ____________ from warmer ocean waters.",
+            "cue": "",
+            "answer": "under threat"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Climate change is not a local issue; it affects communities ____________.",
+            "cue": "",
+            "answer": "on a global scale"
+          },
+          {
+            "number": 4,
+            "promptHtml": "____________ coal power, solar panels generate clean electricity without smoke.",
+            "cue": "",
+            "answer": "In contrast to"
+          },
+          {
+            "number": 5,
+            "promptHtml": "Planting mangroves today will protect coastal villages ____________.",
+            "cue": "",
+            "answer": "in the long term"
+          }
+        ]
+      },
+      {
+        "id": "ex-d",
+        "letter": "D",
+        "title": "Use the word given in capitals to form a word that fits in the gap.",
+        "type": "fill",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Countries must reduce greenhouse gas ____________ to protect the climate. (EMIT)",
+            "cue": "EMIT",
+            "answer": "emissions"
+          },
+          {
+            "number": 2,
+            "promptHtml": "Severe droughts are a direct ____________ of changing rainfall patterns. (CONSEQUENT)",
+            "cue": "CONSEQUENT",
+            "answer": "consequence"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Human activities are largely ____________ for the recent rise in Earth&#x27;s temperature. (RESPOND)",
+            "cue": "RESPOND",
+            "answer": "responsible"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Black carbon is a dangerous ____________ that speeds up ice melting. (POLLUTE)",
+            "cue": "POLLUTE",
+            "answer": "pollutant"
+          },
+          {
+            "number": 5,
+            "promptHtml": "Wind turbines provide clean, ____________ electricity for millions of homes. (RENEW)",
+            "cue": "RENEW",
+            "answer": "renewable"
+          }
+        ]
+      },
+      {
+        "id": "ex-e",
+        "letter": "E",
+        "title": "Complete each sentence with ONE suitable preposition.",
+        "type": "fill",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Methane emissions from livestock and rice fields contribute ______ global warming.",
+            "cue": "",
+            "answer": "to"
+          },
+          {
+            "number": 2,
+            "promptHtml": "Many factories are switching ______ solar rooftops to lower their energy bills.",
+            "cue": "",
+            "answer": "to"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Greenhouse gases stop the sun&#x27;s heat ______ escaping back into space.",
+            "cue": "",
+            "answer": "from"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Extreme heatwaves have a serious impact ______ farm workers and crops.",
+            "cue": "",
+            "answer": "on"
+          },
+          {
+            "number": 5,
+            "promptHtml": "Developing nations should not depend solely ______ imported coal for power.",
+            "cue": "",
+            "answer": "on"
+          }
+        ]
+      }
+    ]
+  },
+  "grammar": {
+    "topic": "Present Participle Clauses (V-ing) vs. Past Participle Clauses (V3/ed)",
+    "referenceNotes": [
+      "<strong>Present Participle Clauses (V-ing) vs. Past Participle Clauses (V3/ed): </strong>Khi hai mệnh đề có <strong>cùng chủ ngữ</strong>, ta có thể rút gọn một mệnh đề thành cụm phân từ: <strong>1. Present Participle (V-ing): </strong>Mang nghĩa <strong>chủ động</strong> (diễn tả nguyên nhân hoặc hành động xảy ra đồng thời). VD: <em>Trapping too much heat, greenhouse gases warm the planet.</em> <strong>2. Past Participle (V3/ed): </strong>Mang nghĩa <strong>bị động</strong> (diễn tả nguyên nhân hoặc điều kiện). VD: <em>Burnt for energy, fossil fuels release carbon dioxide.</em>"
+    ],
+    "referenceTable": null,
+    "exercises": [
+      {
+        "id": "ex-a",
+        "letter": "A",
+        "title": "Complete with the present participle (V-ing) or past participle (V3/ed) of the verb.",
+        "type": "fill",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "____________ (trap) in the atmosphere, greenhouse gases cause global temperatures to rise.",
+            "cue": "",
+            "answer": "Trapped"
+          },
+          {
+            "number": 2,
+            "promptHtml": "____________ (burn) fossil fuels for electricity, power plants release tons of CO2.",
+            "cue": "",
+            "answer": "Burning"
+          },
+          {
+            "number": 3,
+            "promptHtml": "____________ (produce) in large amounts by cows, methane is a potent warming gas.",
+            "cue": "",
+            "answer": "Produced"
+          },
+          {
+            "number": 4,
+            "promptHtml": "____________ (see) the flood warnings, villagers moved their animals to higher ground.",
+            "cue": "",
+            "answer": "Seeing"
+          },
+          {
+            "number": 5,
+            "promptHtml": "____________ (encourage) by their teacher, students started a school recycling project.",
+            "cue": "",
+            "answer": "Encouraged"
+          }
+        ]
+      },
+      {
+        "id": "ex-b",
+        "letter": "B",
+        "title": "Circle the correct option.",
+        "type": "inline-choice",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "(Using / Used) widely in transport, petrol contributes heavily to air pollution.",
+            "choices": [
+              "Using",
+              "Used"
+            ],
+            "answer": "Used"
+          },
+          {
+            "number": 2,
+            "promptHtml": "(Melting / Melted) rapidly, Arctic glaciers are raising global sea levels.",
+            "choices": [
+              "Melting",
+              "Melted"
+            ],
+            "answer": "Melting"
+          },
+          {
+            "number": 3,
+            "promptHtml": "(Frightened / Frightening) by the fierce storm, residents stayed indoors all night.",
+            "choices": [
+              "Frightened",
+              "Frightening"
+            ],
+            "answer": "Frightened"
+          },
+          {
+            "number": 4,
+            "promptHtml": "(Planting / Planted) along the coast, mangrove trees protect villages from high waves.",
+            "choices": [
+              "Planting",
+              "Planted"
+            ],
+            "answer": "Planted"
+          },
+          {
+            "number": 5,
+            "promptHtml": "(Realizing / Realized) the danger of plastic waste, Minh switched to a reusable bottle.",
+            "choices": [
+              "Realizing",
+              "Realized"
+            ],
+            "answer": "Realizing"
+          }
+        ]
+      },
+      {
+        "id": "ex-c",
+        "letter": "C",
+        "title": "Find and correct the ONE mistake in each sentence.",
+        "type": "mistake",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Burning in factories, coal produces large quantities of carbon dioxide.  -&gt; _______________________",
+            "answer": "Burning -> Burnt"
+          },
+          {
+            "number": 2,
+            "promptHtml": "Waited for the climate report, the journalists prepared their questions.  -&gt; _______________________",
+            "answer": "Waited -> Waiting"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Destroyed the forest, illegal loggers left the hillside bare.  -&gt; _______________________",
+            "answer": "Destroyed -> Destroying"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Educating about clean energy, local teenagers volunteered to plant trees.  -&gt; _______________________",
+            "answer": "Educating -> Educated"
+          },
+          {
+            "number": 5,
+            "promptHtml": "Not know how to reduce emissions, the town asked scientists for advice.  -&gt; _______________________",
+            "answer": "Not know -> Not knowing"
+          }
+        ]
+      },
+      {
+        "id": "ex-d",
+        "letter": "D",
+        "title": "Rewrite each sentence using a present or past participle clause.",
+        "type": "rewrite",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Because fossil fuels are burnt for energy, they release huge amounts of CO2.",
+            "starter": "Burnt",
+            "answer": "Burnt for energy, fossil fuels release huge amounts of CO2."
+          },
+          {
+            "number": 2,
+            "promptHtml": "Because greenhouse gases trap the sun&#x27;s heat, they make Earth warmer.",
+            "starter": "Trapping",
+            "answer": "Trapping the sun's heat, greenhouse gases make Earth warmer."
+          },
+          {
+            "number": 3,
+            "promptHtml": "As the village was flooded by heavy rain, people had to use small boats.",
+            "starter": "Flooded",
+            "answer": "Flooded by heavy rain, the village forced people to use small boats / people in the village had to use small boats."
+          },
+          {
+            "number": 4,
+            "promptHtml": "Since Lan wanted to cut her carbon footprint, she started cycling to school.",
+            "starter": "Wanting",
+            "answer": "Wanting to cut her carbon footprint, Lan started cycling to school."
+          },
+          {
+            "number": 5,
+            "promptHtml": "Because these crops are grown without chemical fertilizers, they are safer for soil.",
+            "starter": "Grown",
+            "answer": "Grown without chemical fertilizers, these crops are safer for soil."
+          },
+          {
+            "number": 6,
+            "promptHtml": "While farmers were clearing the land, they accidentally started a forest fire.",
+            "starter": "Clearing",
+            "answer": "Clearing the land, farmers accidentally started a forest fire."
+          },
+          {
+            "number": 7,
+            "promptHtml": "If solar panels are installed on school roofs, they can save a lot of electricity.",
+            "starter": "Installed",
+            "answer": "Installed on school roofs, solar panels can save a lot of electricity."
+          },
+          {
+            "number": 8,
+            "promptHtml": "Because Nam didn&#x27;t know the local bus route, he checked the map app.",
+            "starter": "Not knowing",
+            "answer": "Not knowing the local bus route, Nam checked the map app."
+          },
+          {
+            "number": 9,
+            "promptHtml": "As it was damaged by the heatwave, the wheat harvest fell by twenty percent.",
+            "starter": "Damaged",
+            "answer": "Damaged by the heatwave, the wheat harvest fell by twenty percent."
+          },
+          {
+            "number": 10,
+            "promptHtml": "Because young activists care about the planet, they organize monthly beach clean-ups.",
+            "starter": "Caring",
+            "answer": "Caring about the planet, young activists organize monthly beach clean-ups."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "audioFile": "audio/grade11/Unit_5_Global_Warming_Listening_Complete.mp3",
+    "instructions": [
+      "Do NOT open or begin answering the listening tasks until you are told to do so.",
+      "Answer ALL questions (1–15) while you are listening; you will hear each recording ONCE only.",
+      "Before each section, you will be given time to read the questions and check your answers afterwards.",
+      "Write your answers clearly in the spaces provided on this question paper. Spelling counts for completion tasks."
+    ],
+    "section1": {
+      "title": "Section 1 • Questions 1–5",
+      "prompt": "You will hear a conversation between a student and a volunteer coordinator about joining a local Green School tree-planting day. First, you have 30 seconds to look at questions 1 to 5. Complete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "items": [
+        {
+          "text": "Project Name: Green Ham Rong Tree-Planting Day",
+          "questionNumber": null,
+          "answer": ""
+        },
+        {
+          "text": "Meeting time: Sunday at (1) ____________________ a.m.",
+          "questionNumber": 1,
+          "answer": "7:30"
+        },
+        {
+          "text": "Planting site: Along the (2) ____________________ River bank",
+          "questionNumber": 2,
+          "answer": "Ma"
+        },
+        {
+          "text": "Number of young trees to plant: (3) ____________________ saplings",
+          "questionNumber": 3,
+          "answer": "150"
+        },
+        {
+          "text": "Tools provided: Gloves and small (4) ____________________",
+          "questionNumber": 4,
+          "answer": "spades"
+        },
+        {
+          "text": "Safety advice: Wear sturdy shoes and a (5) ____________________",
+          "questionNumber": 5,
+          "answer": "sun hat"
+        }
+      ]
+    },
+    "section2": {
+      "title": "Section 2 • Questions 6–10",
+      "prompt": "You will hear an environmental scientist giving a talk at a school assembly about reducing greenhouse gas emissions. First, you have 30 seconds to look at questions 6 to 10. Choose the correct letter, A, B, or C.",
+      "questions": [
+        {
+          "number": 6,
+          "question": "Which sector produces the largest share of energy-related CO2 emissions?",
+          "options": {
+            "A": "Burning fossil fuels for electricity and transport",
+            "B": "Recycling glass bottles at school",
+            "C": "Using solar calculators in classrooms"
+          },
+          "answer": "A"
+        },
+        {
+          "number": 7,
+          "question": "Why does the speaker highlight methane as an urgent target?",
+          "options": {
+            "A": "It stays in the air for 1,000 years.",
+            "B": "It traps much more heat than CO2 in the short term.",
+            "C": "It only comes from volcanic eruptions."
+          },
+          "answer": "B"
+        },
+        {
+          "number": 8,
+          "question": "What simple habit helps cut food-waste methane from landfills?",
+          "options": {
+            "A": "Throwing leftover food into plastic bags",
+            "B": "Buying twice as much food every week",
+            "C": "Composting kitchen scraps and planning meals"
+          },
+          "answer": "C"
+        },
+        {
+          "number": 9,
+          "question": "What transport change does the scientist recommend for short trips?",
+          "options": {
+            "A": "Cycling or taking public buses",
+            "B": "Driving larger petrol cars",
+            "C": "Taking domestic flights"
+          },
+          "answer": "A"
+        },
+        {
+          "number": 10,
+          "question": "How did one local school cut its electricity bill by 25%?",
+          "options": {
+            "A": "By closing the science labs",
+            "B": "By switching to LED lights and rooftop solar",
+            "C": "By banning all computers"
+          },
+          "answer": "B"
+        }
+      ]
+    },
+    "section3": {
+      "title": "Section 3 • Questions 11–15",
+      "prompt": "You will hear two students, An and Clara, discussing ideas for a science presentation on global warming. First, you have 30 seconds to look at questions 11 to 15. Complete the summary below. Write ONE WORD ONLY for each answer.",
+      "summary": "An and Clara are preparing a presentation on global warming. First, Clara suggests explaining how greenhouse gases act like a (11) ____________ trapping heat around Earth. An wants to include a clear graph showing how (12) ____________ levels have risen due to melting glaciers. For the solutions part, they highlight switching from coal to (13) ____________ energy and protecting tropical forests. They also plan to show how students can save (14) ____________ by unplugging chargers when not in use. Finally, both agree to end with a two-minute (15) ____________ on local climate action.",
+      "answers": {
+        "11": "blanket",
+        "12": "sea",
+        "13": "solar",
+        "14": "electricity",
+        "15": "video"
+      }
+    },
+    "tapescripts": {
+      "section1": {
+        "narrator": "Narrator: You will hear a conversation between a student and a volunteer coordinator about joining a local Green School tree-planting day. First, you have 30 seconds to look at questions 1 to 5. Now listen carefully and answer questions 1 to 5.",
+        "dialogue": [
+          {
+            "speaker": "Coordinator",
+            "text": "Hi, thanks for signing up for Green Ham Rong Tree-Planting Day!"
+          },
+          {
+            "speaker": "Student",
+            "text": "When and where do we meet?"
+          },
+          {
+            "speaker": "Coordinator",
+            "text": "We meet this Sunday at 7:30 a.m. along the Ma River bank. Together we'll plant 150 saplings. We'll provide gloves and small spades, so just wear sturdy shoes and bring a sun hat."
+          }
+        ]
+      },
+      "section2": {
+        "narrator": "Narrator: You will hear an environmental scientist giving a talk at a school assembly about reducing greenhouse gas emissions. First, you have 30 seconds to look at questions 6 to 10. Now listen and choose the correct letter, A, B, or C.",
+        "dialogue": [
+          {
+            "speaker": "Scientist",
+            "text": "Burning fossil fuels for electricity and transport remains the largest source of CO2 emissions. However, cutting methane is equally urgent because it traps far more heat than CO2 in the short term. At home, composting kitchen scraps and planning meals cuts landfill methane. For short trips, cycling or taking buses lowers transport emissions. Last year, one local school even cut its electricity bill by 25% simply by switching to LED lights and rooftop solar panels."
+          }
+        ]
+      },
+      "section3": {
+        "narrator": "Narrator: You will hear two students, An and Clara, discussing ideas for a science presentation on global warming. First, you have 30 seconds to look at questions 11 to 15. Now listen carefully and complete the summary below.",
+        "dialogue": [
+          {
+            "speaker": "Clara",
+            "text": "An, let's explain greenhouse gases by comparing them to a blanket trapping heat around Earth."
+          },
+          {
+            "speaker": "An",
+            "text": "Good idea! I'll add a graph showing rising sea levels from melting glaciers."
+          },
+          {
+            "speaker": "Clara",
+            "text": "For solutions, let's highlight solar energy and forest protection, plus saving electricity by unplugging unused chargers."
+          },
+          {
+            "speaker": "An",
+            "text": "And let's finish with a two-minute video on local climate action!"
+          }
+        ]
+      }
+    }
+  },
+  "reading": {
+    "passages": [
+      {
+        "number": 1,
+        "instruction": "Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions from 1 to 8.",
+        "title": "RECORD GREENHOUSE GASES LOCK IN LONG-TERM WARMING",
+        "paragraphsHtml": [
+          "Atmospheric concentrations of carbon dioxide (CO2) and other major greenhouse gases caused by burning fossil fuels reached record highs in 2025, according to the World Meteorological Organization (WMO). Its Greenhouse Gas Bulletin reported an average global CO2 concentration of 426.8 parts per million (ppm)—153% of the 1750 pre-industrial baseline and far above the 377.5 ppm recorded when the Bulletin began in 2004. <strong><u class=\"u-hl\">Every extra part per million traps additional heat in the atmosphere and oceans.</u></strong>",
+          "WMO Deputy Secretary-General Ko Barrett warned that heat waves, tropical cyclones, and heavy rainstorms are intensifying faster than historical patterns prepared societies for. Moreover, the past eleven years have been the warmest on record, and CO2 remains in the atmosphere for decades or even centuries. Since the 1960s, CO2 growth rates have tripled, rising from 0.8 ppm per year to 2.4 ppm per year between 2011 and 2020, with a strong El Niño further weakening land ecosystems through drought and wildfires.",
+          "About half of all CO2 emitted annually stays in the air, while oceans and forests absorb the rest. Data from the US National Oceanic and Atmospheric Administration show that the warming effect of greenhouse gases rose by 56% from 1990 to 2025, with CO2 accounting for roughly 81% of <strong>that</strong> increase. WMO also <strong>urged</strong> careful monitoring of trace gases used in energy transitions—such as sulphur hexafluoride (SF6) and hydrogen (H2) leaks—so clean-energy shifts do not cause <strong>unintended</strong> warming."
+        ],
+        "source": "(Adapted from UN News / World Meteorological Organization, \"Record carbon dioxide levels will impact us for centuries\", news.un.org, 2026)",
+        "questions": [
+          {
+            "number": 1,
+            "questionHtml": "Which of the following is NOT mentioned in paragraph 2 as a consequence of intensifying heat?",
+            "options": {
+              "A": "Stronger heat waves",
+              "B": "Tropical cyclones",
+              "C": "Heavy rainstorms",
+              "D": "Volcanic earthquakes"
+            },
+            "answer": "D"
+          },
+          {
+            "number": 2,
+            "questionHtml": "The word <strong>&quot;that&quot;</strong> in paragraph 3 refers to _______.",
+            "options": {
+              "A": "half of all CO2",
+              "B": "the 56% warming increase",
+              "C": "clean-energy shifts",
+              "D": "land ecosystems"
+            },
+            "answer": "B"
+          },
+          {
+            "number": 3,
+            "questionHtml": "The word <strong>&quot;urged&quot;</strong> in paragraph 3 is closest in meaning to _______.",
+            "options": {
+              "A": "strongly recommended",
+              "B": "quietly ignored",
+              "C": "strictly banned",
+              "D": "delayed"
+            },
+            "answer": "A"
+          },
+          {
+            "number": 4,
+            "questionHtml": "The word <strong>&quot;unintended&quot;</strong> in paragraph 3 is OPPOSITE in meaning to _______.",
+            "options": {
+              "A": "accidental",
+              "B": "deliberate",
+              "C": "unexpected",
+              "D": "sudden"
+            },
+            "answer": "B"
+          },
+          {
+            "number": 5,
+            "questionHtml": "Which of the following best paraphrases the underlined sentence in paragraph 1?",
+            "options": {
+              "A": "Even small rises in CO2 concentration cause more heat to build up on Earth.",
+              "B": "Extra carbon dioxide cools down the oceans and prevents heat waves.",
+              "C": "Parts per million only measure air pollution inside large factories.",
+              "D": "Once CO2 reaches 426 ppm, it stops trapping heat in the atmosphere."
+            },
+            "answer": "A"
+          },
+          {
+            "number": 6,
+            "questionHtml": "According to paragraph 1, what was the average global CO2 level in 2004?",
+            "options": {
+              "A": "153 ppm",
+              "B": "377.5 ppm",
+              "C": "426.8 ppm",
+              "D": "1750 ppm"
+            },
+            "answer": "B"
+          },
+          {
+            "number": 7,
+            "questionHtml": "Which of the following is TRUE according to the passage?",
+            "options": {
+              "A": "Oceans and land ecosystems absorb roughly half of annual CO2 emissions.",
+              "B": "CO2 disappears completely from the atmosphere within two years.",
+              "C": "CO2 growth rates have slowed down by half since the 1960s.",
+              "D": "Hydrogen leaks have no connection to atmospheric chemistry."
+            },
+            "answer": "A"
+          },
+          {
+            "number": 8,
+            "questionHtml": "In which paragraph does the writer mention trace gases linked to electricity distribution and energy storage?",
+            "options": {
+              "A": "Paragraph 1",
+              "B": "Paragraph 2",
+              "C": "Paragraph 3",
+              "D": "None of them"
+            },
+            "answer": "C"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "instruction": "Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions from 9 to 18.",
+        "title": "CUTTING METHANE FOR FAST CLIMATE RELIEF",
+        "paragraphsHtml": [
+          "While carbon dioxide dominates long-term climate discussions, methane (CH4) is responsible for nearly one-third of current global warming. [I] Over a 20-year period, methane is roughly 80 times more powerful at trapping heat than CO2, though it stays in the atmosphere for only about 12 years. [II] Because of this short lifetime, cutting methane offers one of the fastest ways to slow near-term warming and avoid dangerous climate tipping points. [III] Under the Global Methane Pledge, participating nations aim to reduce methane emissions by 30% below 2020 levels by 2030. [IV]",
+          "According to the United Nations Environment Programme&#x27;s <em>Global Methane Status Report 2025</em>, however, current national pledges would achieve only an 8% cut by 2030—far short of the 30% goal. Yet the report shows that <strong>ambitious</strong> action is technically possible: full implementation of existing control measures could cut emissions by 32% by 2030. <strong><u class=\"u-hl\">Achieving this reduction would avoid 0.2°C of warming by 2050 and prevent over 180,000 premature deaths and 19 million tonnes of crop losses every year.</u></strong>",
+          "Human-caused methane comes mainly from three sectors: agriculture (42%, largely from livestock and rice cultivation), energy (38%, from oil, gas, and coal operations), and waste (20%, from landfills and wastewater). Importantly, over 80% of technically feasible cuts are low-cost. In the energy sector, fixing gas leaks and banning unnecessary venting can save fuel, while in agriculture, alternating rice paddy <strong>aeration</strong> lowers emissions by 30% to 70%.",
+          "Capturing landfill gas to generate clean biogas can also turn waste into energy. Combining targeted methane controls with renewable energy transitions offers governments a <strong>cost-effective</strong> path to cleaner air, stronger food security, and a safer climate."
+        ],
+        "source": "(Adapted from United Nations Environment Programme, \"Global Methane Status Report 2025\", unep.org, 2025)",
+        "questions": [
+          {
+            "number": 9,
+            "questionHtml": "Where in paragraph 1 does the following sentence best fit?<br/>&quot;In other words, reducing it quickly produces immediate climate benefits.&quot;",
+            "options": {
+              "A": "[I]",
+              "B": "[II]",
+              "C": "[III]",
+              "D": "[IV]"
+            },
+            "answer": "C"
+          },
+          {
+            "number": 10,
+            "questionHtml": "The word <strong>&quot;ambitious&quot;</strong> in paragraph 2 is OPPOSITE in meaning to _______.",
+            "options": {
+              "A": "bold",
+              "B": "modest",
+              "C": "determined",
+              "D": "strong"
+            },
+            "answer": "B"
+          },
+          {
+            "number": 11,
+            "questionHtml": "The word <strong>&quot;aeration&quot;</strong> in paragraph 3 refers to letting _______ into rice fields.",
+            "options": {
+              "A": "plastic",
+              "B": "oil",
+              "C": "air",
+              "D": "coal"
+            },
+            "answer": "C"
+          },
+          {
+            "number": 12,
+            "questionHtml": "The word <strong>&quot;cost-effective&quot;</strong> in paragraph 4 is closest in meaning to _______.",
+            "options": {
+              "A": "wasteful",
+              "B": "economical",
+              "C": "impossible",
+              "D": "outdated"
+            },
+            "answer": "B"
+          },
+          {
+            "number": 13,
+            "questionHtml": "Which of the following is NOT mentioned in paragraph 3 as a major human-caused source of methane?",
+            "options": {
+              "A": "Livestock farming",
+              "B": "Rice cultivation",
+              "C": "Landfills and wastewater",
+              "D": "Glass manufacturing"
+            },
+            "answer": "D"
+          },
+          {
+            "number": 14,
+            "questionHtml": "Which of the following best paraphrases the underlined sentence in paragraph 2?",
+            "options": {
+              "A": "Meeting this target would limit warming, save over 180,000 lives yearly, and protect harvests.",
+              "B": "Cutting methane by 32% will increase crop losses by 19 million tonnes each year.",
+              "C": "Governments must wait until 2050 before taking any action on methane emissions.",
+              "D": "Preventing premature deaths is impossible without raising global temperatures by 0.2°C."
+            },
+            "answer": "A"
+          },
+          {
+            "number": 15,
+            "questionHtml": "According to paragraph 1, how long does methane typically stay in the atmosphere?",
+            "options": {
+              "A": "About 12 years",
+              "B": "About 20 years",
+              "C": "About 80 years",
+              "D": "Over 1,000 years"
+            },
+            "answer": "A"
+          },
+          {
+            "number": 16,
+            "questionHtml": "Which of the following best summarizes paragraph 3?",
+            "options": {
+              "A": "Three main sectors drive methane emissions, and most practical fixes are affordable.",
+              "B": "Agriculture is the only sector capable of reducing methane before 2030.",
+              "C": "Fixing oil and gas leaks is too expensive for energy companies to attempt.",
+              "D": "Rice farming should be banned worldwide to stop global warming."
+            },
+            "answer": "A"
+          },
+          {
+            "number": 17,
+            "questionHtml": "What can be inferred from paragraph 2 about current national climate pledges?",
+            "options": {
+              "A": "They are currently insufficient to reach the 2030 Global Methane Pledge target.",
+              "B": "They have already exceeded the 30% reduction target ahead of schedule.",
+              "C": "They rely entirely on planting trees rather than cutting methane.",
+              "D": "They ignore public health and food production benefits."
+            },
+            "answer": "A"
+          },
+          {
+            "number": 18,
+            "questionHtml": "Which of the following best serves as the title for the passage?",
+            "options": {
+              "A": "Why Carbon Dioxide Is Harmless to the Climate",
+              "B": "Cutting Methane Emissions: A Fast, Affordable Climate Solution",
+              "C": "The History of Rice Cultivation in Asia",
+              "D": "How Landfills Replaced Renewable Energy"
+            },
+            "answer": "B"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "tasks": [
+      {
+        "id": "task1",
+        "number": 1,
+        "meta": "Paragraph Writing – 120–150 words",
+        "prompt": "Write a paragraph about practical actions high school students can take to reduce their carbon footprint.",
+        "outline": "Suggested outline: (1) Topic sentence introducing the problem of global warming; (2) Two or three daily actions (cycling/public transport, saving electricity, cutting food & plastic waste); (3) Concluding sentence.",
+        "sample": "Although global warming is a massive challenge, high school students can take practical steps every day to shrink their carbon footprint. First, choosing to walk, cycle, or take public buses instead of riding petrol motorbikes significantly lowers carbon dioxide emissions. Second, saving electricity at home and school—by turning off unused lights, fans, and air conditioners—reduces dependence on fossil-fuel power plants. Finally, carrying reusable water bottles and avoiding food waste helps cut methane emissions from landfills. In short, small, consistent green habits among young people can make a meaningful difference for our planet's future."
+      },
+      {
+        "id": "task2",
+        "number": 2,
+        "meta": "Formal Proposal Email – 150–180 words",
+        "prompt": "Write a formal email to your school principal proposing a \"Green Classroom\" campaign to reduce energy use and waste at Ham Rong High School.",
+        "outline": "Required structure: Salutation -> Paragraph 1 (Purpose) -> Paragraph 2 (Proposed measures: turning off lights/AC, sorting waste, planting corridor greenery) -> Paragraph 3 (Expected environmental impact & sign-off).",
+        "sample": "Dear Principal, I am writing on behalf of the Environment Club to propose launching a \"Green Classroom\" campaign at Ham Rong High School next month to reduce energy waste and plastic pollution. Under this initiative, each class would appoint two student monitors to switch off lights and fans during breaks, place separate bins for paper and plastic recycling, and care for potted plants along the corridors. Reducing wasted electricity and sorting recyclables will lower school utility costs while building eco-friendly habits among students. We would be grateful for your approval to begin this campaign. Yours sincerely, Hoang Bao Ngoc."
+      }
+    ]
+  },
+  "speaking": {
+    "topics": [
+      {
+        "number": 1,
+        "title": "Main human causes of global warming",
+        "ideas": [
+          "Idea 1 – Burning fossil fuels: Coal, oil, and gas for electricity and transport release CO2.",
+          "Idea 2 – Deforestation: Cutting down forests reduces Earth's ability to absorb carbon.",
+          "Idea 3 – Farming & waste: Livestock, rice paddies, and landfills emit potent methane."
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Consequences of global warming in Viet Nam",
+        "ideas": [
+          "Idea 1 – Extreme weather: More intense heatwaves, droughts, and tropical storms.",
+          "Idea 2 – Rising sea levels: Threatens coastal provinces and the Mekong Delta.",
+          "Idea 3 – Agriculture & health: Damages crops and increases heat-related illnesses."
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Switching to renewable energy",
+        "ideas": [
+          "Idea 1 – Clean alternatives: Solar, wind, and hydro power produce minimal emissions.",
+          "Idea 2 – Long-term savings: Rooftop solar panels cut school and household electricity bills.",
+          "Idea 3 – Cleaner air: Reduces smog and protects public respiratory health."
+        ]
+      },
+      {
+        "number": 4,
+        "title": "How students can shrink their carbon footprint",
+        "ideas": [
+          "Idea 1 – Green transport: Walk, cycle, or use buses instead of motorbikes for short trips.",
+          "Idea 2 – Energy habits: Turn off fans, lights, and AC units when leaving classrooms.",
+          "Idea 3 – Zero-waste lunches: Use reusable bottles and avoid single-use plastics."
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Why protecting forests is essential",
+        "ideas": [
+          "Idea 1 – Natural carbon sinks: Trees absorb CO2 and release fresh oxygen.",
+          "Idea 2 – Flood prevention: Forest roots hold soil and reduce landslides.",
+          "Idea 3 – Biodiversity: Preserves habitats for thousands of wild species."
+        ]
+      }
+    ]
+  }
+}

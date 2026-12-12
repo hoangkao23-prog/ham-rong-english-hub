@@ -1,0 +1,142 @@
+{
+  "school": "Trường THPT Hàm Rồng",
+  "department": "Sở GD&ĐT Thanh Hóa • Tổ Tiếng Anh",
+  "curriculum": "Global Success (Kết nối tri thức với cuộc sống)",
+  "academicYear": "2026 – 2027",
+  "grades": [
+    {
+      "grade": 10,
+      "label": "Tiếng Anh 10",
+      "subtitle": "Global Success 10 • Nền tảng 6 kỹ năng THPT",
+      "status": "coming-soon",
+      "units": []
+    },
+    {
+      "grade": 11,
+      "label": "Tiếng Anh 11",
+      "subtitle": "Global Success 11 • Chuyên đề bổ trợ 6 kỹ năng & Audio chuẩn",
+      "status": "active",
+      "units": [
+        {
+          "id": "g11-u04",
+          "unitNumber": 4,
+          "title": "ASEAN AND VIET NAM",
+          "grammarTopic": "Gerunds (V-ing) as Subjects and Objects",
+          "dataFile": "data/grade11/unit04.json",
+          "audioFile": "audio/grade11/Unit_4_ASEAN_and_Viet_Nam_Listening_Complete.mp3",
+          "stats": {
+            "vocabWords": 30,
+            "listeningQuestions": 15,
+            "readingQuestions": 18,
+            "writingTasks": 2,
+            "speakingTopics": 5
+          },
+          "status": "ready"
+        },
+        {
+          "id": "g11-u05",
+          "unitNumber": 5,
+          "title": "GLOBAL WARMING",
+          "grammarTopic": "Present Participle Clauses (V-ing) vs. Past Participle Clauses (V3/ed)",
+          "dataFile": "data/grade11/unit05.json",
+          "audioFile": "audio/grade11/Unit_5_Global_Warming_Listening_Complete.mp3",
+          "stats": {
+            "vocabWords": 30,
+            "listeningQuestions": 15,
+            "readingQuestions": 18,
+            "writingTasks": 2,
+            "speakingTopics": 5
+          },
+          "status": "ready"
+        },
+        {
+          "id": "g11-u06",
+          "unitNumber": 6,
+          "title": "PRESERVING OUR HERITAGE",
+          "grammarTopic": "To-infinitive Clauses (Mệnh đề nguyên mẫu có 'to')",
+          "dataFile": "data/grade11/unit06.json",
+          "audioFile": "audio/grade11/Unit_6_Preserving_Our_Heritage_Listening_Complete.mp3",
+          "stats": {
+            "vocabWords": 30,
+            "listeningQuestions": 15,
+            "readingQuestions": 18,
+            "writingTasks": 2,
+            "speakingTopics": 5
+          },
+          "status": "ready"
+        },
+        {
+          "id": "g11-u07",
+          "unitNumber": 7,
+          "title": "EDUCATION OPTIONS FOR SCHOOL-LEAVERS",
+          "grammarTopic": "Perfect Gerunds & Perfect Participle Clauses (Having + V3/ed)",
+          "dataFile": "data/grade11/unit07.json",
+          "audioFile": "audio/grade11/Unit_7_Education_Options_for_School_Leavers_Listening_Complete.mp3",
+          "stats": {
+            "vocabWords": 30,
+            "listeningQuestions": 15,
+            "readingQuestions": 18,
+            "writingTasks": 2,
+            "speakingTopics": 5
+          },
+          "status": "ready"
+        },
+        {
+          "id": "g11-u08",
+          "unitNumber": 8,
+          "title": "BECOMING INDEPENDENT",
+          "grammarTopic": "CLEFT SENTENCES (IT IS/WAS ... THAT/WHO ...)",
+          "dataFile": "data/grade11/unit08.json",
+          "audioFile": "audio/grade11/Unit_8_Becoming_Independent_Listening_Complete.mp3",
+          "stats": {
+            "vocabWords": 30,
+            "listeningQuestions": 15,
+            "readingQuestions": 18,
+            "writingTasks": 2,
+            "speakingTopics": 5
+          },
+          "status": "ready"
+        },
+        {
+          "id": "g11-u09",
+          "unitNumber": 9,
+          "title": "SOCIAL ISSUES",
+          "grammarTopic": "LINKING WORDS AND PHRASES",
+          "dataFile": "data/grade11/unit09.json",
+          "audioFile": "audio/grade11/Unit_9_Social_Issues_Listening_Complete.mp3",
+          "stats": {
+            "vocabWords": 30,
+            "listeningQuestions": 15,
+            "readingQuestions": 18,
+            "writingTasks": 2,
+            "speakingTopics": 5
+          },
+          "status": "ready"
+        },
+        {
+          "id": "g11-u10",
+          "unitNumber": 10,
+          "title": "THE ECOSYSTEM",
+          "grammarTopic": "COMPOUND NOUNS (DANH TỪ GHÉP)",
+          "dataFile": "data/grade11/unit10.json",
+          "audioFile": "audio/grade11/Unit_10_The_Ecosystem_Listening_Complete.mp3",
+          "stats": {
+            "vocabWords": 30,
+            "listeningQuestions": 15,
+            "readingQuestions": 18,
+            "writingTasks": 2,
+            "speakingTopics": 5
+          },
+          "status": "ready"
+        }
+      ]
+    },
+    {
+      "grade": 12,
+      "label": "Tiếng Anh 12",
+      "subtitle": "Global Success 12 • Luyện thi Tốt nghiệp THPT & IELTS cơ bản",
+      "status": "coming-soon",
+      "units": []
+    }
+  ]
+}

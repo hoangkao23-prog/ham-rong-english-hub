@@ -1,0 +1,1248 @@
+{
+  "id": "g11-u08",
+  "grade": 11,
+  "unitNumber": 8,
+  "title": "BECOMING INDEPENDENT",
+  "schoolInfo": "SỞ GD&ĐT THANH HÓA • TRƯỜNG THPT HÀM RỒNG • TỔ TIẾNG ANH",
+  "academicYear": "2026 – 2027",
+  "grammarTopic": "CLEFT SENTENCES (IT IS/WAS ... THAT/WHO ...)",
+  "audioFile": "audio/grade11/Unit_8_Becoming_Independent_Listening_Complete.mp3",
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "achieve",
+        "pos": "v",
+        "ipa": "/əˈtʃiːv/",
+        "meaning": "đạt được"
+      },
+      {
+        "word": "management",
+        "pos": "n",
+        "ipa": "/ˈmænɪdʒmənt/",
+        "meaning": "sự quản lý"
+      },
+      {
+        "word": "budget",
+        "pos": "n/v",
+        "ipa": "/ˈbʌdʒɪt/",
+        "meaning": "ngân sách; lập ngân sách"
+      },
+      {
+        "word": "motivate",
+        "pos": "v",
+        "ipa": "/ˈməʊtɪveɪt/",
+        "meaning": "thúc đẩy, tạo động lực"
+      },
+      {
+        "word": "confidence",
+        "pos": "n",
+        "ipa": "/ˈkɒnfɪdəns/",
+        "meaning": "sự tự tin"
+      },
+      {
+        "word": "organized",
+        "pos": "adj",
+        "ipa": "/ˈɔːɡənaɪzd/",
+        "meaning": "có tổ chức, ngăn nắp"
+      },
+      {
+        "word": "decision",
+        "pos": "n",
+        "ipa": "/dɪˈsɪʒn/",
+        "meaning": "quyết định"
+      },
+      {
+        "word": "practical",
+        "pos": "adj",
+        "ipa": "/ˈpræktɪkl/",
+        "meaning": "thực tế, thiết thực"
+      },
+      {
+        "word": "dependable",
+        "pos": "adj",
+        "ipa": "/dɪˈpendəbl/",
+        "meaning": "đáng tin cậy"
+      },
+      {
+        "word": "responsibility",
+        "pos": "n",
+        "ipa": "/rɪˌspɒnsəˈbɪləti/",
+        "meaning": "trách nhiệm"
+      },
+      {
+        "word": "discipline",
+        "pos": "n",
+        "ipa": "/ˈdɪsəplɪn/",
+        "meaning": "tính kỷ luật"
+      },
+      {
+        "word": "schedule",
+        "pos": "n",
+        "ipa": "/ˈʃedjuːl/",
+        "meaning": "lịch trình, thời gian biểu"
+      },
+      {
+        "word": "financial",
+        "pos": "adj",
+        "ipa": "/faɪˈnænʃl/",
+        "meaning": "thuộc tài chính"
+      },
+      {
+        "word": "self-motivated",
+        "pos": "adj",
+        "ipa": "/ˌself ˈməʊtɪveɪtɪd/",
+        "meaning": "có động lực tự thân"
+      },
+      {
+        "word": "independent",
+        "pos": "adj",
+        "ipa": "/ˌɪndɪˈpendənt/",
+        "meaning": "độc lập, tự lập"
+      },
+      {
+        "word": "self-study",
+        "pos": "n",
+        "ipa": "/ˌself ˈstʌdi/",
+        "meaning": "sự tự học"
+      },
+      {
+        "word": "life skill",
+        "pos": "n",
+        "ipa": "/ˈlaɪf skɪl/",
+        "meaning": "kỹ năng sống"
+      },
+      {
+        "word": "trust",
+        "pos": "v/n",
+        "ipa": "/trʌst/",
+        "meaning": "tin tưởng; niềm tin"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "word": "carry out",
+        "pos": "phr v",
+        "ipa": "/ˈkæri aʊt/",
+        "meaning": "tiến hành, thực hiện"
+      },
+      {
+        "word": "come up with",
+        "pos": "phr v",
+        "ipa": "/kʌm ʌp wɪð/",
+        "meaning": "nghĩ ra (ý tưởng, giải pháp)"
+      },
+      {
+        "word": "deal with",
+        "pos": "phr v",
+        "ipa": "/diːl wɪð/",
+        "meaning": "giải quyết, đối phó"
+      },
+      {
+        "word": "get around",
+        "pos": "phr v",
+        "ipa": "/ɡet əˈraʊnd/",
+        "meaning": "đi lại, xoay xở"
+      },
+      {
+        "word": "move on to",
+        "pos": "phr v",
+        "ipa": "/muːv ɒn tuː/",
+        "meaning": "chuyển sang (việc khác)"
+      },
+      {
+        "word": "write down",
+        "pos": "phr v",
+        "ipa": "/raɪt daʊn/",
+        "meaning": "viết ra, ghi chú lại"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "word": "at a loss",
+        "pos": "phr",
+        "ipa": "/æt ə lɒs/",
+        "meaning": "lúng túng, bối rối"
+      },
+      {
+        "word": "in charge of",
+        "pos": "phr",
+        "ipa": "/ɪn tʃɑːdʒ əv/",
+        "meaning": "chịu trách nhiệm về"
+      },
+      {
+        "word": "on one's own",
+        "pos": "phr",
+        "ipa": "/ɒn wʌnz əʊn/",
+        "meaning": "tự mình, một mình"
+      },
+      {
+        "word": "out of habit",
+        "pos": "phr",
+        "ipa": "/aʊt əv ˈhæbɪt/",
+        "meaning": "theo thói quen"
+      },
+      {
+        "word": "under pressure",
+        "pos": "phr",
+        "ipa": "/ˈʌndə ˈpreʃə(r)/",
+        "meaning": "chịu áp lực"
+      },
+      {
+        "word": "without help",
+        "pos": "phr",
+        "ipa": "/wɪˈðaʊt help/",
+        "meaning": "không cần trợ giúp"
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "depend",
+        "rootPos": "v",
+        "rootRaw": "depend (v)",
+        "derivatives": [
+          {
+            "word": "independent",
+            "pos": "adj",
+            "ipa": "/ˌɪndɪˈpendənt/",
+            "raw": "independent (adj) /ˌɪndɪˈpendənt/"
+          },
+          {
+            "word": "independence",
+            "pos": "n",
+            "ipa": "",
+            "raw": "independence (n)"
+          }
+        ],
+        "pattern": "get into the habit of (doing sth): tạo thói quen"
+      },
+      {
+        "root": "responsible",
+        "rootPos": "adj",
+        "rootRaw": "responsible (adj)",
+        "derivatives": [
+          {
+            "word": "responsibility",
+            "pos": "n",
+            "ipa": "/rɪˌspɒnsəˈbɪləti/",
+            "raw": "responsibility (n) /rɪˌspɒnsəˈbɪləti/"
+          },
+          {
+            "word": "irresponsible",
+            "pos": "adj",
+            "ipa": "",
+            "raw": "irresponsible (adj)"
+          }
+        ],
+        "pattern": "make use of (sth): tận dụng"
+      },
+      {
+        "root": "manage",
+        "rootPos": "v",
+        "rootRaw": "manage (v)",
+        "derivatives": [
+          {
+            "word": "management",
+            "pos": "n",
+            "ipa": "/ˈmænɪdʒmənt/",
+            "raw": "management (n) /ˈmænɪdʒmənt/"
+          },
+          {
+            "word": "manageable",
+            "pos": "adj",
+            "ipa": "",
+            "raw": "manageable (adj)"
+          }
+        ],
+        "pattern": "be responsible for (doing sth): chịu trách nhiệm"
+      },
+      {
+        "root": "motivate",
+        "rootPos": "v",
+        "rootRaw": "motivate (v)",
+        "derivatives": [
+          {
+            "word": "motivation",
+            "pos": "n",
+            "ipa": "/ˌməʊtɪˈveɪʃn/",
+            "raw": "motivation (n) /ˌməʊtɪˈveɪʃn/"
+          },
+          {
+            "word": "motivated",
+            "pos": "adj",
+            "ipa": "",
+            "raw": "motivated (adj)"
+          }
+        ],
+        "pattern": "base sth on (facts): dựa trên"
+      },
+      {
+        "root": "confident",
+        "rootPos": "adj",
+        "rootRaw": "confident (adj)",
+        "derivatives": [
+          {
+            "word": "confidence",
+            "pos": "n",
+            "ipa": "/ˈkɒnfɪdəns/",
+            "raw": "confidence (n) /ˈkɒnfɪdəns/"
+          },
+          {
+            "word": "confidently",
+            "pos": "adv",
+            "ipa": "",
+            "raw": "confidently (adv)"
+          }
+        ],
+        "pattern": "make an effort to (do sth): nỗ lực"
+      },
+      {
+        "root": "decide",
+        "rootPos": "v",
+        "rootRaw": "decide (v)",
+        "derivatives": [
+          {
+            "word": "decision",
+            "pos": "n",
+            "ipa": "/dɪˈsɪʒn/",
+            "raw": "decision (n) /dɪˈsɪʒn/"
+          },
+          {
+            "word": "decisive",
+            "pos": "adj",
+            "ipa": "",
+            "raw": "decisive (adj)"
+          }
+        ],
+        "pattern": "rely on (sb/sth): phụ thuộc vào"
+      },
+      {
+        "root": "honest",
+        "rootPos": "adj",
+        "rootRaw": "honest (adj)",
+        "derivatives": [
+          {
+            "word": "honesty",
+            "pos": "n",
+            "ipa": "/ˈɒnəsti/",
+            "raw": "honesty (n) /ˈɒnəsti/"
+          },
+          {
+            "word": "dishonest",
+            "pos": "adj",
+            "ipa": "",
+            "raw": "dishonest (adj)"
+          }
+        ],
+        "pattern": "count towards (sth): được tính vào"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "ex-a",
+        "letter": "A",
+        "title": "Complete using the words in the box: budget, schedule, dependable, self-motivated, confidence, discipline",
+        "type": "fill",
+        "wordBank": [
+          "budget",
+          "schedule",
+          "dependable",
+          "self-motivated",
+          "confidence",
+          "discipline"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Learning to cook and manage a monthly ____________ helps teenagers prepare for university life.",
+            "cue": "",
+            "answer": "budget"
+          },
+          {
+            "number": 2,
+            "promptHtml": "Minh is very ____________; he always keeps his promises and completes group tasks on time.",
+            "cue": "",
+            "answer": "dependable"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Following a clear daily ____________ prevents students from staying up late before exams.",
+            "cue": "",
+            "answer": "schedule"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Because she is ____________, Lan does not need her parents to remind her to review her lessons.",
+            "cue": "",
+            "answer": "self-motivated"
+          },
+          {
+            "number": 5,
+            "promptHtml": "Speaking in front of the class regularly builds students&#x27; ____________ and communication skills.",
+            "cue": "",
+            "answer": "confidence"
+          }
+        ]
+      },
+      {
+        "id": "ex-b",
+        "letter": "B",
+        "title": "Complete using the correct form of the phrasal verbs: carry out, come up with, deal with, get around, write down",
+        "type": "fill",
+        "wordBank": [
+          "carry out",
+          "come up with",
+          "deal with",
+          "get around",
+          "write down"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Whenever you attend a study workshop, ____________ the key tips so you can review them later.",
+            "cue": "",
+            "answer": "write down"
+          },
+          {
+            "number": 2,
+            "promptHtml": "Living away from home teaches young people how to ____________ unexpected problems calmly.",
+            "cue": "",
+            "answer": "deal with"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Our team ____________ a practical plan to balance part-time jobs with schoolwork.",
+            "cue": "",
+            "answer": "came up with"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Using public buses makes it easy for students to ____________ the city without a motorbike.",
+            "cue": "",
+            "answer": "get around"
+          },
+          {
+            "number": 5,
+            "promptHtml": "Before moving to a new city, you should ____________ research on living costs and transport.",
+            "cue": "",
+            "answer": "carry out"
+          }
+        ]
+      },
+      {
+        "id": "ex-c",
+        "letter": "C",
+        "title": "Complete using the prepositional phrases: on her own, in charge of, under pressure, out of habit, at a loss",
+        "type": "fill",
+        "wordBank": [
+          "on her own",
+          "in charge of",
+          "under pressure",
+          "out of habit",
+          "at a loss"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "My older sister moved to Ha Noi and has lived ____________ since her first year at college.",
+            "cue": "",
+            "answer": "on her own"
+          },
+          {
+            "number": 2,
+            "promptHtml": "As class monitor, Nam is ____________ organizing weekly volunteer activities.",
+            "cue": "",
+            "answer": "in charge of"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Even when working ____________ before final exams, Mai stays calm and follows her checklist.",
+            "cue": "",
+            "answer": "under pressure"
+          },
+          {
+            "number": 4,
+            "promptHtml": "At first, Tom felt ____________ when his washing machine broke down, but he soon fixed it.",
+            "cue": "",
+            "answer": "at a loss"
+          },
+          {
+            "number": 5,
+            "promptHtml": "Checking her to-do list every morning has become something Linh does ____________.",
+            "cue": "",
+            "answer": "out of habit"
+          }
+        ]
+      },
+      {
+        "id": "ex-d",
+        "letter": "D",
+        "title": "Write the correct form of the word in brackets.",
+        "type": "fill",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Developing financial ____________ is an essential step towards becoming an adult. (INDEPENDENT)",
+            "cue": "INDEPENDENT",
+            "answer": "independence"
+          },
+          {
+            "number": 2,
+            "promptHtml": "Parents should gradually give teenagers more ____________ for household chores. (RESPONSIBLE)",
+            "cue": "RESPONSIBLE",
+            "answer": "responsibility"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Good time ____________ allows students to enjoy hobbies without falling behind at school. (MANAGE)",
+            "cue": "MANAGE",
+            "answer": "management"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Setting small, achievable goals increases your ____________ to study every day. (MOTIVATE)",
+            "cue": "MOTIVATE",
+            "answer": "motivation"
+          },
+          {
+            "number": 5,
+            "promptHtml": "It is important to make a ____________ choice rather than following your friends blindly. (DECIDE)",
+            "cue": "DECIDE",
+            "answer": "decisive"
+          }
+        ]
+      },
+      {
+        "id": "ex-e",
+        "letter": "E",
+        "title": "Fill in each blank with ONE suitable preposition.",
+        "type": "fill",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Students should get into the habit _____ preparing their school bags the night before.",
+            "cue": "",
+            "answer": "of"
+          },
+          {
+            "number": 2,
+            "promptHtml": "You can make use _____ free online calendars to track assignment deadlines.",
+            "cue": "",
+            "answer": "of"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Teenagers should not rely _____ their parents to wake them up every morning.",
+            "cue": "",
+            "answer": "on"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Every member of the household is responsible _____ keeping the shared kitchen tidy.",
+            "cue": "",
+            "answer": "for"
+          },
+          {
+            "number": 5,
+            "promptHtml": "Smart shoppers always base their buying decisions _____ real needs rather than advertisements.",
+            "cue": "",
+            "answer": "on"
+          }
+        ]
+      }
+    ]
+  },
+  "grammar": {
+    "topic": "CLEFT SENTENCES (IT IS/WAS ... THAT/WHO ...)",
+    "referenceNotes": [],
+    "referenceTable": {
+      "headers": [
+        "Focus / Thành phần nhấn mạnh",
+        "Structure & Usage",
+        "Example"
+      ],
+      "rows": [
+        [
+          "Subject (Chủ ngữ chỉ người)",
+          "It is / was + S (người) + who / that + V ...",
+          "It was my mother who taught me how to cook."
+        ],
+        [
+          "Subject (Chủ ngữ chỉ vật)",
+          "It is / was + S (vật) + that + V ...",
+          "It is good time management that reduces exam stress."
+        ],
+        [
+          "Object (Tân ngữ)",
+          "It is / was + O + that / who(m) + S + V ...",
+          "It is a budgeting app that Hoa uses to track spending."
+        ],
+        [
+          "Adverbial (Trạng ngữ thời gian/nơi chốn/cách thức)",
+          "It is / was + Adv (time/place/manner) + that + S + V ...",
+          "It was last summer that Nam started his part-time job."
+        ]
+      ]
+    },
+    "exercises": [
+      {
+        "id": "ex-a",
+        "letter": "A",
+        "title": "Complete the cleft sentences with who or that.",
+        "type": "fill",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "It is time-management skills __________ help Grade 11 students balance study and rest.",
+            "cue": "",
+            "answer": "that"
+          },
+          {
+            "number": 2,
+            "promptHtml": "It was my elder brother __________ showed me how to repair a bicycle tyre.",
+            "cue": "",
+            "answer": "who / that"
+          },
+          {
+            "number": 3,
+            "promptHtml": "It is by doing chores daily __________ teenagers learn to take care of themselves.",
+            "cue": "",
+            "answer": "that"
+          },
+          {
+            "number": 4,
+            "promptHtml": "It was at the summer camp __________ Linh made many independent friends.",
+            "cue": "",
+            "answer": "that"
+          },
+          {
+            "number": 5,
+            "promptHtml": "It is the school counsellor __________ advises students on stress and study habits.",
+            "cue": "",
+            "answer": "who / that"
+          }
+        ]
+      },
+      {
+        "id": "ex-b",
+        "letter": "B",
+        "title": "Choose the correct option (A, B, C, or D) to complete each sentence.",
+        "type": "mcq",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "It ______ Nam&#x27;s self-discipline that helped him win the scholarship last month.",
+            "options": {
+              "A": "is",
+              "B": "was",
+              "C": "were",
+              "D": "has"
+            },
+            "answer": "B"
+          },
+          {
+            "number": 2,
+            "promptHtml": "It is ______ who usually plans our weekly family meals.",
+            "options": {
+              "A": "my sister",
+              "B": "her",
+              "C": "them",
+              "D": "mine"
+            },
+            "answer": "A"
+          },
+          {
+            "number": 3,
+            "promptHtml": "It was in 2025 ______ the youth centre launched its financial literacy workshop.",
+            "options": {
+              "A": "where",
+              "B": "who",
+              "C": "that",
+              "D": "which"
+            },
+            "answer": "C"
+          },
+          {
+            "number": 4,
+            "promptHtml": "It is ______ that teenagers need most when they start living away from home.",
+            "options": {
+              "A": "practical skills",
+              "B": "practically",
+              "C": "practice",
+              "D": "to practical"
+            },
+            "answer": "A"
+          },
+          {
+            "number": 5,
+            "promptHtml": "Was it you ______ fixed the broken study lamp yesterday evening?",
+            "options": {
+              "A": "whom",
+              "B": "whose",
+              "C": "what",
+              "D": "who"
+            },
+            "answer": "D"
+          }
+        ]
+      },
+      {
+        "id": "ex-c",
+        "letter": "C",
+        "title": "Find and correct ONE mistake in each sentence.",
+        "type": "mistake",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "It were my parents who encouraged me to join the summer volunteer trip.",
+            "answer": "were -> was"
+          },
+          {
+            "number": 2,
+            "promptHtml": "It is a daily to-do list what keeps me focused on my most important tasks.",
+            "answer": "what -> that"
+          },
+          {
+            "number": 3,
+            "promptHtml": "It was at the library where Hoa finished her independent research project.",
+            "answer": "where -> that"
+          },
+          {
+            "number": 4,
+            "promptHtml": "It is by practising regularly which young people gain real confidence.",
+            "answer": "which -> that"
+          },
+          {
+            "number": 5,
+            "promptHtml": "It was Minh&#x27;s older cousin whom taught him how to open a savings account.",
+            "answer": "whom -> who / that"
+          }
+        ]
+      },
+      {
+        "id": "ex-d",
+        "letter": "D",
+        "title": "Rewrite each sentence using a cleft sentence focusing on the underlined part. (10 sentences)",
+        "type": "rewrite",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "<u class=\"u-hl\">My father</u> taught me how to manage pocket money wisely.",
+            "starter": "",
+            "answer": "It was my father who/that taught me how to manage pocket money wisely."
+          },
+          {
+            "number": 2,
+            "promptHtml": "Good students use <u class=\"u-hl\">a weekly planner</u> to avoid missing deadlines.",
+            "starter": "",
+            "answer": "It is a weekly planner that good students use to avoid missing deadlines."
+          },
+          {
+            "number": 3,
+            "promptHtml": "Hoa learned to cook traditional dishes <u class=\"u-hl\">during the summer holiday</u>.",
+            "starter": "",
+            "answer": "It was during the summer holiday that Hoa learned to cook traditional dishes."
+          },
+          {
+            "number": 4,
+            "promptHtml": "<u class=\"u-hl\">Lack of sleep</u> causes many teenagers to lose concentration in class.",
+            "starter": "",
+            "answer": "It is lack of sleep that causes many teenagers to lose concentration in class."
+          },
+          {
+            "number": 5,
+            "promptHtml": "Nam always asks <u class=\"u-hl\">his homeroom teacher</u> for advice before making big decisions.",
+            "starter": "",
+            "answer": "It is his homeroom teacher who(m)/that Nam always asks for advice before making big decisions."
+          },
+          {
+            "number": 6,
+            "promptHtml": "Teenagers become truly independent <u class=\"u-hl\">by taking responsibility for their mistakes</u>.",
+            "starter": "",
+            "answer": "It is by taking responsibility for their mistakes that teenagers become truly independent."
+          },
+          {
+            "number": 7,
+            "promptHtml": "We attended an inspiring workshop on life skills <u class=\"u-hl\">at the Youth Cultural House</u>.",
+            "starter": "",
+            "answer": "It was at the Youth Cultural House that we attended an inspiring workshop on life skills."
+          },
+          {
+            "number": 8,
+            "promptHtml": "<u class=\"u-hl\">Mai</u> organized the peer-mentoring club for Grade 10 students.",
+            "starter": "",
+            "answer": "It was Mai who/that organized the peer-mentoring club for Grade 10 students."
+          },
+          {
+            "number": 9,
+            "promptHtml": "Saving ten percent of your allowance helps you build <u class=\"u-hl\">an emergency fund</u>.",
+            "starter": "",
+            "answer": "It is an emergency fund that saving ten percent of your allowance helps you build."
+          },
+          {
+            "number": 10,
+            "promptHtml": "Did <u class=\"u-hl\">your classmate</u> design this time-tracking schedule for our group?",
+            "starter": "",
+            "answer": "Was it your classmate who/that designed this time-tracking schedule for our group?"
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "audioFile": "audio/grade11/Unit_8_Becoming_Independent_Listening_Complete.mp3",
+    "instructions": [
+      "Do NOT open or begin answering the listening tasks until you are told to do so.",
+      "Answer ALL questions (1–15) while you are listening; you will hear each recording ONCE only.",
+      "Before each section, you will be given time to read the questions and check your answers afterwards.",
+      "Write your answers clearly in the spaces provided on this question paper. Spelling counts for completion tasks."
+    ],
+    "section1": {
+      "title": "Section 1 • Questions 1–5",
+      "prompt": "Complete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "items": [
+        {
+          "text": "1. Workshop title: Smart Independence for ____________",
+          "questionNumber": 1,
+          "answer": "Teenagers"
+        },
+        {
+          "text": "2. Date: Saturday, ____________ October",
+          "questionNumber": 2,
+          "answer": "18th"
+        },
+        {
+          "text": "3. Key topic 1: Using a ____________ to plan weekly study hours",
+          "questionNumber": 3,
+          "answer": "planner"
+        },
+        {
+          "text": "4. Key topic 2: Saving ____________% of monthly pocket money",
+          "questionNumber": 4,
+          "answer": "20"
+        },
+        {
+          "text": "5. Registration fee: ____________ VND (free for club members)",
+          "questionNumber": 5,
+          "answer": "50,000"
+        }
+      ]
+    },
+    "section2": {
+      "title": "Section 2 • Questions 6–10",
+      "prompt": "Listen to a school counsellor talking about becoming independent and choose the correct letter, A, B, or C.",
+      "questions": [
+        {
+          "number": 6,
+          "question": "According to the counsellor, what is the first step towards independence?",
+          "options": {
+            "A": "Moving out immediately",
+            "B": "Managing daily routines",
+            "C": "Finding a full-time job"
+          },
+          "answer": "B"
+        },
+        {
+          "number": 7,
+          "question": "Why do many teenagers struggle with time management?",
+          "options": {
+            "A": "They have too few subjects.",
+            "B": "They spend too much time on phones.",
+            "C": "They wake up too early."
+          },
+          "answer": "B"
+        },
+        {
+          "number": 8,
+          "question": "What does the speaker advise students to do before buying something expensive?",
+          "options": {
+            "A": "Wait for 48 hours to think",
+            "B": "Borrow money from classmates",
+            "C": "Ask a teacher for permission"
+          },
+          "answer": "A"
+        },
+        {
+          "number": 9,
+          "question": "How can parents best support teenagers' independence?",
+          "options": {
+            "A": "Do all their laundry and cooking",
+            "B": "Let them make small decisions",
+            "C": "Control every hour of their schedule"
+          },
+          "answer": "B"
+        },
+        {
+          "number": 10,
+          "question": "Where can students sign up for one-to-one life-skills coaching?",
+          "options": {
+            "A": "Room 105",
+            "B": "The school canteen",
+            "C": "The main library"
+          },
+          "answer": "A"
+        }
+      ]
+    },
+    "section3": {
+      "title": "Section 3 • Questions 11–15",
+      "prompt": "Complete the summary below. Write ONE WORD ONLY for each answer.",
+      "summary": "Two Grade 11 friends, Huy and Anna, are preparing for a two-week summer camp. Huy wants to learn how to (11) ____________ simple meals without relying on fast food. Anna reminds him to pack a small first-aid (12) ____________ and a reusable water bottle. They also decide to set a daily (13) ____________ limit of 100,000 VND for snacks and souvenirs. To stay organized, Anna creates a shared (14) ____________ on her phone so they will not forget any items. Finally, they agree to call their (15) ____________ every Sunday evening to share updates.",
+      "answers": {
+        "11": "cook",
+        "12": "kit",
+        "13": "spending",
+        "14": "checklist",
+        "15": "parents"
+      }
+    },
+    "tapescripts": {
+      "section1": {
+        "narrator": "Narrator: You will hear a conversation between a student and a youth centre coordinator about a life-skills workshop. First, you have 30 seconds to look at questions 1 to 5.",
+        "dialogue": [
+          {
+            "speaker": "Coordinator",
+            "text": "Good afternoon! Are you calling about our Smart Independence for Teenagers workshop?"
+          },
+          {
+            "speaker": "Student",
+            "text": "Yes! When is it?"
+          },
+          {
+            "speaker": "Coordinator",
+            "text": "It's on Saturday, the 18th of October. In the morning, we teach students how to use a weekly planner for study hours. In the afternoon, we show you how to save 20 percent of your monthly pocket money. The registration fee is 50,000 VND, though it's free for club members."
+          }
+        ]
+      },
+      "section2": {
+        "narrator": "Narrator: You will hear a school counsellor talking about becoming independent. First, you have 30 seconds to look at questions 6 to 10.",
+        "dialogue": [
+          {
+            "speaker": "Counsellor",
+            "text": "Becoming independent starts with managing your daily routines, not moving out right away. Many teens struggle with time because phone notifications interrupt their focus. For spending, wait 48 hours before buying expensive items so you avoid impulse shopping. Parents can help most by letting teens make small everyday choices. If you want one-to-one life-skills coaching, sign up at Room 105."
+          }
+        ]
+      },
+      "section3": {
+        "narrator": "Narrator: You will hear two friends, Huy and Anna, preparing for a summer camp. First, you have 30 seconds to look at questions 11 to 15.",
+        "dialogue": [
+          {
+            "speaker": "Huy",
+            "text": "Anna, I want to learn how to cook simple meals at camp instead of eating fast food."
+          },
+          {
+            "speaker": "Anna",
+            "text": "Good idea! Don't forget a small first-aid kit and a water bottle. Let's also set a daily spending limit of 100,000 VND. I've made a shared checklist on my phone so we don't miss anything."
+          },
+          {
+            "speaker": "Huy",
+            "text": "Great, and let's call our parents every Sunday evening!"
+          }
+        ]
+      }
+    }
+  },
+  "reading": {
+    "passages": [
+      {
+        "number": 1,
+        "instruction": "Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions from 1 to 8.",
+        "title": "FINANCIAL LITERACY: A KEY TO YOUTH INDEPENDENCE",
+        "paragraphsHtml": [
+          "Becoming independent is not only about cooking meals or washing clothes; it also requires knowing how to manage money wisely. According to the Organisation for Economic Co-operation and Development (OECD), improving students&#x27; financial literacy brings immediate benefits to their daily money management and helps them make smarter financial decisions as they grow into adults.",
+          "Findings from the PISA 2022 assessment of 15-year-old students reveal a clear link between financial knowledge and responsible habits. High performers in financial literacy are 72% more likely than low performers to save money regularly, and 50% more likely to compare prices in different shops before buying something. <u class=\"u-hl\">Learning terms such as a wage, a budget, or a bank loan at school strongly improves students&#x27; ability to handle real-world finances.</u> However, only two in three students reported having learnt about these essential terms in class.",
+          "Research also highlights the importance of everyday practice at home. Students who feel responsible for their own money matters—such as keeping track of their pocket money or checking a receipt—consistently score higher than peers who rely completely on parents for every purchase. Encouraging teenagers to earn small amounts through chores or holiday jobs, compare value, and set savings targets builds lasting confidence and prepares them for independent adult life."
+        ],
+        "source": "(Adapted from OECD, \"Student Financial Literacy – PISA 2022 Results\", oecd.org, 2024)",
+        "questions": [
+          {
+            "number": 1,
+            "questionHtml": "Which of the following is NOT mentioned in paragraph 1 as part of becoming independent?",
+            "options": {
+              "A": "Cooking meals",
+              "B": "Washing clothes",
+              "C": "Managing money wisely",
+              "D": "Driving a car"
+            },
+            "answer": "D"
+          },
+          {
+            "number": 2,
+            "questionHtml": "The word <strong>&quot;them&quot;</strong> in paragraph 1 refers to _________.",
+            "options": {
+              "A": "decisions",
+              "B": "benefits",
+              "C": "students",
+              "D": "adults"
+            },
+            "answer": "C"
+          },
+          {
+            "number": 3,
+            "questionHtml": "The word <strong>&quot;essential&quot;</strong> in paragraph 2 is closest in meaning to _________.",
+            "options": {
+              "A": "vital",
+              "B": "optional",
+              "C": "confusing",
+              "D": "expensive"
+            },
+            "answer": "A"
+          },
+          {
+            "number": 4,
+            "questionHtml": "The word <strong>&quot;responsible&quot;</strong> in paragraph 3 is OPPOSITE in meaning to _________.",
+            "options": {
+              "A": "reliable",
+              "B": "careless",
+              "C": "careful",
+              "D": "honest"
+            },
+            "answer": "B"
+          },
+          {
+            "number": 5,
+            "questionHtml": "Which of the following best paraphrases the underlined sentence in paragraph 2?",
+            "options": {
+              "A": "Studying financial concepts at school helps students manage real-life money better.",
+              "B": "Students should avoid learning about bank loans until they leave university.",
+              "C": "Only mathematics teachers can explain what a monthly budget means.",
+              "D": "Learning about wages at school guarantees high salaries immediately."
+            },
+            "answer": "A"
+          },
+          {
+            "number": 6,
+            "questionHtml": "According to paragraph 2, high performers in financial literacy are 50% more likely to _________.",
+            "options": {
+              "A": "borrow money from friends",
+              "B": "compare shop prices before buying",
+              "C": "spend all pocket money at once",
+              "D": "ignore school mathematics"
+            },
+            "answer": "B"
+          },
+          {
+            "number": 7,
+            "questionHtml": "Which of the following is TRUE according to the passage?",
+            "options": {
+              "A": "Every student worldwide has already learned about budgets in school.",
+              "B": "High performers in financial literacy are 72% more likely to save money.",
+              "C": "Checking receipts has no effect on teenagers' financial scores.",
+              "D": "Parents should make every single purchase for their teenagers."
+            },
+            "answer": "B"
+          },
+          {
+            "number": 8,
+            "questionHtml": "In which paragraph does the writer mention everyday practice at home, such as checking a receipt?",
+            "options": {
+              "A": "Paragraph 1",
+              "B": "Paragraph 2",
+              "C": "Paragraph 3",
+              "D": "None of them"
+            },
+            "answer": "C"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "instruction": "Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions from 9 to 18.",
+        "title": "WHY SOFT SKILLS MATTER FOR GEN Z INDEPENDENCE",
+        "paragraphsHtml": [
+          "Growing up as &quot;digital natives&quot; in a fast-changing world, Generation Z faces unique pressures. [I] Psychiatrist Sandeep Ranote notes that young people today navigate five major challenges: Covid-19, climate change, the rising cost of living, cyberspace, and global conflict. [II] While many teenagers are skilled at texting and using apps, employers warn that reliance on screens has left some young hires unprepared for basic workplace interactions. [III] A 2023 survey of 3,000 employers in Greater Manchester found that young recruits were often missing essential life skills such as empathy, time management, problem-solving, and speaking confidently to customers. [IV]",
+          "To bridge this gap, a pioneering UK programme called &quot;Skills 4 Living&quot; was launched in Greater Manchester in 2025, aiming to reach 10,000 young people aged 16 to 25. Delivered alongside local universities, the initiative teaches practical everyday skills—from managing time and spotting online scams to handling face-to-face interviews and picking up the phone. Although much of the coursework is online, participants must complete real-world assessments by interacting directly with others.",
+          "Experts emphasize that soft skills are not merely nice extras; they are vital for career success and mental health. Research from Harvard and Stanford Universities suggests that 85% of job success comes from soft skills rather than technical knowledge alone. <u class=\"u-hl\">Giving young people practical communication and time-management tools reduces anxiety and helps them feel in control of their adult lives.</u> As Ranote explains, building these everyday skills early acts as powerful prevention against stress and depression.",
+          "Traditional education has long focused heavily on academic grades and technical &quot;hard skills.&quot; Yet modern workplaces and independent living demand holistic young adults who can manage schedules, collaborate respectfully, and stay resilient under pressure. By combining classroom learning with real-life social practice, schools can equip teenagers to step into adulthood with genuine confidence."
+        ],
+        "source": "(Adapted from The Guardian, \"Gen Z students in Manchester to learn 'soft skills' such as empathy and time management\", 2025)",
+        "questions": [
+          {
+            "number": 9,
+            "questionHtml": "Where in paragraph 1 does the following sentence best fit? <em>&quot;In fact, some companies report that new young staff feel nervous about answering phone calls or attending in-person interviews.&quot;</em>",
+            "options": {
+              "A": "[I]",
+              "B": "[II]",
+              "C": "[III]",
+              "D": "[IV]"
+            },
+            "answer": "C"
+          },
+          {
+            "number": 10,
+            "questionHtml": "The word <strong>&quot;unprepared&quot;</strong> in paragraph 1 is OPPOSITE in meaning to _________.",
+            "options": {
+              "A": "ready",
+              "B": "anxious",
+              "C": "nervous",
+              "D": "careless"
+            },
+            "answer": "A"
+          },
+          {
+            "number": 11,
+            "questionHtml": "The word <strong>&quot;they&quot;</strong> in paragraph 3 refers to _________.",
+            "options": {
+              "A": "experts",
+              "B": "soft skills",
+              "C": "universities",
+              "D": "extras"
+            },
+            "answer": "B"
+          },
+          {
+            "number": 12,
+            "questionHtml": "Which of the following is NOT mentioned in paragraph 2 as part of the Skills 4 Living programme?",
+            "options": {
+              "A": "Managing time",
+              "B": "Spotting online scams",
+              "C": "Learning foreign languages",
+              "D": "Handling face-to-face interviews"
+            },
+            "answer": "C"
+          },
+          {
+            "number": 13,
+            "questionHtml": "According to Harvard and Stanford research cited in paragraph 3, what percentage of job success comes from soft skills?",
+            "options": {
+              "A": "25%",
+              "B": "50%",
+              "C": "72%",
+              "D": "85%"
+            },
+            "answer": "D"
+          },
+          {
+            "number": 14,
+            "questionHtml": "Which of the following best paraphrases the underlined sentence in paragraph 3?",
+            "options": {
+              "A": "Teaching youth communication and time management lowers anxiety and builds control over their lives.",
+              "B": "Practical tools make young people feel anxious about becoming independent adults.",
+              "C": "Only adults over 25 can learn how to manage time and communicate effectively.",
+              "D": "Online coursework completely replaces the need for face-to-face communication."
+            },
+            "answer": "A"
+          },
+          {
+            "number": 15,
+            "questionHtml": "Why must Skills 4 Living participants complete assessments by interacting in person?",
+            "options": {
+              "A": "Because computers are banned in Manchester",
+              "B": "To practise real-world social communication",
+              "C": "To avoid using the internet at university",
+              "D": "Because employers dislike online degrees"
+            },
+            "answer": "B"
+          },
+          {
+            "number": 16,
+            "questionHtml": "Which of the following is TRUE according to the passage?",
+            "options": {
+              "A": "Skills 4 Living aims to reach 10,000 young people in Greater Manchester.",
+              "B": "Gen Z teenagers are generally worse at texting than older generations.",
+              "C": "Traditional schools focus mostly on empathy rather than academic grades.",
+              "D": "Soft skills have no connection to young people's mental health."
+            },
+            "answer": "A"
+          },
+          {
+            "number": 17,
+            "questionHtml": "What can be inferred from the passage about traditional education?",
+            "options": {
+              "A": "It should balance academic knowledge with practical life and soft skills.",
+              "B": "It should eliminate all technical and hard-skill subjects immediately.",
+              "C": "It has already solved all youth anxiety and workplace problems.",
+              "D": "It prevents students from using digital tools safely."
+            },
+            "answer": "A"
+          },
+          {
+            "number": 18,
+            "questionHtml": "Which of the following best summarizes the passage?",
+            "options": {
+              "A": "Employers in the UK refuse to hire anyone born after 2000.",
+              "B": "Developing soft skills like time management and communication is essential for Gen Z's independence and career readiness.",
+              "C": "Social media is the only reason students fail university entrance exams.",
+              "D": "Online courses are always superior to face-to-face learning."
+            },
+            "answer": "B"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "tasks": [
+      {
+        "id": "task1",
+        "number": 1,
+        "meta": "Paragraph – 120–150 words",
+        "prompt": "Write a paragraph about the benefits of learning time-management skills for Grade 11 students.",
+        "outline": "Suggested outline: Topic sentence (importance of time management) -> Benefit 1 (higher academic efficiency, no last-minute cramming) -> Benefit 2 (less stress, time for hobbies/sleep) -> Benefit 3 (stronger independence for university) -> Concluding sentence.",
+        "sample": "Learning time-management skills brings great benefits to Grade 11 students. First, planning a weekly schedule helps students complete homework and exam revision on time, preventing stressful last-minute cramming. Second, when study tasks are organized clearly, teenagers still have enough time for sports, hobbies, and proper sleep, which improves both physical and mental health. Finally, managing deadlines independently at high school prepares students smoothly for university life and future workplaces. In short, good time management makes teenage life calmer, healthier, and more productive."
+      },
+      {
+        "id": "task2",
+        "number": 2,
+        "meta": "Formal Request Letter – 150–180 words",
+        "prompt": "Write a letter (150–180 words) to the Youth Skills Centre requesting information about their \"Independent Living & Financial Skills\" summer course.",
+        "outline": "Required structure: Salutation (Dear Sir/Madam,) -> Reason for writing -> Questions about schedule, course content, and fees -> Polite closing (Yours faithfully, + signature).",
+        "sample": "Dear Sir/Madam, I am a Grade 11 student at Ham Rong High School writing to enquire about your \"Independent Living & Financial Skills\" summer course. Having read your notice online, I am very eager to join. Could you please let me know the exact start date and weekly class schedule? I would also like to know which practical topics are covered and whether there is a discount for high school students. Thank you for your time and assistance. Yours faithfully, Nguyen Minh Khoi."
+      }
+    ]
+  },
+  "speaking": {
+    "topics": [
+      {
+        "number": 1,
+        "title": "Essential life skills for Grade 11 students",
+        "ideas": [
+          "Time management: making weekly schedules and prioritizing urgent tasks.",
+          "Basic cooking and household chores: reducing dependence on parents.",
+          "Financial literacy: tracking pocket money and saving for emergencies."
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Managing your time effectively",
+        "ideas": [
+          "Use a daily to-do list or calendar app to break big projects into small steps.",
+          "Limit distracting social media notifications during study blocks.",
+          "Balance study hours with regular exercise and 7–8 hours of sleep."
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Learning to manage pocket money",
+        "ideas": [
+          "Divide allowance into three parts: daily needs, savings, and personal enjoyment.",
+          "Compare prices and wait before making impulse online purchases.",
+          "Keep a simple expense notebook to see where money goes each week."
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Becoming self-motivated in self-study",
+        "ideas": [
+          "Set clear, realistic weekly targets instead of vague promises.",
+          "Create a quiet, tidy study corner free from phone distractions.",
+          "Reward yourself with short breaks or hobbies after completing a task."
+        ]
+      },
+      {
+        "number": 5,
+        "title": "How parents can help teenagers become independent",
+        "ideas": [
+          "Assign regular household responsibilities rather than doing everything for them.",
+          "Allow teenagers to make choices about study schedules and club activities.",
+          "Give constructive advice when mistakes happen instead of harsh criticism."
+        ]
+      }
+    ]
+  }
+}

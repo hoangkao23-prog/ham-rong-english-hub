@@ -1,0 +1,1221 @@
+{
+  "id": "g11-u04",
+  "grade": 11,
+  "unitNumber": 4,
+  "title": "ASEAN AND VIET NAM",
+  "schoolInfo": "SỞ GD&ĐT THANH HÓA • TRƯỜNG THPT HÀM RỒNG • TỔ TIẾNG ANH",
+  "academicYear": "2026 – 2027",
+  "grammarTopic": "Gerunds (V-ing) as Subjects and Objects",
+  "audioFile": "audio/grade11/Unit_4_ASEAN_and_Viet_Nam_Listening_Complete.mp3",
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "ancestor",
+        "pos": "n",
+        "ipa": "/ˈænsestə(r)/",
+        "meaning": "tổ tiên, ông bà"
+      },
+      {
+        "word": "prosperity",
+        "pos": "n",
+        "ipa": "/prɒˈsperəti/",
+        "meaning": "sự thịnh vượng"
+      },
+      {
+        "word": "awareness",
+        "pos": "n",
+        "ipa": "/əˈweənəs/",
+        "meaning": "nhận thức"
+      },
+      {
+        "word": "qualified",
+        "pos": "adj",
+        "ipa": "/ˈkwɒlɪfaɪd/",
+        "meaning": "đủ năng lực, đủ điều kiện"
+      },
+      {
+        "word": "community",
+        "pos": "n",
+        "ipa": "/kəˈmjuːnəti/",
+        "meaning": "cộng đồng"
+      },
+      {
+        "word": "region",
+        "pos": "n",
+        "ipa": "/ˈriːdʒən/",
+        "meaning": "khu vực, vùng"
+      },
+      {
+        "word": "contribution",
+        "pos": "n",
+        "ipa": "/ˌkɒntrɪˈbjuːʃn/",
+        "meaning": "sự đóng góp"
+      },
+      {
+        "word": "representative",
+        "pos": "n",
+        "ipa": "/ˌreprɪˈzentətɪv/",
+        "meaning": "người đại diện"
+      },
+      {
+        "word": "cultural exchange",
+        "pos": "n",
+        "ipa": "/ˈkʌltʃərəl ɪksˈtʃeɪndʒ/",
+        "meaning": "giao lưu văn hóa"
+      },
+      {
+        "word": "scholarship",
+        "pos": "n",
+        "ipa": "/ˈskɒləʃɪp/",
+        "meaning": "học bổng"
+      },
+      {
+        "word": "eye-opening",
+        "pos": "adj",
+        "ipa": "/ˈaɪ əʊpənɪŋ/",
+        "meaning": "mở mang tầm mắt"
+      },
+      {
+        "word": "solidarity",
+        "pos": "n",
+        "ipa": "/ˌsɒlɪˈdærəti/",
+        "meaning": "tình đoàn kết"
+      },
+      {
+        "word": "honour",
+        "pos": "v/n",
+        "ipa": "/ˈɒnə(r)/",
+        "meaning": "tôn vinh; niềm vinh dự"
+      },
+      {
+        "word": "stability",
+        "pos": "n",
+        "ipa": "/stəˈbɪləti/",
+        "meaning": "sự ổn định"
+      },
+      {
+        "word": "leadership",
+        "pos": "n",
+        "ipa": "/ˈliːdəʃɪp/",
+        "meaning": "khả năng lãnh đạo"
+      },
+      {
+        "word": "strengthen",
+        "pos": "v",
+        "ipa": "/ˈstreŋθn/",
+        "meaning": "củng cố, tăng cường"
+      },
+      {
+        "word": "participate",
+        "pos": "v",
+        "ipa": "/pɑːˈtɪsɪpeɪt/",
+        "meaning": "tham gia"
+      },
+      {
+        "word": "volunteer",
+        "pos": "v/n",
+        "ipa": "/ˌvɒlənˈtɪə(r)/",
+        "meaning": "tình nguyện; tình nguyện viên"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "word": "call for",
+        "pos": "phr v",
+        "ipa": "/kɔːl fɔː(r)/",
+        "meaning": "kêu gọi"
+      },
+      {
+        "word": "get together",
+        "pos": "phr v",
+        "ipa": "/ɡet təˈɡeðə(r)/",
+        "meaning": "tụ họp, gặp gỡ"
+      },
+      {
+        "word": "look for",
+        "pos": "phr v",
+        "ipa": "/lʊk fɔː(r)/",
+        "meaning": "tìm kiếm"
+      },
+      {
+        "word": "put out",
+        "pos": "phr v",
+        "ipa": "/pʊt aʊt/",
+        "meaning": "phát hành, kêu gọi"
+      },
+      {
+        "word": "scare away",
+        "pos": "phr v",
+        "ipa": "/skeər əˈweɪ/",
+        "meaning": "xua đuổi"
+      },
+      {
+        "word": "take part in",
+        "pos": "phr v",
+        "ipa": "/teɪk pɑːt ɪn/",
+        "meaning": "tham gia vào"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "word": "be qualified for",
+        "pos": "phr",
+        "ipa": "/bi ˈkwɒlɪfaɪd fɔː(r)/",
+        "meaning": "đủ tiêu chuẩn cho"
+      },
+      {
+        "word": "in addition to",
+        "pos": "phr",
+        "ipa": "/ɪn əˈdɪʃn tuː/",
+        "meaning": "ngoài ra, bên cạnh"
+      },
+      {
+        "word": "in favour of",
+        "pos": "phr",
+        "ipa": "/ɪn ˈfeɪvər əv/",
+        "meaning": "ủng hộ, tán thành"
+      },
+      {
+        "word": "on behalf of",
+        "pos": "phr",
+        "ipa": "/ɒn bɪˈhɑːf əv/",
+        "meaning": "thay mặt cho"
+      },
+      {
+        "word": "with a view to",
+        "pos": "phr",
+        "ipa": "/wɪð ə vjuː tuː/",
+        "meaning": "với mục đích để"
+      },
+      {
+        "word": "throughout the region",
+        "pos": "phr",
+        "ipa": "/θruːˈaʊt ðə ˈriːdʒən/",
+        "meaning": "khắp khu vực"
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "contribute",
+        "rootPos": "v",
+        "rootRaw": "contribute (v)",
+        "derivatives": [
+          {
+            "word": "contribution",
+            "pos": "n",
+            "ipa": "/ˌkɒntrɪˈbjuːʃn/",
+            "raw": "contribution (n) /ˌkɒntrɪˈbjuːʃn/"
+          },
+          {
+            "word": "contributor",
+            "pos": "n",
+            "ipa": "",
+            "raw": "contributor (n)"
+          }
+        ],
+        "pattern": "make a contribution to (sth): đóng góp vào"
+      },
+      {
+        "root": "culture",
+        "rootPos": "n",
+        "rootRaw": "culture (n)",
+        "derivatives": [
+          {
+            "word": "cultural",
+            "pos": "adj",
+            "ipa": "/ˈkʌltʃərəl/",
+            "raw": "cultural (adj) /ˈkʌltʃərəl/"
+          },
+          {
+            "word": "culturally",
+            "pos": "adv",
+            "ipa": "",
+            "raw": "culturally (adv)"
+          }
+        ],
+        "pattern": "raise awareness of (sth): nâng cao nhận thức về"
+      },
+      {
+        "root": "develop",
+        "rootPos": "v",
+        "rootRaw": "develop (v)",
+        "derivatives": [
+          {
+            "word": "development",
+            "pos": "n",
+            "ipa": "/dɪˈveləpmənt/",
+            "raw": "development (n) /dɪˈveləpmənt/"
+          },
+          {
+            "word": "developed",
+            "pos": "adj",
+            "ipa": "",
+            "raw": "developed (adj)"
+          }
+        ],
+        "pattern": "be beneficial to (sb/sth): có lợi cho"
+      },
+      {
+        "root": "participate",
+        "rootPos": "v",
+        "rootRaw": "participate (v)",
+        "derivatives": [
+          {
+            "word": "participation",
+            "pos": "n",
+            "ipa": "/pɑːˌtɪsɪˈpeɪʃn/",
+            "raw": "participation (n) /pɑːˌtɪsɪˈpeɪʃn/"
+          },
+          {
+            "word": "participant",
+            "pos": "n",
+            "ipa": "",
+            "raw": "participant (n)"
+          }
+        ],
+        "pattern": "succeed in (doing sth): thành công trong"
+      },
+      {
+        "root": "promote",
+        "rootPos": "v",
+        "rootRaw": "promote (v)",
+        "derivatives": [
+          {
+            "word": "promotion",
+            "pos": "n",
+            "ipa": "/prəˈməʊʃn/",
+            "raw": "promotion (n) /prəˈməʊʃn/"
+          }
+        ],
+        "pattern": "be keen on (doing sth): hào hứng, thích"
+      },
+      {
+        "root": "represent",
+        "rootPos": "v",
+        "rootRaw": "represent (v)",
+        "derivatives": [
+          {
+            "word": "representative",
+            "pos": "n/adj",
+            "ipa": "/ˌreprɪˈzentətɪv/",
+            "raw": "representative (n/adj) /ˌreprɪˈzentətɪv/"
+          }
+        ],
+        "pattern": "show respect for (sb/sth): tôn trọng"
+      },
+      {
+        "root": "solid",
+        "rootPos": "adj",
+        "rootRaw": "solid (adj)",
+        "derivatives": [
+          {
+            "word": "solidarity",
+            "pos": "n",
+            "ipa": "/ˌsɒlɪˈdærəti/",
+            "raw": "solidarity (n) /ˌsɒlɪˈdærəti/"
+          }
+        ],
+        "pattern": "reply to (sb/an email): hồi đáp"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "ex-a",
+        "letter": "A",
+        "title": "Complete using the words in the box: solidarity, scholarship, eye-opening, representative, stability, cultural exchange",
+        "type": "fill",
+        "wordBank": [
+          "solidarity",
+          "scholarship",
+          "eye-opening",
+          "representative",
+          "stability",
+          "cultural exchange"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Joining the ASEAN Youth Camp in Jakarta was an ____________ experience for all of us.",
+            "cue": "",
+            "answer": "eye-opening"
+          },
+          {
+            "number": 2,
+            "promptHtml": "Lan won a full ____________ to attend a leadership course in Singapore.",
+            "cue": "",
+            "answer": "scholarship"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Regional cooperation promotes peace, ____________, and shared economic growth.",
+            "cue": "",
+            "answer": "stability"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Every member state sends a young ____________ to the annual student forum.",
+            "cue": "",
+            "answer": "representative"
+          },
+          {
+            "number": 5,
+            "promptHtml": "Traditional bamboo dancing and folk music are highlights of any ____________ event.",
+            "cue": "",
+            "answer": "cultural exchange"
+          }
+        ]
+      },
+      {
+        "id": "ex-b",
+        "letter": "B",
+        "title": "Circle the correct phrasal verb.",
+        "type": "inline-choice",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Over 200 students will (take part in / scare away) the ASEAN Essay Contest this autumn.",
+            "choices": [
+              "take part in",
+              "scare away"
+            ],
+            "answer": "take part in"
+          },
+          {
+            "number": 2,
+            "promptHtml": "The organizers (put out / got together) a call for bilingual volunteers across Viet Nam.",
+            "choices": [
+              "put out",
+              "got together"
+            ],
+            "answer": "put out"
+          },
+          {
+            "number": 3,
+            "promptHtml": "During the Water Festival, people splash water to (scare away / look for) bad luck.",
+            "choices": [
+              "scare away",
+              "look for"
+            ],
+            "answer": "scare away"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Students from ten countries (got together / called for) in Ha Noi to share green ideas.",
+            "choices": [
+              "got together",
+              "called for"
+            ],
+            "answer": "got together"
+          },
+          {
+            "number": 5,
+            "promptHtml": "The youth summit (called for / took part in) stronger action on digital skills training.",
+            "choices": [
+              "called for",
+              "took part in"
+            ],
+            "answer": "called for"
+          }
+        ]
+      },
+      {
+        "id": "ex-c",
+        "letter": "C",
+        "title": "Complete each sentence using a prepositional phrase from Section A.2.",
+        "type": "fill",
+        "wordBank": [
+          "be qualified for",
+          "in addition to",
+          "in favour of",
+          "on behalf of",
+          "with a view to",
+          "throughout the region"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "____________ speaking fluent English, candidates should show good teamwork skills.",
+            "cue": "",
+            "answer": "In addition to"
+          },
+          {
+            "number": 2,
+            "promptHtml": "____________ Class 11B15, I would like to thank our guest speakers from Thailand.",
+            "cue": "",
+            "answer": "On behalf of"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Are you ____________ the school&#x27;s plan to host an ASEAN Cultural Day next month?",
+            "cue": "",
+            "answer": "in favour of"
+          },
+          {
+            "number": 4,
+            "promptHtml": "She applied early ____________ gaining hands-on experience in community service.",
+            "cue": "",
+            "answer": "with a view to"
+          },
+          {
+            "number": 5,
+            "promptHtml": "Only graduates with strong leadership experience will ____________ this regional post.",
+            "cue": "",
+            "answer": "be qualified for"
+          }
+        ]
+      },
+      {
+        "id": "ex-d",
+        "letter": "D",
+        "title": "Use the word given in capitals to form a word that fits in the gap.",
+        "type": "fill",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Active ____________ in youth clubs helps teenagers build confidence. (PARTICIPATE)",
+            "cue": "PARTICIPATE",
+            "answer": "participation"
+          },
+          {
+            "number": 2,
+            "promptHtml": "Viet Nam has made an important ____________ to ASEAN&#x27;s peace efforts. (CONTRIBUTE)",
+            "cue": "CONTRIBUTE",
+            "answer": "contribution"
+          },
+          {
+            "number": 3,
+            "promptHtml": "ASEAN festivals aim to celebrate ____________ diversity across Southeast Asia. (CULTURE)",
+            "cue": "CULTURE",
+            "answer": "cultural"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Youth volunteering supports sustainable community ____________. (DEVELOP)",
+            "cue": "DEVELOP",
+            "answer": "development"
+          },
+          {
+            "number": 5,
+            "promptHtml": "The ASEAN School Tour Programme focuses on the ____________ of regional friendship. (PROMOTE)",
+            "cue": "PROMOTE",
+            "answer": "promotion"
+          }
+        ]
+      },
+      {
+        "id": "ex-e",
+        "letter": "E",
+        "title": "Complete each sentence with ONE suitable preposition.",
+        "type": "fill",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Workshops on ASEAN history help raise students&#x27; awareness ______ our shared heritage.",
+            "cue": "",
+            "answer": "of"
+          },
+          {
+            "number": 2,
+            "promptHtml": "Learning another ASEAN language is very beneficial ______ future international careers.",
+            "cue": "",
+            "answer": "to"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Most Grade 11 students are keen ______ joining cross-cultural online exchanges.",
+            "cue": "",
+            "answer": "on"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Remember to reply ______ the scholarship committee&#x27;s email before Friday.",
+            "cue": "",
+            "answer": "to"
+          },
+          {
+            "number": 5,
+            "promptHtml": "Young delegates always show deep respect ______ the traditions of host countries.",
+            "cue": "",
+            "answer": "for"
+          }
+        ]
+      }
+    ]
+  },
+  "grammar": {
+    "topic": "Gerunds (V-ing) as Subjects and Objects",
+    "referenceNotes": [
+      "<strong>Gerunds (V-ing) as Subjects and Objects: </strong>Danh động từ (<strong>V-ing</strong>) đóng vai trò như danh từ: <strong>1. Làm chủ ngữ (Subject): </strong><em>Volunteering</em> helps young people gain confidence (động từ chính luôn chia số ít). <strong>2. Làm tân ngữ sau động từ (Object): </strong><em>enjoy, avoid, suggest, mind, consider, practise, involve, finish, deny, keep + V-ing</em>. <strong>3. Làm tân ngữ sau giới từ / cụm từ: </strong><em>interested in, keen on, succeed in, look forward to, be used to, with a view to + V-ing</em>."
+    ],
+    "referenceTable": null,
+    "exercises": [
+      {
+        "id": "ex-a",
+        "letter": "A",
+        "title": "Put the verbs in brackets into the correct gerund form.",
+        "type": "fill",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "____________ (learn) about ASEAN cultures broadens students&#x27; global perspective.",
+            "cue": "",
+            "answer": "Learning"
+          },
+          {
+            "number": 2,
+            "promptHtml": "Minh suggested ____________ (organize) a traditional food stall for the school festival.",
+            "cue": "",
+            "answer": "organizing"
+          },
+          {
+            "number": 3,
+            "promptHtml": "We are really looking forward to ____________ (meet) the exchange students from Malaysia.",
+            "cue": "",
+            "answer": "meeting"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Do you mind ____________ (help) me prepare the welcome banner this afternoon?",
+            "cue": "",
+            "answer": "helping"
+          },
+          {
+            "number": 5,
+            "promptHtml": "____________ (not speak) clearly can cause misunderstandings during group discussions.",
+            "cue": "",
+            "answer": "Not speaking"
+          }
+        ]
+      },
+      {
+        "id": "ex-b",
+        "letter": "B",
+        "title": "Circle the correct option.",
+        "type": "inline-choice",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "My classmates enjoy (practising / to practise) English with international volunteers.",
+            "choices": [
+              "practising",
+              "to practise"
+            ],
+            "answer": "practising"
+          },
+          {
+            "number": 2,
+            "promptHtml": "(Volunteering / Volunteer) at the ASEAN Youth Games taught me valuable teamwork skills.",
+            "choices": [
+              "Volunteering",
+              "Volunteer"
+            ],
+            "answer": "Volunteering"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Our team succeeded in (winning / win) first prize at the regional quiz.",
+            "choices": [
+              "winning",
+              "win"
+            ],
+            "answer": "winning"
+          },
+          {
+            "number": 4,
+            "promptHtml": "She avoids (making / to make) cultural mistakes by reading local etiquette guides first.",
+            "choices": [
+              "making",
+              "to make"
+            ],
+            "answer": "making"
+          },
+          {
+            "number": 5,
+            "promptHtml": "One goal of the club is (promoting / promote) solidarity among young citizens.",
+            "choices": [
+              "promoting",
+              "promote"
+            ],
+            "answer": "promoting"
+          }
+        ]
+      },
+      {
+        "id": "ex-c",
+        "letter": "C",
+        "title": "Find and correct the ONE mistake in each sentence.",
+        "type": "mistake",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Take part in youth exchanges helps students improve communication skills.  -&gt; _______________________",
+            "answer": "Take -> Taking"
+          },
+          {
+            "number": 2,
+            "promptHtml": "They are keen on learn how bamboo dancing is performed in Viet Nam.  -&gt; _______________________",
+            "answer": "learn -> learning"
+          },
+          {
+            "number": 3,
+            "promptHtml": "I look forward to hear from the ASEAN Secretariat next week.  -&gt; _______________________",
+            "answer": "hear -> hearing"
+          },
+          {
+            "number": 4,
+            "promptHtml": "He suggested to invite a speaker from the Indonesian Embassy.  -&gt; _______________________",
+            "answer": "to invite -> inviting"
+          },
+          {
+            "number": 5,
+            "promptHtml": "Travelling across Southeast Asia are an unforgettable experience for teens.  -&gt; _______________________",
+            "answer": "are -> is"
+          }
+        ]
+      },
+      {
+        "id": "ex-d",
+        "letter": "D",
+        "title": "Rewrite each sentence using a gerund so that the meaning stays the same.",
+        "type": "rewrite",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "It is very exciting to join an ASEAN student exchange programme.",
+            "starter": "Joining",
+            "answer": "Joining an ASEAN student exchange programme is very exciting."
+          },
+          {
+            "number": 2,
+            "promptHtml": "&quot;Why don&#x27;t we set up an ASEAN Culture Corner in the library?&quot; said Hoa.",
+            "starter": "Hoa suggested",
+            "answer": "...setting up an ASEAN Culture Corner in the library."
+          },
+          {
+            "number": 3,
+            "promptHtml": "Nam really likes learning about the history of Southeast Asian nations. (KEEN)",
+            "starter": "Nam is",
+            "answer": "...keen on learning about the history of Southeast Asian nations."
+          },
+          {
+            "number": 4,
+            "promptHtml": "It takes courage to speak in front of an international audience.",
+            "starter": "Speaking",
+            "answer": "...in front of an international audience takes courage."
+          },
+          {
+            "number": 5,
+            "promptHtml": "My brother managed to win the ASEAN Youth Essay Prize last year. (SUCCEEDED)",
+            "starter": "My brother",
+            "answer": "...succeeded in winning the ASEAN Youth Essay Prize last year."
+          },
+          {
+            "number": 6,
+            "promptHtml": "Could you please check the registration form for me? (MIND)",
+            "starter": "Would you ____________________________________________________________________?",
+            "answer": "...mind checking the registration form for me?"
+          },
+          {
+            "number": 7,
+            "promptHtml": "Reading travel blogs helps us understand neighbouring countries better.",
+            "starter": "It is helpful",
+            "answer": "...to read travel blogs / Reading travel blogs is helpful to understand neighbouring countries better."
+          },
+          {
+            "number": 8,
+            "promptHtml": "Lan prefers volunteering at community centres to staying at home.",
+            "starter": "Lan enjoys",
+            "answer": "...volunteering at community centres more than staying at home."
+          },
+          {
+            "number": 9,
+            "promptHtml": "They hope they will visit Bangkok during the Songkran Festival. (FORWARD)",
+            "starter": "They are looking",
+            "answer": "...forward to visiting Bangkok during the Songkran Festival."
+          },
+          {
+            "number": 10,
+            "promptHtml": "Don&#x27;t forget to respect local customs when visiting another country. (AVOID)",
+            "starter": "You should",
+            "answer": "...avoid forgetting to respect / avoid disrespecting local customs when visiting another country."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "audioFile": "audio/grade11/Unit_4_ASEAN_and_Viet_Nam_Listening_Complete.mp3",
+    "instructions": [
+      "Do NOT open or begin answering the listening tasks until you are told to do so.",
+      "Answer ALL questions (1–15) while you are listening; you will hear each recording ONCE only.",
+      "Before each section, you will be given time to read the questions and check your answers afterwards.",
+      "Write your answers clearly in the spaces provided on this question paper. Spelling counts for completion tasks."
+    ],
+    "section1": {
+      "title": "Section 1 • Questions 1–5",
+      "prompt": "You will hear a telephone conversation between a student and an event coordinator about registering for the ASEAN Youth Cultural Day. First, you have 30 seconds to look at questions 1 to 5. Complete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "items": [
+        {
+          "text": "Event: ASEAN Youth Cultural Day",
+          "questionNumber": null,
+          "answer": ""
+        },
+        {
+          "text": "Date: Saturday, (1) ____________________ November",
+          "questionNumber": 1,
+          "answer": "22nd"
+        },
+        {
+          "text": "Opening ceremony time: (2) ____________________ a.m.",
+          "questionNumber": 2,
+          "answer": "8:00"
+        },
+        {
+          "text": "Location: Main Hall, (3) ____________________ Friendship Centre",
+          "questionNumber": 3,
+          "answer": "ASEAN"
+        },
+        {
+          "text": "Student's chosen activity: Traditional (4) ____________________ dancing workshop",
+          "questionNumber": 4,
+          "answer": "bamboo"
+        },
+        {
+          "text": "Required registration item: A valid (5) ____________________ card",
+          "questionNumber": 5,
+          "answer": "student"
+        }
+      ]
+    },
+    "section2": {
+      "title": "Section 2 • Questions 6–10",
+      "prompt": "You will hear a university adviser giving a talk to Grade 11 students about applying for ASEAN youth exchange programmes. First, you have 30 seconds to look at questions 6 to 10. Choose the correct letter, A, B, or C.",
+      "questions": [
+        {
+          "number": 6,
+          "question": "How long does the summer ASEAN leadership camp usually last?",
+          "options": {
+            "A": "One week",
+            "B": "Two weeks",
+            "C": "One month"
+          },
+          "answer": "B"
+        },
+        {
+          "number": 7,
+          "question": "What quality do selection panels look for most in applicants?",
+          "options": {
+            "A": "Perfect maths exam scores",
+            "B": "Community involvement and openness to new cultures",
+            "C": "Owning expensive camera equipment"
+          },
+          "answer": "B"
+        },
+        {
+          "number": 8,
+          "question": "Which language is used during all official camp workshops?",
+          "options": {
+            "A": "Vietnamese",
+            "B": "Thai",
+            "C": "English"
+          },
+          "answer": "C"
+        },
+        {
+          "number": 9,
+          "question": "What does the scholarship cover for selected Vietnamese students?",
+          "options": {
+            "A": "Flights, accommodation, and meals",
+            "B": "Only local bus tickets",
+            "C": "Private sightseeing tours only"
+          },
+          "answer": "A"
+        },
+        {
+          "number": 10,
+          "question": "When is the deadline for online applications?",
+          "options": {
+            "A": "15th March",
+            "B": "30th April",
+            "C": "1st June"
+          },
+          "answer": "B"
+        }
+      ]
+    },
+    "section3": {
+      "title": "Section 3 • Questions 11–15",
+      "prompt": "You will hear two students, Linh and Tuan, planning a welcome booth for visiting ASEAN students. First, you have 30 seconds to look at questions 11 to 15. Complete the summary below. Write ONE WORD ONLY for each answer.",
+      "summary": "Linh and Tuan are preparing an ASEAN welcome booth at school. First, they decide to display colourful (11) ____________ showing famous landmarks from all member countries. Tuan suggests serving iced lotus (12) ____________ and traditional snacks to guests. To make the booth interactive, Linh plans a short (13) ____________ quiz with small bamboo keychains as prizes. They also want to teach visitors how to play tug of (14) ____________ in the schoolyard. Finally, both agree to ask their English (15) ____________ to check the welcome posters.",
+      "answers": {
+        "11": "posters",
+        "12": "tea",
+        "13": "trivia",
+        "14": "war",
+        "15": "teacher"
+      }
+    },
+    "tapescripts": {
+      "section1": {
+        "narrator": "Narrator: You will hear a telephone conversation between a student and an event coordinator about registering for the ASEAN Youth Cultural Day. First, you have 30 seconds to look at questions 1 to 5. Now listen carefully and answer questions 1 to 5.",
+        "dialogue": [
+          {
+            "speaker": "Coordinator",
+            "text": "Hello, Youth Cultural Office."
+          },
+          {
+            "speaker": "Student",
+            "text": "Hi, I'd like to register for ASEAN Youth Cultural Day."
+          },
+          {
+            "speaker": "Coordinator",
+            "text": "Wonderful! It's on Saturday, the 22nd of November, opening at 8:00 a.m. in the Main Hall of the ASEAN Friendship Centre. Which activity would you like?"
+          },
+          {
+            "speaker": "Student",
+            "text": "The traditional bamboo dancing workshop, please."
+          },
+          {
+            "speaker": "Coordinator",
+            "text": "Noted! Just bring a valid student card at the entrance."
+          }
+        ]
+      },
+      "section2": {
+        "narrator": "Narrator: You will hear a university adviser giving a talk to Grade 11 students about applying for ASEAN youth exchange programmes. First, you have 30 seconds to look at questions 6 to 10. Now listen and choose the correct letter, A, B, or C.",
+        "dialogue": [
+          {
+            "speaker": "Adviser",
+            "text": "If you're thinking about applying for our summer ASEAN leadership camp, here's what to expect. The camp lasts two weeks and brings together students from all member states. Selection panels care most about your community involvement and openness to new cultures—not just top exam grades. All official workshops are held in English, so practise speaking regularly. Best of all, the scholarship covers flights, accommodation, and meals. Make sure you submit your online form before the 30th April deadline!"
+          }
+        ]
+      },
+      "section3": {
+        "narrator": "Narrator: You will hear two students, Linh and Tuan, planning a welcome booth for visiting ASEAN students. First, you have 30 seconds to look at questions 11 to 15. Now listen carefully and complete the summary below.",
+        "dialogue": [
+          {
+            "speaker": "Linh",
+            "text": "Tuan, let's design our ASEAN welcome booth! First, we can hang colourful posters showing famous landmarks."
+          },
+          {
+            "speaker": "Tuan",
+            "text": "Great, and I'll bring iced lotus tea and traditional snacks."
+          },
+          {
+            "speaker": "Linh",
+            "text": "Let's run a short trivia quiz with bamboo keychains as prizes, then invite guests to play tug of war outside!"
+          },
+          {
+            "speaker": "Tuan",
+            "text": "Let's ask our English teacher to proofread our posters first."
+          }
+        ]
+      }
+    }
+  },
+  "reading": {
+    "passages": [
+      {
+        "number": 1,
+        "instruction": "Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions from 1 to 8.",
+        "title": "YOUTH AND REGIONAL COOPERATION IN ASEAN",
+        "paragraphsHtml": [
+          "Established on 8 August 1967 in Bangkok by five founding countries—Indonesia, Malaysia, the Philippines, Singapore, and Thailand—the Association of Southeast Asian Nations (ASEAN) has grown steadily over the decades. Brunei Darussalam joined in 1984, followed by Viet Nam on 28 July 1995, Lao PDR and Myanmar in 1997, Cambodia in 1999, and Timor-Leste on 26 October 2025, forming today&#x27;s eleven Member States. <strong><u class=\"u-hl\">Together, these nations work to promote peace, stability, and shared prosperity across the region.</u></strong>",
+          "Young people play a central role in shaping ASEAN&#x27;s future. Today, approximately one-third of ASEAN&#x27;s combined population consists of youth aged between 15 and 34, and the region&#x27;s youth population is projected to peak at over 220 million by 2038. Recognizing <strong>them</strong> as future leaders and innovators, ASEAN supports youth development through regional exchanges, leadership programmes, volunteerism, and social entrepreneurship.",
+          "Youth cooperation in ASEAN is structured around the five domains of the ASEAN Youth Development Index: Education, Health and Well-Being, Employment and Opportunities, Participation and Engagement, and ASEAN Awareness, Values and Identity. By <strong>fostering</strong> innovative thinking and encouraging young citizens to share ideas with senior officials, ASEAN aims to prepare a <strong>future-ready</strong> generation that strengthens regional solidarity."
+        ],
+        "source": "(Adapted from ASEAN Secretariat, \"Youth – ASEAN Socio-Cultural Community\", asean.org, 2025–2026)",
+        "questions": [
+          {
+            "number": 1,
+            "questionHtml": "Which of the following is NOT mentioned in paragraph 2 as a way ASEAN supports youth development?",
+            "options": {
+              "A": "Regional exchanges",
+              "B": "Leadership programmes",
+              "C": "Volunteerism",
+              "D": "Free university housing"
+            },
+            "answer": "D"
+          },
+          {
+            "number": 2,
+            "questionHtml": "The word <strong>&quot;them&quot;</strong> in paragraph 2 refers to _______.",
+            "options": {
+              "A": "founding countries",
+              "B": "young people",
+              "C": "senior officials",
+              "D": "member states"
+            },
+            "answer": "B"
+          },
+          {
+            "number": 3,
+            "questionHtml": "The word <strong>&quot;fostering&quot;</strong> in paragraph 3 is closest in meaning to _______.",
+            "options": {
+              "A": "discouraging",
+              "B": "encouraging",
+              "C": "delaying",
+              "D": "limiting"
+            },
+            "answer": "B"
+          },
+          {
+            "number": 4,
+            "questionHtml": "The phrase <strong>&quot;future-ready&quot;</strong> in paragraph 3 is OPPOSITE in meaning to _______.",
+            "options": {
+              "A": "well-prepared",
+              "B": "adaptable",
+              "C": "unprepared",
+              "D": "skilled"
+            },
+            "answer": "C"
+          },
+          {
+            "number": 5,
+            "questionHtml": "Which of the following best paraphrases the underlined sentence in paragraph 1?",
+            "options": {
+              "A": "Member countries cooperate to build lasting peace, stability, and economic growth together.",
+              "B": "Only the five founding members are responsible for regional stability in Southeast Asia.",
+              "C": "ASEAN avoids economic cooperation so that countries can focus on sports events.",
+              "D": "Shared prosperity is impossible without reducing the number of ASEAN members."
+            },
+            "answer": "A"
+          },
+          {
+            "number": 6,
+            "questionHtml": "According to paragraph 1, when did Viet Nam officially join ASEAN?",
+            "options": {
+              "A": "8 August 1967",
+              "B": "7 January 1984",
+              "C": "28 July 1995",
+              "D": "26 October 2025"
+            },
+            "answer": "C"
+          },
+          {
+            "number": 7,
+            "questionHtml": "Which of the following is TRUE according to the passage?",
+            "options": {
+              "A": "Roughly one-third of ASEAN's total population is aged between 15 and 34.",
+              "B": "ASEAN's youth population is expected to fall below 100 million by 2038.",
+              "C": "The ASEAN Youth Development Index focuses only on sports and entertainment.",
+              "D": "Young people are not allowed to share policy ideas with senior ASEAN officials."
+            },
+            "answer": "A"
+          },
+          {
+            "number": 8,
+            "questionHtml": "In which paragraph does the writer list the five domains of the ASEAN Youth Development Index?",
+            "options": {
+              "A": "Paragraph 1",
+              "B": "Paragraph 2",
+              "C": "Paragraph 3",
+              "D": "None of them"
+            },
+            "answer": "C"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "instruction": "Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions from 9 to 18.",
+        "title": "TRANSFORMING HIGHER EDUCATION ACROSS ASEAN",
+        "paragraphsHtml": [
+          "In November 2024, policy-makers, university leaders, and international partners gathered in Vientiane, Lao PDR, for the ASEAN Policy Forum on Higher Education. [I] Hosted by the Ministry of Education and Sports of Lao PDR in partnership with UNESCO and the EU-ASEAN SCOPE-HE programme, the forum focused on building resilience, adaptability, and inclusivity across regional universities. [II] Participants explored how higher education institutions can respond to rapid technological change, shifting job markets, and environmental challenges. [III] Over four years, six policy dialogues will be held in ASEAN countries and Europe to address employability, digital skills, and sustainable education. [IV]",
+          "Speakers at the forum emphasized that universities must become more learner-centred to achieve Sustainable Development Goal 4 on quality education for all. Soohyun Kim, Regional Director of UNESCO in Bangkok, called for listening to youth and engaging both public and private sectors so that education serves as an engine of shared <strong>prosperity</strong>. Meanwhile, Deputy Secretary-General San Lwin noted that resilient and flexible university systems are <strong>urgent</strong> as workforce demands evolve rapidly.",
+          "Backed by EUR 9.3 million in EU funding, the SCOPE-HE programme aims to strengthen ASEAN–EU cooperation in higher education, vocational training, and scientific research. <strong><u class=\"u-hl\">It prioritizes gender equality, digital transformation, and green skills alongside wider student mobility.</u></strong> Experts stressed that credit transfer and mutual recognition of qualifications help students move smoothly between universities across Southeast Asia.",
+          "Ultimately, regional educators believe that internationalizing universities through joint courses and digital innovation will empower young graduates across ASEAN—including Viet Nam—to thrive in an interconnected world."
+        ],
+        "source": "(Adapted from UNESCO, \"ASEAN Policy Forum sets the stage for Higher Education Transformation\", unesco.org, 2024–2025)",
+        "questions": [
+          {
+            "number": 9,
+            "questionHtml": "Where in paragraph 1 does the following sentence best fit?<br/>&quot;This milestone meeting marked the start of a long-term regional dialogue.&quot;",
+            "options": {
+              "A": "[I]",
+              "B": "[II]",
+              "C": "[III]",
+              "D": "[IV]"
+            },
+            "answer": "B"
+          },
+          {
+            "number": 10,
+            "questionHtml": "The word <strong>&quot;prosperity&quot;</strong> in paragraph 2 is OPPOSITE in meaning to _______.",
+            "options": {
+              "A": "success",
+              "B": "poverty",
+              "C": "progress",
+              "D": "wealth"
+            },
+            "answer": "B"
+          },
+          {
+            "number": 11,
+            "questionHtml": "The word <strong>&quot;urgent&quot;</strong> in paragraph 2 is closest in meaning to _______.",
+            "options": {
+              "A": "pressing",
+              "B": "optional",
+              "C": "outdated",
+              "D": "minor"
+            },
+            "answer": "A"
+          },
+          {
+            "number": 12,
+            "questionHtml": "The word <strong>&quot;It&quot;</strong> in paragraph 3 refers to _______.",
+            "options": {
+              "A": "EUR 9.3 million",
+              "B": "EU funding",
+              "C": "the SCOPE-HE programme",
+              "D": "wider student mobility"
+            },
+            "answer": "C"
+          },
+          {
+            "number": 13,
+            "questionHtml": "Which of the following is NOT mentioned in paragraph 3 as a priority of the SCOPE-HE programme?",
+            "options": {
+              "A": "Gender equality",
+              "B": "Digital transformation",
+              "C": "Green skills",
+              "D": "Free sports stadiums"
+            },
+            "answer": "D"
+          },
+          {
+            "number": 14,
+            "questionHtml": "Which of the following best paraphrases the underlined sentence in paragraph 3?",
+            "options": {
+              "A": "The programme focuses on women's empowerment, digital skills, green jobs, and student exchanges.",
+              "B": "Student mobility is banned unless universities drop digital transformation courses.",
+              "C": "Gender equality is the only topic funded by the European Union in ASEAN.",
+              "D": "Green skills are less important than vocational training under the new programme."
+            },
+            "answer": "A"
+          },
+          {
+            "number": 15,
+            "questionHtml": "According to paragraph 1, how many policy dialogues will be organized over four years?",
+            "options": {
+              "A": "Two",
+              "B": "Four",
+              "C": "Six",
+              "D": "Ten"
+            },
+            "answer": "C"
+          },
+          {
+            "number": 16,
+            "questionHtml": "Which of the following best summarizes paragraph 2?",
+            "options": {
+              "A": "Leaders urged learner-centred, flexible universities to meet changing jobs and SDG 4.",
+              "B": "Private companies should replace public universities across Southeast Asia.",
+              "C": "Youth should stop attending university because technology is changing too fast.",
+              "D": "UNESCO plans to close regional offices in Bangkok and Vientiane."
+            },
+            "answer": "A"
+          },
+          {
+            "number": 17,
+            "questionHtml": "What can be inferred from paragraph 3 about credit transfer and qualification recognition?",
+            "options": {
+              "A": "They make it easier for ASEAN students to study at partner universities abroad.",
+              "B": "They prevent students from studying outside their home provinces.",
+              "C": "They are only available to European professors.",
+              "D": "They eliminate the need for digital skills in higher education."
+            },
+            "answer": "A"
+          },
+          {
+            "number": 18,
+            "questionHtml": "Which of the following best serves as the title for the passage?",
+            "options": {
+              "A": "Why ASEAN Universities Are Closing Down",
+              "B": "Building Resilient and Connected Higher Education in ASEAN",
+              "C": "A History of Tourism in Vientiane",
+              "D": "How to Apply for a European Bank Loan"
+            },
+            "answer": "B"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "tasks": [
+      {
+        "id": "task1",
+        "number": 1,
+        "meta": "Paragraph Writing – 120–150 words",
+        "prompt": "Write a paragraph about the benefits of joining an ASEAN youth cultural exchange programme.",
+        "outline": "Suggested outline: (1) Topic sentence introducing the programme; (2) Two or three key benefits (broadening cultural awareness, improving English & leadership skills, building regional friendships); (3) Concluding sentence.",
+        "sample": "Joining an ASEAN youth cultural exchange programme offers valuable benefits for high school students. First, meeting peers from neighbouring countries broadens cultural awareness and encourages mutual respect for diverse traditions, languages, and festivals. Second, using English daily in workshops and group projects improves communication confidence and leadership skills. Finally, collaborating on community activities builds lasting international friendships and strengthens regional solidarity. In short, taking part in an ASEAN exchange is an eye-opening experience that prepares young people to become responsible regional citizens."
+      },
+      {
+        "id": "task2",
+        "number": 2,
+        "meta": "Formal Proposal Email – 150–180 words",
+        "prompt": "Write a formal email to your school Youth Union proposing an \"ASEAN Cultural Day\" at Ham Rong High School.",
+        "outline": "Required structure: Salutation -> Paragraph 1 (Title, target participants & purpose) -> Paragraph 2 (Main activities: traditional costumes, folk games like bamboo dancing, ASEAN quiz) -> Paragraph 3 (Expected benefits & sign-off).",
+        "sample": "Dear Youth Union Committee, I am writing to propose organizing an \"ASEAN Cultural Day\" for all Grade 11 students at Ham Rong High School next month, with a view to raising awareness of our regional community. During the event, each class could host a cultural booth displaying traditional costumes, posters, and snacks from an ASEAN member state. In addition, we could organize folk games such as bamboo dancing and tug of war, followed by an interactive ASEAN trivia quiz in the schoolyard. Hosting this festival will promote teamwork, English practice, and respect for Southeast Asian diversity. We hope you will consider our proposal. Yours sincerely, Tran Minh Quang."
+      }
+    ]
+  },
+  "speaking": {
+    "topics": [
+      {
+        "number": 1,
+        "title": "Viet Nam's contributions to ASEAN",
+        "ideas": [
+          "Idea 1 – Active member since 1995: Participates responsibly in regional peace and stability.",
+          "Idea 2 – Youth & education: Hosts student exchanges, sports events, and academic forums.",
+          "Idea 3 – Cultural promotion: Shares Vietnamese heritage while respecting ASEAN diversity."
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Essential skills for ASEAN youth volunteers",
+        "ideas": [
+          "Idea 1 – Communication & English: Helps delegates collaborate smoothly across borders.",
+          "Idea 2 – Teamwork & leadership: Enables groups to solve community challenges together.",
+          "Idea 3 – Cultural sensitivity: Showing respect for different traditions builds lasting trust."
+        ]
+      },
+      {
+        "number": 3,
+        "title": "An ASEAN country you would like to visit",
+        "ideas": [
+          "Idea 1 – Destination & reason: Choose a neighbour (e.g., Thailand, Singapore, or Indonesia).",
+          "Idea 2 – Cultural highlights: Mention famous landmarks, festivals, or traditional cuisine.",
+          "Idea 3 – Learning goal: Practise English and make friends with local students."
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Hosting an ASEAN cultural festival at school",
+        "ideas": [
+          "Idea 1 – Food & costume booths: Introduce traditional dishes and national outfits.",
+          "Idea 2 – Folk games: Organize bamboo dancing, stilt walking, or tug of war.",
+          "Idea 3 – Educational value: Raises students' awareness of our 11-member ASEAN community."
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Why learning about neighbouring cultures matters",
+        "ideas": [
+          "Idea 1 – Reducing stereotypes: Understanding customs prevents misunderstandings.",
+          "Idea 2 – Future opportunities: Prepares students for regional scholarships and careers.",
+          "Idea 3 – Stronger solidarity: Shared respect unites young people across Southeast Asia."
+        ]
+      }
+    ]
+  }
+}

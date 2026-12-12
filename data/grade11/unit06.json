@@ -1,0 +1,1209 @@
+{
+  "id": "g11-u06",
+  "grade": 11,
+  "unitNumber": 6,
+  "title": "PRESERVING OUR HERITAGE",
+  "schoolInfo": "SỞ GD&ĐT THANH HÓA • TRƯỜNG THPT HÀM RỒNG • TỔ TIẾNG ANH",
+  "academicYear": "2026 – 2027",
+  "grammarTopic": "To-infinitive Clauses (Mệnh đề nguyên mẫu có 'to')",
+  "audioFile": "audio/grade11/Unit_6_Preserving_Our_Heritage_Listening_Complete.mp3",
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "ancient",
+        "pos": "adj",
+        "ipa": "/ˈeɪnʃənt/",
+        "meaning": "cổ đại, lâu đời"
+      },
+      {
+        "word": "imperial",
+        "pos": "adj",
+        "ipa": "/ɪmˈpɪəriəl/",
+        "meaning": "thuộc hoàng đế, hoàng gia"
+      },
+      {
+        "word": "appreciate",
+        "pos": "v",
+        "ipa": "/əˈpriːʃieɪt/",
+        "meaning": "trân trọng, đánh giá cao"
+      },
+      {
+        "word": "landscape",
+        "pos": "n",
+        "ipa": "/ˈlændskeɪp/",
+        "meaning": "phong cảnh, cảnh quan"
+      },
+      {
+        "word": "archaeological",
+        "pos": "adj",
+        "ipa": "/ˌɑːkiəˈlɒdʒɪkl/",
+        "meaning": "thuộc khảo cổ học"
+      },
+      {
+        "word": "limestone",
+        "pos": "n",
+        "ipa": "/ˈlaɪmstəʊn/",
+        "meaning": "đá vôi"
+      },
+      {
+        "word": "citadel",
+        "pos": "n",
+        "ipa": "/ˈsɪtədəl/",
+        "meaning": "thành trì, kinh thành"
+      },
+      {
+        "word": "monument",
+        "pos": "n",
+        "ipa": "/ˈmɒnjumənt/",
+        "meaning": "di tích, tượng đài"
+      },
+      {
+        "word": "complex",
+        "pos": "n",
+        "ipa": "/ˈkɒmpleks/",
+        "meaning": "quần thể, khu phức hợp"
+      },
+      {
+        "word": "performing arts",
+        "pos": "n",
+        "ipa": "/pəˈfɔːmɪŋ ɑːts/",
+        "meaning": "nghệ thuật biểu diễn"
+      },
+      {
+        "word": "crowdfunding",
+        "pos": "n",
+        "ipa": "/ˈkraʊdfʌndɪŋ/",
+        "meaning": "gây quỹ cộng đồng"
+      },
+      {
+        "word": "preserve",
+        "pos": "v",
+        "ipa": "/prɪˈzɜːv/",
+        "meaning": "bảo tồn, giữ gìn"
+      },
+      {
+        "word": "folk",
+        "pos": "adj",
+        "ipa": "/fəʊk/",
+        "meaning": "thuộc dân gian"
+      },
+      {
+        "word": "restore",
+        "pos": "v",
+        "ipa": "/rɪˈstɔː(r)/",
+        "meaning": "trùng tu, khôi phục"
+      },
+      {
+        "word": "heritage",
+        "pos": "n",
+        "ipa": "/ˈherɪtɪdʒ/",
+        "meaning": "di sản"
+      },
+      {
+        "word": "scenic",
+        "pos": "adj",
+        "ipa": "/ˈsiːnɪk/",
+        "meaning": "có cảnh đẹp"
+      },
+      {
+        "word": "historic",
+        "pos": "adj",
+        "ipa": "/hɪˈstɒrɪk/",
+        "meaning": "có ý nghĩa lịch sử"
+      },
+      {
+        "word": "valley",
+        "pos": "n",
+        "ipa": "/ˈvæli/",
+        "meaning": "thung lũng"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "word": "care for",
+        "pos": "phr v",
+        "ipa": "/keə(r) fɔː(r)/",
+        "meaning": "chăm sóc, bảo vệ"
+      },
+      {
+        "word": "date back to",
+        "pos": "phr v",
+        "ipa": "/deɪt bæk tuː/",
+        "meaning": "có niên đại từ"
+      },
+      {
+        "word": "die out",
+        "pos": "phr v",
+        "ipa": "/daɪ aʊt/",
+        "meaning": "mai một, biến mất"
+      },
+      {
+        "word": "hand down",
+        "pos": "phr v",
+        "ipa": "/hænd daʊn/",
+        "meaning": "truyền lại (cho thế hệ sau)"
+      },
+      {
+        "word": "pass on",
+        "pos": "phr v",
+        "ipa": "/pɑːs ɒn/",
+        "meaning": "truyền bá, chuyển giao"
+      },
+      {
+        "word": "set up",
+        "pos": "phr v",
+        "ipa": "/set ʌp/",
+        "meaning": "thành lập, dựng lên"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "word": "for generations",
+        "pos": "phr",
+        "ipa": "/fɔː ˌdʒenəˈreɪʃnz/",
+        "meaning": "qua nhiều thế hệ"
+      },
+      {
+        "word": "in ruins",
+        "pos": "phr",
+        "ipa": "/ɪn ˈruːɪnz/",
+        "meaning": "trong tình trạng đổ nát"
+      },
+      {
+        "word": "intact",
+        "pos": "phr",
+        "ipa": "/ɪnˈtækt/",
+        "meaning": "còn nguyên vẹn"
+      },
+      {
+        "word": "on display",
+        "pos": "phr",
+        "ipa": "/ɒn dɪˈspleɪ/",
+        "meaning": "được trưng bày"
+      },
+      {
+        "word": "on the heritage list",
+        "pos": "phr",
+        "ipa": "/ɒn ðə ˈherɪtɪdʒ lɪst/",
+        "meaning": "trong danh sách di sản"
+      },
+      {
+        "word": "under threat",
+        "pos": "phr",
+        "ipa": "/ˈʌndə θret/",
+        "meaning": "đang bị đe dọa"
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "archaeology",
+        "rootPos": "n",
+        "rootRaw": "archaeology (n)",
+        "derivatives": [
+          {
+            "word": "archaeologist",
+            "pos": "n",
+            "ipa": "/ˌɑːkiˈɒlədʒɪst/",
+            "raw": "archaeologist (n) /ˌɑːkiˈɒlədʒɪst/"
+          },
+          {
+            "word": "archaeological",
+            "pos": "adj",
+            "ipa": "",
+            "raw": "archaeological (adj)"
+          }
+        ],
+        "pattern": "raise funds for (sth): gây quỹ cho"
+      },
+      {
+        "root": "festive",
+        "rootPos": "adj",
+        "rootRaw": "festive (adj)",
+        "derivatives": [
+          {
+            "word": "festival",
+            "pos": "n",
+            "ipa": "/ˈfestɪvl/",
+            "raw": "festival (n) /ˈfestɪvl/"
+          }
+        ],
+        "pattern": "protect sth from (damage): bảo vệ khỏi"
+      },
+      {
+        "root": "history",
+        "rootPos": "n",
+        "rootRaw": "history (n)",
+        "derivatives": [
+          {
+            "word": "historic",
+            "pos": "adj",
+            "ipa": "/hɪˈstɒrɪk/",
+            "raw": "historic (adj) /hɪˈstɒrɪk/"
+          },
+          {
+            "word": "historical",
+            "pos": "adj",
+            "ipa": "",
+            "raw": "historical (adj)"
+          }
+        ],
+        "pattern": "be famous for (sth): nổi tiếng vì"
+      },
+      {
+        "root": "origin",
+        "rootPos": "n",
+        "rootRaw": "origin (n)",
+        "derivatives": [
+          {
+            "word": "original",
+            "pos": "adj",
+            "ipa": "/əˈrɪdʒənl/",
+            "raw": "original (adj) /əˈrɪdʒənl/"
+          },
+          {
+            "word": "originally",
+            "pos": "adv",
+            "ipa": "",
+            "raw": "originally (adv)"
+          }
+        ],
+        "pattern": "consist of (sth): bao gồm"
+      },
+      {
+        "root": "preserve",
+        "rootPos": "v",
+        "rootRaw": "preserve (v)",
+        "derivatives": [
+          {
+            "word": "preservation",
+            "pos": "n",
+            "ipa": "/ˌprezəˈveɪʃn/",
+            "raw": "preservation (n) /ˌprezəˈveɪʃn/"
+          }
+        ],
+        "pattern": "appreciate (doing sth): trân trọng"
+      },
+      {
+        "root": "restore",
+        "rootPos": "v",
+        "rootRaw": "restore (v)",
+        "derivatives": [
+          {
+            "word": "restoration",
+            "pos": "n",
+            "ipa": "/ˌrestəˈreɪʃn/",
+            "raw": "restoration (n) /ˌrestəˈreɪʃn/"
+          }
+        ],
+        "pattern": "be recognized as (sth): được công nhận là"
+      },
+      {
+        "root": "tradition",
+        "rootPos": "n",
+        "rootRaw": "tradition (n)",
+        "derivatives": [
+          {
+            "word": "traditional",
+            "pos": "adj",
+            "ipa": "/trəˈdɪʃənl/",
+            "raw": "traditional (adj) /trəˈdɪʃənl/"
+          },
+          {
+            "word": "traditionally",
+            "pos": "adv",
+            "ipa": "",
+            "raw": "traditionally (adv)"
+          }
+        ],
+        "pattern": "give voice to (sth): lên tiếng ủng hộ"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "ex-a",
+        "letter": "A",
+        "title": "Complete using the words in the box: crowdfunding, restore, complex, folk, appreciate, limestone",
+        "type": "fill",
+        "wordBank": [
+          "crowdfunding",
+          "restore",
+          "complex",
+          "folk",
+          "appreciate",
+          "limestone"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Local artisans worked for two years to ____________ the wooden roof of the ancient pagoda.",
+            "cue": "",
+            "answer": "restore"
+          },
+          {
+            "number": 2,
+            "promptHtml": "Trang An is famous for its towering ____________ cliffs and peaceful river caves.",
+            "cue": "",
+            "answer": "limestone"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Young volunteers used ____________ online to raise money for repairing the village gate.",
+            "cue": "",
+            "answer": "crowdfunding"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Quan ho singing is a unique form of ____________ performing art in northern Viet Nam.",
+            "cue": "",
+            "answer": "folk"
+          },
+          {
+            "number": 5,
+            "promptHtml": "Visiting museums helps students ____________ the creativity of earlier generations.",
+            "cue": "",
+            "answer": "appreciate"
+          }
+        ]
+      },
+      {
+        "id": "ex-b",
+        "letter": "B",
+        "title": "Circle the correct phrasal verb.",
+        "type": "inline-choice",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Traditional craft skills have been (handed down / died out) from parents to children for centuries.",
+            "choices": [
+              "handed down",
+              "died out"
+            ],
+            "answer": "handed down"
+          },
+          {
+            "number": 2,
+            "promptHtml": "The stone bridge near our town (dates back to / sets up) the seventeenth century.",
+            "choices": [
+              "dates back to",
+              "sets up"
+            ],
+            "answer": "dates back to"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Without young apprentices, many rare folk songs could easily (die out / care for).",
+            "choices": [
+              "die out",
+              "care for"
+            ],
+            "answer": "die out"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Students (set up / passed on) a heritage photography club to promote local monuments.",
+            "choices": [
+              "set up",
+              "passed on"
+            ],
+            "answer": "set up"
+          },
+          {
+            "number": 5,
+            "promptHtml": "Tour guides encourage visitors to (care for / hand down) ancient temples by not littering.",
+            "choices": [
+              "care for",
+              "hand down"
+            ],
+            "answer": "care for"
+          }
+        ]
+      },
+      {
+        "id": "ex-c",
+        "letter": "C",
+        "title": "Complete each sentence using a prepositional phrase from Section A.2.",
+        "type": "fill",
+        "wordBank": [
+          "for generations",
+          "in ruins",
+          "intact",
+          "on display",
+          "on the heritage list",
+          "under threat"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Despite centuries of storms, most wooden houses in Hoi An remain remarkably ____________.",
+            "cue": "",
+            "answer": "intact"
+          },
+          {
+            "number": 2,
+            "promptHtml": "Rare bronze drums from the Dong Son culture are currently ____________ at the national museum.",
+            "cue": "",
+            "answer": "on display"
+          },
+          {
+            "number": 3,
+            "promptHtml": "After the 19th-century fire, parts of the old palace were left ____________.",
+            "cue": "",
+            "answer": "in ruins"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Many coastal heritage sites are ____________ from rising sea levels and heavy tourism.",
+            "cue": "",
+            "answer": "under threat"
+          },
+          {
+            "number": 5,
+            "promptHtml": "Villagers have kept the spring boat festival alive ____________.",
+            "cue": "",
+            "answer": "for generations"
+          }
+        ]
+      },
+      {
+        "id": "ex-d",
+        "letter": "D",
+        "title": "Use the word given in capitals to form a word that fits in the gap.",
+        "type": "fill",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "____________ discovered ancient pottery inside the limestone caves. (ARCHAEOLOGY)",
+            "cue": "ARCHAEOLOGY",
+            "answer": "Archaeologists"
+          },
+          {
+            "number": 2,
+            "promptHtml": "The careful ____________ of the imperial citadel took nearly a decade. (RESTORE)",
+            "cue": "RESTORE",
+            "answer": "restoration"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Hue is home to many ____________ monuments from the Nguyen Dynasty. (HISTORY)",
+            "cue": "HISTORY",
+            "answer": "historic"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Environmental ____________ is essential to protect natural world heritage sites. (PRESERVE)",
+            "cue": "PRESERVE",
+            "answer": "preservation"
+          },
+          {
+            "number": 5,
+            "promptHtml": "The artisans used ____________ methods to repair the carved wooden pillars. (TRADITION)",
+            "cue": "TRADITION",
+            "answer": "traditional"
+          }
+        ]
+      },
+      {
+        "id": "ex-e",
+        "letter": "E",
+        "title": "Complete each sentence with ONE suitable preposition.",
+        "type": "fill",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Ha Long Bay is famous ______ its thousands of emerald limestone islands.",
+            "cue": "",
+            "answer": "for"
+          },
+          {
+            "number": 2,
+            "promptHtml": "The heritage complex consists ______ three main protected zones.",
+            "cue": "",
+            "answer": "of"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Trang An was recognized ______ a mixed UNESCO World Heritage site in 2014.",
+            "cue": "",
+            "answer": "as"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Our class organized a charity concert to raise funds ______ temple repairs.",
+            "cue": "",
+            "answer": "for"
+          },
+          {
+            "number": 5,
+            "promptHtml": "Strict laws protect ancient artifacts ______ illegal trade and damage.",
+            "cue": "",
+            "answer": "from"
+          }
+        ]
+      }
+    ]
+  },
+  "grammar": {
+    "topic": "To-infinitive Clauses (Mệnh đề nguyên mẫu có 'to')",
+    "referenceNotes": [
+      "<strong>To-infinitive Clauses (Mệnh đề nguyên mẫu có &#x27;to&#x27;): 1. Diễn đạt mục đích (Purpose): to / in order to / so as to + V</strong> (dạng phủ định: <em>in order not to / so as not to + V</em>). VD: <em>We visited Hue to explore the Imperial City.</em> <strong>2. Bổ nghĩa cho danh từ / cụm danh từ (Modifying nouns): </strong>đứng sau danh từ có <strong>the first, the second, the last, the next, the only</strong> hoặc <strong>so sánh nhất</strong>. VD: <em>He was the last visitor to leave the museum.</em>"
+    ],
+    "referenceTable": null,
+    "exercises": [
+      {
+        "id": "ex-a",
+        "letter": "A",
+        "title": "Complete with a suitable to-infinitive clause.",
+        "type": "fill",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Volunteers launched a social media campaign ____________ (raise) awareness of folk music.",
+            "cue": "",
+            "answer": "to raise"
+          },
+          {
+            "number": 2,
+            "promptHtml": "Phong Nha-Ke Bang was the first site in this province ____________ (attract) cave researchers.",
+            "cue": "",
+            "answer": "to attract"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Tourists walked quietly in the temple ____________ (not disturb) local worshippers.",
+            "cue": "",
+            "answer": "not to disturb"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Who was the only student ____________ (answer) all the heritage quiz questions?",
+            "cue": "",
+            "answer": "to answer"
+          },
+          {
+            "number": 5,
+            "promptHtml": "The city council hired skilled carpenters ____________ (repair) the wooden bridge.",
+            "cue": "",
+            "answer": "to repair"
+          }
+        ]
+      },
+      {
+        "id": "ex-b",
+        "letter": "B",
+        "title": "Circle the correct option.",
+        "type": "inline-choice",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "My cousin travelled to Quang Nam (to see / seeing) Hoi An Ancient Town.",
+            "choices": [
+              "to see",
+              "seeing"
+            ],
+            "answer": "to see"
+          },
+          {
+            "number": 2,
+            "promptHtml": "She was the youngest artisan (to win / winning) the national folk-craft award.",
+            "choices": [
+              "to win",
+              "winning"
+            ],
+            "answer": "to win"
+          },
+          {
+            "number": 3,
+            "promptHtml": "We booked our museum tickets early (so as not to / in order to not) wait in a long queue.",
+            "choices": [
+              "so as not to",
+              "in order to not"
+            ],
+            "answer": "so as not to"
+          },
+          {
+            "number": 4,
+            "promptHtml": "There are plenty of cultural workshops for teenagers (to join / joining) this summer.",
+            "choices": [
+              "to join",
+              "joining"
+            ],
+            "answer": "to join"
+          },
+          {
+            "number": 5,
+            "promptHtml": "Which is the oldest pagoda (to visit / visited) in your hometown?",
+            "choices": [
+              "to visit",
+              "visited"
+            ],
+            "answer": "to visit"
+          }
+        ]
+      },
+      {
+        "id": "ex-c",
+        "letter": "C",
+        "title": "Find and correct the ONE mistake in each sentence.",
+        "type": "mistake",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "They started a crowdfunding page for preserve the old village well.  -&gt; _______________________",
+            "answer": "for preserve -> to preserve"
+          },
+          {
+            "number": 2,
+            "promptHtml": "Lan was the last person leaving the heritage exhibition yesterday.  -&gt; _______________________",
+            "answer": "leaving -> to leave"
+          },
+          {
+            "number": 3,
+            "promptHtml": "We spoke softly in order to not wake the sleeping residents.  -&gt; _______________________",
+            "answer": "to not -> not to"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Trang An is the first mixed heritage site in Viet Nam recognizing by UNESCO.  -&gt; _______________________",
+            "answer": "recognizing -> to be recognized"
+          },
+          {
+            "number": 5,
+            "promptHtml": "Bring a reusable bottle so as reduce plastic waste at tourist sites.  -&gt; _______________________",
+            "answer": "so as reduce -> so as to reduce"
+          }
+        ]
+      },
+      {
+        "id": "ex-d",
+        "letter": "D",
+        "title": "Rewrite each sentence using a to-infinitive clause.",
+        "type": "rewrite",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Mai joined the heritage club because she wanted to learn traditional calligraphy.",
+            "starter": "Mai joined",
+            "answer": "...the heritage club to learn traditional calligraphy."
+          },
+          {
+            "number": 2,
+            "promptHtml": "Neil Armstrong was the first human who walked on the Moon.",
+            "starter": "Neil Armstrong was",
+            "answer": "...the first human to walk on the Moon."
+          },
+          {
+            "number": 3,
+            "promptHtml": "We took a boat tour early so that we could avoid the midday heat.",
+            "starter": "We took a boat tour early in order",
+            "answer": "...to avoid the midday heat."
+          },
+          {
+            "number": 4,
+            "promptHtml": "Minh is the only student in Class 11B15 who visited My Son Sanctuary.",
+            "starter": "Minh is",
+            "answer": "...the only student in Class 11B15 to visit My Son Sanctuary."
+          },
+          {
+            "number": 5,
+            "promptHtml": "The local museum created a 3D app because it wanted to attract young visitors.",
+            "starter": "The local museum created",
+            "answer": "...a 3D app to attract young visitors."
+          },
+          {
+            "number": 6,
+            "promptHtml": "Please turn off camera flashes so that you don&#x27;t damage the old paintings.",
+            "starter": "Please turn off camera flashes so as",
+            "answer": "...not to damage the old paintings."
+          },
+          {
+            "number": 7,
+            "promptHtml": "Hoa was the last guide who locked the exhibition hall.",
+            "starter": "Hoa was",
+            "answer": "...the last guide to lock the exhibition hall."
+          },
+          {
+            "number": 8,
+            "promptHtml": "Here is a detailed brochure that helps tourists explore the citadel.",
+            "starter": "Here is a detailed brochure",
+            "answer": "...to help tourists explore the citadel."
+          },
+          {
+            "number": 9,
+            "promptHtml": "They raised money from the community because they hoped to restore the communal house.",
+            "starter": "They raised money from the community",
+            "answer": "...to restore the communal house."
+          },
+          {
+            "number": 10,
+            "promptHtml": "Which is the best season when people can visit Ha Long Bay?",
+            "starter": "Which is ______________________________________________________________________?",
+            "answer": "...the best season to visit Ha Long Bay?"
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "audioFile": "audio/grade11/Unit_6_Preserving_Our_Heritage_Listening_Complete.mp3",
+    "instructions": [
+      "Do NOT open or begin answering the listening tasks until you are told to do so.",
+      "Answer ALL questions (1–15) while you are listening; you will hear each recording ONCE only.",
+      "Before each section, you will be given time to read the questions and check your answers afterwards.",
+      "Write your answers clearly in the spaces provided on this question paper. Spelling counts for completion tasks."
+    ],
+    "section1": {
+      "title": "Section 1 • Questions 1–5",
+      "prompt": "You will hear a conversation between a tourist and a museum receptionist about booking a guided heritage tour. First, you have 30 seconds to look at questions 1 to 5. Complete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "items": [
+        {
+          "text": "Tour Name: Historic Citadel Walking Tour",
+          "questionNumber": null,
+          "answer": ""
+        },
+        {
+          "text": "Departure time: (1) ____________________ a.m. daily",
+          "questionNumber": 1,
+          "answer": "9:30"
+        },
+        {
+          "text": "Meeting point: Main (2) ____________________ Gate",
+          "questionNumber": 2,
+          "answer": "West"
+        },
+        {
+          "text": "Group size limit: Maximum (3) ____________________ visitors",
+          "questionNumber": 3,
+          "answer": "15"
+        },
+        {
+          "text": "Included souvenir: A printed (4) ____________________ map",
+          "questionNumber": 4,
+          "answer": "heritage"
+        },
+        {
+          "text": "Student ticket price: (5) ____________________ VND",
+          "questionNumber": 5,
+          "answer": "40,000"
+        }
+      ]
+    },
+    "section2": {
+      "title": "Section 2 • Questions 6–10",
+      "prompt": "You will hear a heritage conservationist talking on a podcast about how young people can help protect cultural traditions. First, you have 30 seconds to look at questions 6 to 10. Choose the correct letter, A, B, or C.",
+      "questions": [
+        {
+          "number": 6,
+          "question": "Why did a group of university students start the 'Heritage Lens' project?",
+          "options": {
+            "A": "To sell expensive antique furniture online",
+            "B": "To create short, engaging videos about endangered folk crafts",
+            "C": "To close historic sites to all tourists"
+          },
+          "answer": "B"
+        },
+        {
+          "number": 7,
+          "question": "What problem do many traditional village artisans face today?",
+          "options": {
+            "A": "Too many teenagers want to become apprentices.",
+            "B": "Younger generations prefer higher-paying city jobs.",
+            "C": "Craft products are forbidden in local markets."
+          },
+          "answer": "B"
+        },
+        {
+          "number": 8,
+          "question": "How does digital archiving help preserve performing arts?",
+          "options": {
+            "A": "It replaces live festivals completely.",
+            "B": "It records melodies and movements permanently for future learners.",
+            "C": "It stops tourists from taking photographs."
+          },
+          "answer": "B"
+        },
+        {
+          "number": 9,
+          "question": "What does the speaker warn tourists NOT to do at ancient monuments?",
+          "options": {
+            "A": "Touch delicate stone carvings or write on walls",
+            "B": "Buy handmade souvenirs from local families",
+            "C": "Listen to licensed local tour guides"
+          },
+          "answer": "A"
+        },
+        {
+          "number": 10,
+          "question": "Where will next month's youth heritage workshop be held?",
+          "options": {
+            "A": "At a shopping mall",
+            "B": "At the Provincial Cultural Museum",
+            "C": "Inside a private hotel"
+          },
+          "answer": "B"
+        }
+      ]
+    },
+    "section3": {
+      "title": "Section 3 • Questions 11–15",
+      "prompt": "You will hear two students, Khoa and Emma, planning a school campaign to preserve local heritage. First, you have 30 seconds to look at questions 11 to 15. Complete the summary below. Write ONE WORD ONLY for each answer.",
+      "summary": "Khoa and Emma want Grade 11 students to care more about local heritage. First, Emma suggests inviting a traditional (11) ____________ to demonstrate bamboo weaving at school. Khoa proposes organizing a weekend cycling trip to visit an ancient (12) ____________ nearby. To raise funds for repairs, they plan to sell hand-painted (13) ____________ during the school fair. They also want to create bilingual (14) ____________ signs so foreign visitors can read the site's history easily. Finally, both agree to upload their photos onto the school (15) ____________.",
+      "answers": {
+        "11": "artisan",
+        "12": "pagoda",
+        "13": "postcards",
+        "14": "English",
+        "15": "website"
+      }
+    },
+    "tapescripts": {
+      "section1": {
+        "narrator": "Narrator: You will hear a conversation between a tourist and a museum receptionist about booking a guided heritage tour. First, you have 30 seconds to look at questions 1 to 5. Now listen carefully and answer questions 1 to 5.",
+        "dialogue": [
+          {
+            "speaker": "Receptionist",
+            "text": "Good morning, Citadel Ticket Desk."
+          },
+          {
+            "speaker": "Tourist",
+            "text": "Hi, I'd like to join the Historic Citadel Walking Tour."
+          },
+          {
+            "speaker": "Receptionist",
+            "text": "Sure! It departs daily at 9:30 a.m. from the Main West Gate. We keep groups small, with a maximum of 15 visitors. Every guest receives a free printed heritage map, and the student ticket price is 40,000 VND."
+          }
+        ]
+      },
+      "section2": {
+        "narrator": "Narrator: You will hear a heritage conservationist talking on a podcast about how young people can help protect cultural traditions. First, you have 30 seconds to look at questions 6 to 10. Now listen and choose the correct letter, A, B, or C.",
+        "dialogue": [
+          {
+            "speaker": "Speaker",
+            "text": "Recently, university students launched 'Heritage Lens' to film short, engaging videos about endangered folk crafts. Many village artisans struggle because younger people move to cities for higher-paying jobs. Digital archiving also helps by recording folk melodies and dances permanently for future learners. When visiting monuments, tourists must never touch delicate carvings or write on walls. Next month's youth heritage workshop takes place at the Provincial Cultural Museum."
+          }
+        ]
+      },
+      "section3": {
+        "narrator": "Narrator: You will hear two students, Khoa and Emma, planning a school campaign to preserve local heritage. First, you have 30 seconds to look at questions 11 to 15. Now listen carefully and complete the summary below.",
+        "dialogue": [
+          {
+            "speaker": "Emma",
+            "text": "Khoa, let's invite a local artisan to show students how to weave bamboo."
+          },
+          {
+            "speaker": "Khoa",
+            "text": "Great! And on Saturday, let's cycle to the ancient pagoda. We can sell hand-painted postcards to raise repair funds and design bilingual English signs for tourists."
+          },
+          {
+            "speaker": "Emma",
+            "text": "Let's upload all our photos to the school website afterwards!"
+          }
+        ]
+      }
+    }
+  },
+  "reading": {
+    "passages": [
+      {
+        "number": 1,
+        "instruction": "Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions from 1 to 8.",
+        "title": "HOI AN ANCIENT TOWN: A LIVING TRADING PORT",
+        "paragraphsHtml": [
+          "Located in central Viet Nam near the mouth of the Thu Bon River, Hoi An Ancient Town was inscribed as a UNESCO World Heritage Site in 1999. Active from the 15th to the 19th century as a Southeast Asian commercial port, the 30-hectare historic core and its 280-hectare buffer zone preserve a rare fusion of indigenous Vietnamese traditions alongside Chinese, Japanese, and later European architectural influences.",
+          "The town features 1,107 well-preserved timber-frame buildings, including family cult houses, pagodas, an open market, and the iconic 18th-century Japanese covered bridge. Its original grid street plan remains <strong>intact</strong>, with shopfronts facing narrow pedestrian streets for customers and rear entrances opening onto the river for loading goods. Because economic activity slowed in the late 19th century, <strong><u class=\"u-hl\">older wooden buildings were not replaced with modern concrete structures.</u></strong>",
+          "Today, Hoi An is protected under Viet Nam&#x27;s Cultural Heritage Law and managed by the Hoi An Center for Monuments Management and Preservation. Entrance ticket revenue is reinvested directly into conservation programmes, staff training, and flood-control measures across the buffer zone. By <strong>combining</strong> strict architectural rules with living community festivals, Hoi An links cultural preservation with the nearby Cu Lao Cham Biosphere Reserve to balance heritage protection and sustainable tourism."
+        ],
+        "source": "(Adapted from UNESCO World Heritage Centre, \"Hoi An Ancient Town\", whc.unesco.org)",
+        "questions": [
+          {
+            "number": 1,
+            "questionHtml": "Which of the following is NOT mentioned in paragraph 2 as a structure found in Hoi An?",
+            "options": {
+              "A": "Family cult houses",
+              "B": "Pagodas",
+              "C": "The Japanese covered bridge",
+              "D": "Modern glass skyscrapers"
+            },
+            "answer": "D"
+          },
+          {
+            "number": 2,
+            "questionHtml": "The word <strong>&quot;intact&quot;</strong> in paragraph 2 is OPPOSITE in meaning to _______.",
+            "options": {
+              "A": "complete",
+              "B": "damaged",
+              "C": "original",
+              "D": "preserved"
+            },
+            "answer": "B"
+          },
+          {
+            "number": 3,
+            "questionHtml": "The word <strong>&quot;combining&quot;</strong> in paragraph 3 is closest in meaning to _______.",
+            "options": {
+              "A": "separating",
+              "B": "uniting",
+              "C": "ignoring",
+              "D": "replacing"
+            },
+            "answer": "B"
+          },
+          {
+            "number": 4,
+            "questionHtml": "Why did houses in Hoi An originally have rear entrances opening onto the river?",
+            "options": {
+              "A": "To allow merchants to load and unload goods from boats easily",
+              "B": "To prevent tourists from entering the main streets",
+              "C": "To create space for modern car parks",
+              "D": "To protect roofs from mountain winds"
+            },
+            "answer": "A"
+          },
+          {
+            "number": 5,
+            "questionHtml": "Which of the following best paraphrases the underlined sentence in paragraph 2?",
+            "options": {
+              "A": "Traditional wooden architecture survived because modern concrete buildings were not built over it.",
+              "B": "Residents tore down all wooden houses in the 19th century to build concrete offices.",
+              "C": "Modern concrete buildings helped Hoi An become a busy industrial port.",
+              "D": "Wooden structures in Hoi An were replaced every ten years with steel."
+            },
+            "answer": "A"
+          },
+          {
+            "number": 6,
+            "questionHtml": "According to paragraph 3, how is revenue from entrance tickets used?",
+            "options": {
+              "A": "It is sent abroad to foreign trading companies.",
+              "B": "It is invested directly into conservation, staff training, and flood control.",
+              "C": "It is spent only on building new hotels.",
+              "D": "It is used to close the Japanese bridge."
+            },
+            "answer": "B"
+          },
+          {
+            "number": 7,
+            "questionHtml": "Which of the following is TRUE according to the passage?",
+            "options": {
+              "A": "Hoi An was inscribed as a UNESCO World Heritage Site in 1999.",
+              "B": "Hoi An's buffer zone covers 30 hectares.",
+              "C": "Only Vietnamese architectural styles appear in Hoi An.",
+              "D": "Local festivals are banned inside the historic core."
+            },
+            "answer": "A"
+          },
+          {
+            "number": 8,
+            "questionHtml": "In which paragraph does the writer mention the link between Hoi An and the Cu Lao Cham Biosphere Reserve?",
+            "options": {
+              "A": "Paragraph 1",
+              "B": "Paragraph 2",
+              "C": "Paragraph 3",
+              "D": "None of them"
+            },
+            "answer": "C"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "instruction": "Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions from 9 to 18.",
+        "title": "TRANG AN: WHERE NATURE AND HUMAN HISTORY MEET",
+        "paragraphsHtml": [
+          "Situated in Ninh Binh Province near the southern edge of the Red River Delta, the Trang An Landscape Complex is Viet Nam&#x27;s first mixed cultural and natural World Heritage property. [I] Spanning 6,226 hectares and surrounded by a 6,026-hectare buffer zone of rural rice paddies, the site unites three protected areas, including the Hoa Lu Ancient Capital and the Trang An–Tam Coc–Bich Dong scenic landscape. [II] About 14,000 residents live within the area, mostly farming families, while much of the limestone massif remains wild and uninhabited. [III] Towering rock cones up to 200 metres high enclose tranquil valleys linked by subterranean river caves. [IV]",
+          "Geologically, Trang An is an <strong>extraordinary</strong> tropical tower-karst landscape that was invaded by the sea several times in the past before rising back above water. Beyond <strong>its</strong> natural beauty, caves across the massif preserve archaeological deposits documenting over 30,000 years of continuous human life. Excavations show how early hunter-gatherers adapted to dramatic climate shifts and repeated sea-level changes during the late Pleistocene and early Holocene.",
+          "Today, visitors explore the winding waterways in traditional sampans rowed by local guides, experiencing close contact with rainforests, limestone cliffs, and golden rice fields. <strong><u class=\"u-hl\">Involving local boat rowers directly in eco-tourism provides steady livelihoods while encouraging community stewardship of the site.</u></strong>",
+          "Preserving Trang An requires balancing growing visitor numbers with strict environmental care. By protecting cave archaeology, limiting noisy motorboats, and supporting local agriculture, authorities aim to keep this <strong>serene</strong> heritage landscape intact for future generations."
+        ],
+        "source": "(Adapted from UNESCO World Heritage Centre, \"Trang An Landscape Complex\", whc.unesco.org)",
+        "questions": [
+          {
+            "number": 9,
+            "questionHtml": "Where in paragraph 1 does the following sentence best fit?<br/>&quot;Small wooden boats can pass quietly through several of these underground waterways.&quot;",
+            "options": {
+              "A": "[I]",
+              "B": "[II]",
+              "C": "[III]",
+              "D": "[IV]"
+            },
+            "answer": "D"
+          },
+          {
+            "number": 10,
+            "questionHtml": "The word <strong>&quot;extraordinary&quot;</strong> in paragraph 2 is OPPOSITE in meaning to _______.",
+            "options": {
+              "A": "remarkable",
+              "B": "ordinary",
+              "C": "impressive",
+              "D": "unusual"
+            },
+            "answer": "B"
+          },
+          {
+            "number": 11,
+            "questionHtml": "The word <strong>&quot;its&quot;</strong> in paragraph 2 refers to _______.",
+            "options": {
+              "A": "the sea's",
+              "B": "Trang An's",
+              "C": "early Holocene's",
+              "D": "water's"
+            },
+            "answer": "B"
+          },
+          {
+            "number": 12,
+            "questionHtml": "The word <strong>&quot;serene&quot;</strong> in paragraph 4 is closest in meaning to _______.",
+            "options": {
+              "A": "crowded",
+              "B": "noisy",
+              "C": "peaceful",
+              "D": "dangerous"
+            },
+            "answer": "C"
+          },
+          {
+            "number": 13,
+            "questionHtml": "Which of the following is NOT mentioned in paragraph 1 as part of the Trang An area?",
+            "options": {
+              "A": "Hoa Lu Ancient Capital",
+              "B": "Rural rice paddies",
+              "C": "Limestone rock towers",
+              "D": "Deep-sea oil platforms"
+            },
+            "answer": "D"
+          },
+          {
+            "number": 14,
+            "questionHtml": "Which of the following best paraphrases the underlined sentence in paragraph 3?",
+            "options": {
+              "A": "Employing local residents as boat guides creates reliable income and motivates them to protect Trang An.",
+              "B": "Local boat rowers are banned from working inside the heritage buffer zone.",
+              "C": "Eco-tourism only succeeds when outside companies replace local guides.",
+              "D": "Community stewardship is unnecessary if ticket prices are raised."
+            },
+            "answer": "A"
+          },
+          {
+            "number": 15,
+            "questionHtml": "According to paragraph 2, how long does the archaeological record of human occupation in Trang An caves span?",
+            "options": {
+              "A": "About 200 years",
+              "B": "Over 14,000 years",
+              "C": "Over 30,000 years",
+              "D": "Exactly 6,226 years"
+            },
+            "answer": "C"
+          },
+          {
+            "number": 16,
+            "questionHtml": "Which of the following best summarizes paragraph 2?",
+            "options": {
+              "A": "Trang An combines rare karst geology with 30,000-year-old evidence of human adaptation.",
+              "B": "The sea currently covers all limestone caves in Ninh Binh Province.",
+              "C": "Early humans left Trang An because there were no caves for shelter.",
+              "D": "Archaeological excavations are forbidden inside the buffer zone."
+            },
+            "answer": "A"
+          },
+          {
+            "number": 17,
+            "questionHtml": "What can be inferred from paragraph 4 about motorboats in Trang An?",
+            "options": {
+              "A": "Restricting noisy motorboats helps protect the calm environment and cave ecosystems.",
+              "B": "Motorboats are the main way tourists enter narrow underground caves.",
+              "C": "Local farmers prefer loud speedboats over traditional sampans.",
+              "D": "Tourism authorities plan to remove all water from the valleys."
+            },
+            "answer": "A"
+          },
+          {
+            "number": 18,
+            "questionHtml": "Which of the following best serves as the title for the passage?",
+            "options": {
+              "A": "Why Rice Farming Is Disappearing in Ninh Binh",
+              "B": "Trang An Landscape Complex: Preserving Natural and Cultural Heritage",
+              "C": "How to Build Modern Bridges Over Limestone Rivers",
+              "D": "A Guide to Deep-Sea Diving in Southeast Asia"
+            },
+            "answer": "B"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "tasks": [
+      {
+        "id": "task1",
+        "number": 1,
+        "meta": "Paragraph Writing – 120–150 words",
+        "prompt": "Write a paragraph about practical ways young people can help preserve cultural heritage in their community.",
+        "outline": "Suggested outline: (1) Topic sentence emphasizing youth responsibility; (2) Two or three actions (promoting heritage on social media, joining volunteer clean-ups, learning traditional folk arts); (3) Concluding sentence.",
+        "sample": "Young people play a vital role in preserving local cultural heritage for future generations. First, students can use social media creatively to share short videos and bilingual posts about historic monuments, helping more peers appreciate their value. Second, joining weekend volunteer clean-ups at temples and communal houses keeps heritage sites clean and welcoming. Finally, participating in folk music or traditional craft clubs prevents valuable skills from dying out. In short, combining digital creativity with hands-on community action allows teenagers to keep their heritage alive."
+      },
+      {
+        "id": "task2",
+        "number": 2,
+        "meta": "Formal Proposal Email – 150–180 words",
+        "prompt": "Write a formal email to your local Cultural Centre proposing a weekend \"Youth Heritage Workshop\" for high school students.",
+        "outline": "Required structure: Salutation -> Paragraph 1 (Purpose) -> Paragraph 2 (Proposed activities: folk singing demo, pottery workshop, digital photo contest) -> Paragraph 3 (Expected outcomes & sign-off).",
+        "sample": "Dear Director, I am writing on behalf of Grade 11 students at Ham Rong High School to propose hosting a weekend \"Youth Heritage Workshop\" at your Cultural Centre to inspire teenagers to protect local traditions. During the half-day event, local artisans could demonstrate folk singing and traditional pottery, followed by a student digital photography contest showcasing nearby historic sites. This workshop would connect students directly with experienced craftsmen while promoting heritage tourism online. We hope you will consider our proposal. Yours sincerely, Pham Quynh Anh."
+      }
+    ]
+  },
+  "speaking": {
+    "topics": [
+      {
+        "number": 1,
+        "title": "A famous heritage site in Viet Nam you admire",
+        "ideas": [
+          "Idea 1 – Location & status: Introduce Hoi An, Trang An, or Ha Long Bay (UNESCO site).",
+          "Idea 2 – Unique features: Describe historic architecture, limestone caves, or cultural fusion.",
+          "Idea 3 – Why visit: Emphasize its educational value and scenic beauty."
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Using social media to promote cultural heritage",
+        "ideas": [
+          "Idea 1 – Creative content: Short reels, vlogs, and infographics attract young audiences.",
+          "Idea 2 – Crowdfunding: Online campaigns can raise funds to restore local temples.",
+          "Idea 3 – Global reach: Bilingual posts introduce Vietnamese traditions to foreign friends."
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Preserving intangible heritage like folk music and crafts",
+        "ideas": [
+          "Idea 1 – School clubs: Invite local artisans to teach folk singing or bamboo weaving.",
+          "Idea 2 – Digital archiving: Record performances cleanly so rare songs do not die out.",
+          "Idea 3 – Supporting artisans: Buy authentic handmade crafts instead of mass-produced items."
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Balancing heritage tourism and environmental protection",
+        "ideas": [
+          "Idea 1 – Visitor limits: Control crowd sizes and ban littering at historic sites.",
+          "Idea 2 – Eco-friendly transport: Use bicycles, electric carts, or hand-rowed sampans.",
+          "Idea 3 – Local livelihoods: Train local residents as guides so the community benefits."
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Why historic monuments should be preserved rather than replaced",
+        "ideas": [
+          "Idea 1 – Living history: Old buildings connect young generations to their ancestors.",
+          "Idea 2 – Cultural identity: Heritage gives each town its unique character.",
+          "Idea 3 – Economic value: Well-preserved sites attract sustainable cultural tourism."
+        ]
+      }
+    ]
+  }
+}

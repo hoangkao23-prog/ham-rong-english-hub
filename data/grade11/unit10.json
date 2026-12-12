@@ -1,0 +1,1230 @@
+{
+  "id": "g11-u10",
+  "grade": 11,
+  "unitNumber": 10,
+  "title": "THE ECOSYSTEM",
+  "schoolInfo": "SỞ GD&ĐT THANH HÓA • TRƯỜNG THPT HÀM RỒNG • TỔ TIẾNG ANH",
+  "academicYear": "2026 – 2027",
+  "grammarTopic": "COMPOUND NOUNS (DANH TỪ GHÉP)",
+  "audioFile": "audio/grade11/Unit_10_The_Ecosystem_Listening_Complete.mp3",
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "biodiversity",
+        "pos": "n",
+        "ipa": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+        "meaning": "đa dạng sinh học"
+      },
+      {
+        "word": "mammal",
+        "pos": "n",
+        "ipa": "/ˈmæml/",
+        "meaning": "động vật có vú"
+      },
+      {
+        "word": "conservation",
+        "pos": "n",
+        "ipa": "/ˌkɒnsəˈveɪʃn/",
+        "meaning": "sự bảo tồn"
+      },
+      {
+        "word": "mangrove",
+        "pos": "n",
+        "ipa": "/ˈmæŋɡrəʊv/",
+        "meaning": "cây ngập mặn"
+      },
+      {
+        "word": "coral reef",
+        "pos": "n",
+        "ipa": "/ˈkɒrəl riːf/",
+        "meaning": "rạn san hô"
+      },
+      {
+        "word": "native",
+        "pos": "adj",
+        "ipa": "/ˈneɪtɪv/",
+        "meaning": "bản địa"
+      },
+      {
+        "word": "deforestation",
+        "pos": "n",
+        "ipa": "/ˌdiːˌfɒrɪˈsteɪʃn/",
+        "meaning": "nạn phá rừng"
+      },
+      {
+        "word": "natural resource",
+        "pos": "n",
+        "ipa": "/ˈnætʃrəl rɪˈzɔːs/",
+        "meaning": "tài nguyên thiên nhiên"
+      },
+      {
+        "word": "ecosystem",
+        "pos": "n",
+        "ipa": "/ˈiːkəʊsɪstəm/",
+        "meaning": "hệ sinh thái"
+      },
+      {
+        "word": "overuse",
+        "pos": "v/n",
+        "ipa": "/ˌəʊvəˈjuːz/",
+        "meaning": "lạm dụng, dùng quá mức"
+      },
+      {
+        "word": "endangered",
+        "pos": "adj",
+        "ipa": "/ɪnˈdeɪndʒəd/",
+        "meaning": "có nguy cơ tuyệt chủng"
+      },
+      {
+        "word": "rainforest",
+        "pos": "n",
+        "ipa": "/ˈreɪnfɒrɪst/",
+        "meaning": "rừng mưa nhiệt đới"
+      },
+      {
+        "word": "flora and fauna",
+        "pos": "n",
+        "ipa": "/ˈflɔːrə ənd ˈfɔːnə/",
+        "meaning": "hệ thực vật và động vật"
+      },
+      {
+        "word": "restore",
+        "pos": "v",
+        "ipa": "/rɪˈstɔː(r)/",
+        "meaning": "phục hồi, khôi phục"
+      },
+      {
+        "word": "food chain",
+        "pos": "n",
+        "ipa": "/ˈfuːd tʃeɪn/",
+        "meaning": "chuỗi thức ăn"
+      },
+      {
+        "word": "species",
+        "pos": "n",
+        "ipa": "/ˈspiːʃiːz/",
+        "meaning": "loài (sinh vật)"
+      },
+      {
+        "word": "habitat",
+        "pos": "n",
+        "ipa": "/ˈhæbɪtæt/",
+        "meaning": "môi trường sống"
+      },
+      {
+        "word": "wetland",
+        "pos": "n",
+        "ipa": "/ˈwetlənd/",
+        "meaning": "vùng đất ngập nước"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "word": "break down",
+        "pos": "phr v",
+        "ipa": "/breɪk daʊn/",
+        "meaning": "phân hủy, sụp đổ"
+      },
+      {
+        "word": "cut down",
+        "pos": "phr v",
+        "ipa": "/kʌt daʊn/",
+        "meaning": "chặt hạ (cây)"
+      },
+      {
+        "word": "die out",
+        "pos": "phr v",
+        "ipa": "/daɪ aʊt/",
+        "meaning": "tuyệt chủng, biến mất"
+      },
+      {
+        "word": "feed on",
+        "pos": "phr v",
+        "ipa": "/fiːd ɒn/",
+        "meaning": "ăn (loài nào đó) để sống"
+      },
+      {
+        "word": "run out of",
+        "pos": "phr v",
+        "ipa": "/rʌn aʊt əv/",
+        "meaning": "cạn kiệt"
+      },
+      {
+        "word": "wipe out",
+        "pos": "phr v",
+        "ipa": "/waɪp aʊt/",
+        "meaning": "xóa sổ, tiêu diệt"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "word": "at risk",
+        "pos": "phr",
+        "ipa": "/æt rɪsk/",
+        "meaning": "đang gặp nguy hiểm"
+      },
+      {
+        "word": "in balance",
+        "pos": "phr",
+        "ipa": "/ɪn ˈbælənz/",
+        "meaning": "ở trạng thái cân bằng"
+      },
+      {
+        "word": "in danger of",
+        "pos": "phr",
+        "ipa": "/ɪn ˈdeɪndʒə(r) əv/",
+        "meaning": "có nguy cơ bị"
+      },
+      {
+        "word": "in the wild",
+        "pos": "phr",
+        "ipa": "/ɪn ðə waɪld/",
+        "meaning": "trong tự nhiên"
+      },
+      {
+        "word": "on the decline",
+        "pos": "phr",
+        "ipa": "/ɒn ðə dɪˈklaɪn/",
+        "meaning": "đang suy giảm"
+      },
+      {
+        "word": "under protection",
+        "pos": "phr",
+        "ipa": "/ˈʌndə prəˈtekʃn/",
+        "meaning": "được bảo vệ"
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "conserve",
+        "rootPos": "v",
+        "rootRaw": "conserve (v)",
+        "derivatives": [
+          {
+            "word": "conservation",
+            "pos": "n",
+            "ipa": "/ˌkɒnsəˈveɪʃn/",
+            "raw": "conservation (n) /ˌkɒnsəˈveɪʃn/"
+          },
+          {
+            "word": "conservationist",
+            "pos": "n",
+            "ipa": "",
+            "raw": "conservationist (n)"
+          }
+        ],
+        "pattern": "be home to (species): là nơi sinh sống của"
+      },
+      {
+        "root": "danger",
+        "rootPos": "n",
+        "rootRaw": "danger (n)",
+        "derivatives": [
+          {
+            "word": "endangered",
+            "pos": "adj",
+            "ipa": "/ɪnˈdeɪndʒəd/",
+            "raw": "endangered (adj) /ɪnˈdeɪndʒəd/"
+          },
+          {
+            "word": "dangerous",
+            "pos": "adj",
+            "ipa": "",
+            "raw": "dangerous (adj)"
+          }
+        ],
+        "pattern": "play a key role in (sth): đóng vai trò then chốt"
+      },
+      {
+        "root": "destroy",
+        "rootPos": "v",
+        "rootRaw": "destroy (v)",
+        "derivatives": [
+          {
+            "word": "destruction",
+            "pos": "n",
+            "ipa": "/dɪˈstrʌkʃn/",
+            "raw": "destruction (n) /dɪˈstrʌkʃn/"
+          },
+          {
+            "word": "destructive",
+            "pos": "adj",
+            "ipa": "",
+            "raw": "destructive (adj)"
+          }
+        ],
+        "pattern": "depend on (sth): phụ thuộc vào"
+      },
+      {
+        "root": "diverse",
+        "rootPos": "adj",
+        "rootRaw": "diverse (adj)",
+        "derivatives": [
+          {
+            "word": "biodiversity",
+            "pos": "n",
+            "ipa": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+            "raw": "biodiversity (n) /ˌbaɪəʊdaɪˈvɜːsəti/"
+          },
+          {
+            "word": "diversity",
+            "pos": "n",
+            "ipa": "",
+            "raw": "diversity (n)"
+          }
+        ],
+        "pattern": "protect sth from (erosion): bảo vệ khỏi"
+      },
+      {
+        "root": "ecology",
+        "rootPos": "n",
+        "rootRaw": "ecology (n)",
+        "derivatives": [
+          {
+            "word": "ecological",
+            "pos": "adj",
+            "ipa": "/ˌiːkəˈlɒdʒɪkl/",
+            "raw": "ecological (adj) /ˌiːkəˈlɒdʒɪkl/"
+          },
+          {
+            "word": "ecologist",
+            "pos": "n",
+            "ipa": "",
+            "raw": "ecologist (n)"
+          }
+        ],
+        "pattern": "be rich in (biodiversity): giàu đa dạng sinh học"
+      },
+      {
+        "root": "survive",
+        "rootPos": "v",
+        "rootRaw": "survive (v)",
+        "derivatives": [
+          {
+            "word": "survival",
+            "pos": "n",
+            "ipa": "/səˈvaɪvl/",
+            "raw": "survival (n) /səˈvaɪvl/"
+          },
+          {
+            "word": "survivor",
+            "pos": "n",
+            "ipa": "",
+            "raw": "survivor (n)"
+          }
+        ],
+        "pattern": "lead to (habitat loss): dẫn đến"
+      },
+      {
+        "root": "tropic",
+        "rootPos": "n",
+        "rootRaw": "tropic (n)",
+        "derivatives": [
+          {
+            "word": "tropical",
+            "pos": "adj",
+            "ipa": "/ˈtrɒpɪkl/",
+            "raw": "tropical (adj) /ˈtrɒpɪkl/"
+          }
+        ],
+        "pattern": "be made up of (sth): được tạo thành từ"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "ex-a",
+        "letter": "A",
+        "title": "Complete using the words in the box: biodiversity, habitat, mangrove, food chain, endangered, wetland",
+        "type": "fill",
+        "wordBank": [
+          "biodiversity",
+          "habitat",
+          "mangrove",
+          "food chain",
+          "endangered",
+          "wetland"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Cuc Phuong National Park is famous for its rich ____________, with thousands of plant and animal species.",
+            "cue": "",
+            "answer": "biodiversity"
+          },
+          {
+            "number": 2,
+            "promptHtml": "When one species disappears, the entire ____________ in that forest can be disrupted.",
+            "cue": "",
+            "answer": "food chain"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Coastal ____________ forests act as natural shields against big waves and storms.",
+            "cue": "",
+            "answer": "mangrove"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Illegal hunting has pushed several rare Asian mammals onto the ____________ list.",
+            "cue": "",
+            "answer": "endangered"
+          },
+          {
+            "number": 5,
+            "promptHtml": "Destroying a river&#x27;s natural ____________ makes it impossible for local birds to nest.",
+            "cue": "",
+            "answer": "habitat"
+          }
+        ]
+      },
+      {
+        "id": "ex-b",
+        "letter": "B",
+        "title": "Complete using the correct form of the phrasal verbs: break down, cut down, die out, feed on, wipe out",
+        "type": "fill",
+        "wordBank": [
+          "break down",
+          "cut down",
+          "die out",
+          "feed on",
+          "wipe out"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Giant pandas ____________ bamboo shoots for most of their daily energy.",
+            "cue": "",
+            "answer": "feed on"
+          },
+          {
+            "number": 2,
+            "promptHtml": "If companies continue to ____________ ancient trees, many forest birds will lose their homes.",
+            "cue": "",
+            "answer": "cut down"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Plastic bags take hundreds of years to ____________ in coastal soil and ocean water.",
+            "cue": "",
+            "answer": "break down"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Scientists warn that many coral species could ____________ if ocean temperatures keep rising.",
+            "cue": "",
+            "answer": "die out"
+          },
+          {
+            "number": 5,
+            "promptHtml": "A severe oil spill can ____________ thousands of fish and seabirds in just a few days.",
+            "cue": "",
+            "answer": "wipe out"
+          }
+        ]
+      },
+      {
+        "id": "ex-c",
+        "letter": "C",
+        "title": "Complete using the prepositional phrases: in balance, in danger of, in the wild, on the decline, under protection",
+        "type": "fill",
+        "wordBank": [
+          "in balance",
+          "in danger of",
+          "in the wild",
+          "on the decline",
+          "under protection"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Because of overfishing, several tropical reef fish populations are now ____________.",
+            "cue": "",
+            "answer": "on the decline"
+          },
+          {
+            "number": 2,
+            "promptHtml": "Predators and prey help keep a forest ecosystem ____________.",
+            "cue": "",
+            "answer": "in balance"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Fewer than a hundred Delacour&#x27;s langurs remain ____________ across northern Viet Nam.",
+            "cue": "",
+            "answer": "in the wild"
+          },
+          {
+            "number": 4,
+            "promptHtml": "All rare birds inside the national park are ____________ by local rangers.",
+            "cue": "",
+            "answer": "under protection"
+          },
+          {
+            "number": 5,
+            "promptHtml": "Without immediate conservation, coastal sea turtles are ____________ disappearing forever.",
+            "cue": "",
+            "answer": "in danger of"
+          }
+        ]
+      },
+      {
+        "id": "ex-d",
+        "letter": "D",
+        "title": "Write the correct form of the word in brackets.",
+        "type": "fill",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Wildlife ____________ work hard to protect endangered animals from poachers. (CONSERVE)",
+            "cue": "CONSERVE",
+            "answer": "conservationists"
+          },
+          {
+            "number": 2,
+            "promptHtml": "Rapid deforestation causes widespread ____________ of natural habitats. (DESTROY)",
+            "cue": "DESTROY",
+            "answer": "destruction"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Ecotourism can support both local incomes and ____________ balance. (ECOLOGY)",
+            "cue": "ECOLOGY",
+            "answer": "ecological"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Clean water and healthy reefs are essential for the ____________ of marine life. (SURVIVE)",
+            "cue": "SURVIVE",
+            "answer": "survival"
+          },
+          {
+            "number": 5,
+            "promptHtml": "Viet Nam&#x27;s ____________ rainforests contain hundreds of medicinal plants. (TROPIC)",
+            "cue": "TROPIC",
+            "answer": "tropical"
+          }
+        ]
+      },
+      {
+        "id": "ex-e",
+        "letter": "E",
+        "title": "Fill in each blank with ONE suitable preposition.",
+        "type": "fill",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Can Gio Biosphere Reserve is home _____ more than 150 mangrove and wildlife species.",
+            "cue": "",
+            "answer": "to"
+          },
+          {
+            "number": 2,
+            "promptHtml": "Healthy wetlands play a key role _____ filtering polluted water before it reaches the sea.",
+            "cue": "",
+            "answer": "in"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Coastal communities depend _____ healthy coral reefs for fishing and tourism.",
+            "cue": "",
+            "answer": "on"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Mangrove roots protect shorelines _____ erosion during tropical storms.",
+            "cue": "",
+            "answer": "from"
+          },
+          {
+            "number": 5,
+            "promptHtml": "An ecosystem is made up _____ living organisms and their non-living environment.",
+            "cue": "",
+            "answer": "of"
+          }
+        ]
+      }
+    ]
+  },
+  "grammar": {
+    "topic": "COMPOUND NOUNS (DANH TỪ GHÉP)",
+    "referenceNotes": [],
+    "referenceTable": {
+      "headers": [
+        "Formation / Cấu tạo",
+        "Form & Plural Rule",
+        "Examples"
+      ],
+      "rows": [
+        [
+          "Noun + Noun",
+          "Viết liền (1 từ), gạch nối hoặc tách rời; thêm -s/-es vào danh từ chính (thường là từ sau).",
+          "food chain(s), national park(s), rainforest(s), sea level(s)"
+        ],
+        [
+          "Adjective + Noun",
+          "Thường nhấn trọng âm ở từ đầu; số nhiều thêm vào danh từ.",
+          "greenhouse(s), wildlife, freshwater, global warming"
+        ],
+        [
+          "Verb-ing / Verb + Noun",
+          "Danh động từ hoặc động từ + danh từ chỉ mục đích/công cụ.",
+          "swimming pool, drinking water, washing machine"
+        ],
+        [
+          "Noun + Verb / Preposition",
+          "Thường viết liền; chỉ hiện tượng hoặc sự kiện.",
+          "rainfall, sunrise, sunset, drawback, breakdown"
+        ]
+      ]
+    },
+    "exercises": [
+      {
+        "id": "ex-a",
+        "letter": "A",
+        "title": "Match a word in A with a word in B to complete the sentences: A: climate, nature, coral, life, wildlife | B: conservation, reserve, change, expectancy, reef",
+        "type": "fill",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "A ____________ is a protected area where rare plants and animals can live safely.",
+            "cue": "",
+            "answer": "nature reserve"
+          },
+          {
+            "number": 2,
+            "promptHtml": "Rising ocean temperatures caused by ____________ threaten marine habitats.",
+            "cue": "",
+            "answer": "climate change"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Healthy wetlands increase the ____________ of migratory waterbirds.",
+            "cue": "",
+            "answer": "life expectancy"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Divers were amazed by the colourful fish swimming around the ____________.",
+            "cue": "",
+            "answer": "coral reef"
+          },
+          {
+            "number": 5,
+            "promptHtml": "Students joined a ____________ project to plant trees in Cuc Phuong.",
+            "cue": "",
+            "answer": "wildlife conservation"
+          }
+        ]
+      },
+      {
+        "id": "ex-b",
+        "letter": "B",
+        "title": "Choose the correct option (A, B, C, or D) to complete each sentence.",
+        "type": "mcq",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Several ______ in Viet Nam protect endangered primates and tropical birds.",
+            "options": {
+              "A": "national parks",
+              "B": "nationals park",
+              "C": "nation park",
+              "D": "national's parks"
+            },
+            "answer": "A"
+          },
+          {
+            "number": 2,
+            "promptHtml": "Burning fossil fuels releases ______ that trap heat in the Earth&#x27;s atmosphere.",
+            "options": {
+              "A": "green houses",
+              "B": "greenhouse gases",
+              "C": "gas greenhouses",
+              "D": "greening houses"
+            },
+            "answer": "B"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Pollution can destroy ______, leaving fish and frogs without safe places to breed.",
+            "options": {
+              "A": "freshwaters",
+              "B": "water fresh",
+              "C": "freshwater habitats",
+              "D": "habitats fresh"
+            },
+            "answer": "C"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Heavy ______ during the monsoon season helps fill wetlands and underground streams.",
+            "options": {
+              "A": "fallrain",
+              "B": "rainfalling",
+              "C": "rainfall",
+              "D": "rainsfall"
+            },
+            "answer": "C"
+          },
+          {
+            "number": 5,
+            "promptHtml": "A balanced ______ connects green plants, plant-eaters, and top predators.",
+            "options": {
+              "A": "chain food",
+              "B": "food chain",
+              "C": "feeding chain",
+              "D": "foods chain"
+            },
+            "answer": "B"
+          }
+        ]
+      },
+      {
+        "id": "ex-c",
+        "letter": "C",
+        "title": "Find and correct ONE mistake in each sentence.",
+        "type": "mistake",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Many endanger species live inside U Minh Thuong National Park.",
+            "answer": "endanger -> endangered"
+          },
+          {
+            "number": 2,
+            "promptHtml": "Coastal mangroves protect villages from rising seas levels and strong storms.",
+            "answer": "seas levels -> sea levels"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Eco-tourists should avoid leaving plastics bottles along forest trails.",
+            "answer": "plastics bottles -> plastic bottles"
+          },
+          {
+            "number": 4,
+            "promptHtml": "The ranger explained how natures reserves keep local biodiversity intact.",
+            "answer": "natures reserves -> nature reserves"
+          },
+          {
+            "number": 5,
+            "promptHtml": "Cutting down rain forests reduces oxygen and increases airs pollution.",
+            "answer": "airs pollution -> air pollution"
+          }
+        ]
+      },
+      {
+        "id": "ex-d",
+        "letter": "D",
+        "title": "Rewrite each sentence using a compound noun to replace the underlined phrase. (10 sentences)",
+        "type": "rewrite",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "We visited a <u class=\"u-hl\">park that belongs to the nation</u> in Ninh Binh last weekend.",
+            "starter": "",
+            "answer": "national park"
+          },
+          {
+            "number": 2,
+            "promptHtml": "Plastic waste harms <u class=\"u-hl\">animals and plants living in the sea</u>.",
+            "starter": "",
+            "answer": "marine life / sea life"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Scientists are studying <u class=\"u-hl\">the gradual warming of the Earth</u> in polar regions.",
+            "starter": "",
+            "answer": "global warming"
+          },
+          {
+            "number": 4,
+            "promptHtml": "The island is famous for its <u class=\"u-hl\">forests located in wet tropical areas with heavy rain</u>.",
+            "starter": "",
+            "answer": "tropical rainforests"
+          },
+          {
+            "number": 5,
+            "promptHtml": "Rangers rescued an <u class=\"u-hl\">animal that is in danger of disappearing</u> from an illegal trap.",
+            "starter": "",
+            "answer": "endangered animal / endangered species"
+          },
+          {
+            "number": 6,
+            "promptHtml": "Students collected <u class=\"u-hl\">bottles made of plastic</u> along the river bank.",
+            "starter": "",
+            "answer": "plastic bottles"
+          },
+          {
+            "number": 7,
+            "promptHtml": "Protecting <u class=\"u-hl\">areas of land where wild animals are kept safe</u> is our shared duty.",
+            "starter": "",
+            "answer": "wildlife reserves / nature reserves"
+          },
+          {
+            "number": 8,
+            "promptHtml": "Clean <u class=\"u-hl\">water that is safe for drinking</u> depends on healthy forest ecosystems.",
+            "starter": "",
+            "answer": "drinking water"
+          },
+          {
+            "number": 9,
+            "promptHtml": "Tourists watched the <u class=\"u-hl\">time when the sun goes down</u> over the mangrove lagoon.",
+            "starter": "",
+            "answer": "sunset"
+          },
+          {
+            "number": 10,
+            "promptHtml": "Heavy <u class=\"u-hl\">water falling as rain</u> filled the dry wetland ponds overnight.",
+            "starter": "",
+            "answer": "rainfall"
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "audioFile": "audio/grade11/Unit_10_The_Ecosystem_Listening_Complete.mp3",
+    "instructions": [
+      "Do NOT open or begin answering the listening tasks until you are told to do so.",
+      "Answer ALL questions (1–15) while you are listening; you will hear each recording ONCE only.",
+      "Before each section, you will be given time to read the questions and check your answers afterwards.",
+      "Write your answers clearly in the spaces provided on this question paper. Spelling counts for completion tasks."
+    ],
+    "section1": {
+      "title": "Section 1 • Questions 1–5",
+      "prompt": "Complete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "items": [
+        {
+          "text": "1. Destination: Cuc Phuong ____________",
+          "questionNumber": 1,
+          "answer": "National Park"
+        },
+        {
+          "text": "2. Departure time: ____________ a.m. from the school gate",
+          "questionNumber": 2,
+          "answer": "6:30 / 6.30"
+        },
+        {
+          "text": "3. Morning activity: Guided walk to see a ____________-year-old tree",
+          "questionNumber": 3,
+          "answer": "1,000"
+        },
+        {
+          "text": "4. Afternoon visit: Endangered Primate ____________ Centre",
+          "questionNumber": 4,
+          "answer": "Rescue"
+        },
+        {
+          "text": "5. Item to bring: A ____________ water bottle (no single-use plastic)",
+          "questionNumber": 5,
+          "answer": "reusable"
+        }
+      ]
+    },
+    "section2": {
+      "title": "Section 2 • Questions 6–10",
+      "prompt": "Listen to a marine biologist talking about coral reefs and choose the correct letter, A, B, or C.",
+      "questions": [
+        {
+          "number": 6,
+          "question": "Why are coral reefs often called 'rainforests of the sea'?",
+          "options": {
+            "A": "They grow in cold polar oceans.",
+            "B": "They support an enormous variety of marine species.",
+            "C": "They are taller than tropical mountains."
+          },
+          "answer": "B"
+        },
+        {
+          "number": 7,
+          "question": "What is the main cause of coral bleaching mentioned by the speaker?",
+          "options": {
+            "A": "Rising sea temperatures",
+            "B": "Heavy winter snowfall",
+            "C": "Too many seabirds"
+          },
+          "answer": "A"
+        },
+        {
+          "number": 8,
+          "question": "How do healthy reefs protect coastal towns?",
+          "options": {
+            "A": "They block 100% of rainfall.",
+            "B": "They reduce the force of strong waves.",
+            "C": "They create fresh drinking water."
+          },
+          "answer": "B"
+        },
+        {
+          "number": 9,
+          "question": "What can tourists do to avoid damaging coral reefs?",
+          "options": {
+            "A": "Collect small pieces of coral as souvenirs",
+            "B": "Never touch or stand on living coral",
+            "C": "Feed fish with bread and snacks"
+          },
+          "answer": "B"
+        },
+        {
+          "number": 10,
+          "question": "Where is the biologist's volunteer reef-monitoring project based?",
+          "options": {
+            "A": "Nha Trang Bay",
+            "B": "Ha Long Bay",
+            "C": "Phu Quoc Island"
+          },
+          "answer": "A"
+        }
+      ]
+    },
+    "section3": {
+      "title": "Section 3 • Questions 11–15",
+      "prompt": "Complete the summary below. Write ONE WORD ONLY for each answer.",
+      "summary": "Two students, Khoa and Mia, are preparing a biology presentation on mangrove forests. Khoa explains that mangrove (11) ____________ hold coastal mud together and stop erosion. Mia adds that young (12) ____________ and crabs hide among the branches to stay safe from larger predators. They also highlight that mangrove soils store large amounts of (13) ____________, helping slow climate change. For their visual aid, they decide to draw a large (14) ____________ showing the coastal food chain. Finally, they plan to invite classmates to join a weekend tree-planting (15) ____________ next month.",
+      "answers": {
+        "11": "roots",
+        "12": "fish",
+        "13": "carbon",
+        "14": "poster",
+        "15": "campaign"
+      }
+    },
+    "tapescripts": {
+      "section1": {
+        "narrator": "Narrator: You will hear a biology teacher briefing a student on a field trip. First, you have 30 seconds to look at questions 1 to 5.",
+        "dialogue": [
+          {
+            "speaker": "Teacher",
+            "text": "Our eco-trip to Cuc Phuong National Park leaves at 6:30 a.m. from the school gate. In the morning, a ranger will guide us to see the famous 1,000-year-old tree. After lunch, we'll visit the Endangered Primate Rescue Centre. Please bring a reusable water bottle—no single-use plastic is allowed inside the park."
+          }
+        ]
+      },
+      "section2": {
+        "narrator": "Narrator: You will hear a marine biologist talking about coral reefs. First, you have 30 seconds to look at questions 6 to 10.",
+        "dialogue": [
+          {
+            "speaker": "Biologist",
+            "text": "Coral reefs are called 'rainforests of the sea' because they shelter a huge variety of marine species. Sadly, rising sea temperatures trigger coral bleaching. Healthy reefs also protect coastal towns by reducing the force of strong waves. Divers and tourists must never touch or stand on living coral. If you'd like to volunteer, our reef-monitoring project is based in Nha Trang Bay."
+          }
+        ]
+      },
+      "section3": {
+        "narrator": "Narrator: You will hear two students, Khoa and Mia, preparing a presentation on mangrove forests. First, you have 30 seconds to look at questions 11 to 15.",
+        "dialogue": [
+          {
+            "speaker": "Khoa",
+            "text": "Let's explain how mangrove roots hold coastal mud together and prevent erosion."
+          },
+          {
+            "speaker": "Mia",
+            "text": "Yes! And young fish and crabs hide there from predators. Don't forget that mangrove soils store huge amounts of carbon. Let's draw a large poster of the food chain and invite classmates to next month's tree-planting campaign."
+          }
+        ]
+      }
+    }
+  },
+  "reading": {
+    "passages": [
+      {
+        "number": 1,
+        "instruction": "Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions from 1 to 8.",
+        "title": "MANGROVES: GUARDIANS BETWEEN LAND AND SEA",
+        "paragraphsHtml": [
+          "Mangroves are unique coastal ecosystems situated where land meets the sea. They support rich biodiversity, protect coastal communities from tropical storms, and filter water flowing into oceans and coral reefs. Furthermore, mangrove soils act as powerful &quot;blue carbon&quot; sinks, locking away carbon that would otherwise warm the atmosphere.",
+          "Despite their vital value, mangroves are disappearing three to five times faster than overall global forest losses. Current estimates indicate that global mangrove coverage has been cut in half over the past 40 years due to coastal development, pollution, and unsustainable aquaculture. <u class=\"u-hl\">Losing these coastal forests exposes shoreline towns to severe erosion and weakens local fish stocks.</u>",
+          "To reverse this decline, UNESCO established the International Day for the Conservation of the Mangrove Ecosystem in 2015 and supports community restoration through projects such as MangRes. In Viet Nam, the Can Gio Mangrove Biosphere Reserve—covering over 75,000 hectares—demonstrates how protecting mangrove habitats sustains both wildlife and local livelihoods."
+        ],
+        "source": "(Adapted from UNESCO, \"International Day for the Conservation of the Mangrove Ecosystem\" & \"Can Gio Mangrove\", unesco.org)",
+        "questions": [
+          {
+            "number": 1,
+            "questionHtml": "Which of the following is NOT mentioned in paragraph 1 as a benefit of mangroves?",
+            "options": {
+              "A": "Supporting biodiversity",
+              "B": "Protecting coasts from storms",
+              "C": "Filtering water",
+              "D": "Producing fossil fuels"
+            },
+            "answer": "D"
+          },
+          {
+            "number": 2,
+            "questionHtml": "The word <strong>&quot;They&quot;</strong> in paragraph 1 refers to _________.",
+            "options": {
+              "A": "oceans",
+              "B": "coral reefs",
+              "C": "mangroves",
+              "D": "storms"
+            },
+            "answer": "C"
+          },
+          {
+            "number": 3,
+            "questionHtml": "The word <strong>&quot;vital&quot;</strong> in paragraph 2 is closest in meaning to _________.",
+            "options": {
+              "A": "crucial",
+              "B": "minor",
+              "C": "temporary",
+              "D": "hidden"
+            },
+            "answer": "A"
+          },
+          {
+            "number": 4,
+            "questionHtml": "The word <strong>&quot;reverse&quot;</strong> in paragraph 3 is OPPOSITE in meaning to _________.",
+            "options": {
+              "A": "stop",
+              "B": "worsen",
+              "C": "change",
+              "D": "restore"
+            },
+            "answer": "B"
+          },
+          {
+            "number": 5,
+            "questionHtml": "Which of the following best paraphrases the underlined sentence in paragraph 2?",
+            "options": {
+              "A": "Destroying mangroves leaves coastal towns vulnerable to erosion and reduces fish populations.",
+              "B": "Coastal erosion helps local fishermen catch more fish near mangrove swamps.",
+              "C": "Shoreline towns are safe from storms even when all mangroves are cleared.",
+              "D": "Fish stocks increase rapidly when coastal forests are replaced by concrete walls."
+            },
+            "answer": "A"
+          },
+          {
+            "number": 6,
+            "questionHtml": "According to paragraph 2, global mangrove coverage has fallen by about _________ over the past 40 years.",
+            "options": {
+              "A": "ten percent",
+              "B": "one-quarter",
+              "C": "one-half",
+              "D": "ninety percent"
+            },
+            "answer": "C"
+          },
+          {
+            "number": 7,
+            "questionHtml": "Which of the following is TRUE according to the passage?",
+            "options": {
+              "A": "Mangroves are disappearing 3 to 5 times faster than overall global forest losses.",
+              "B": "UNESCO created the Mangrove Conservation Day in 1995.",
+              "C": "Can Gio Mangrove Biosphere Reserve covers only 500 hectares.",
+              "D": "Mangrove soils release huge amounts of plastic into the ocean."
+            },
+            "answer": "A"
+          },
+          {
+            "number": 8,
+            "questionHtml": "In which paragraph does the writer mention the Can Gio Mangrove Biosphere Reserve in Viet Nam?",
+            "options": {
+              "A": "Paragraph 1",
+              "B": "Paragraph 2",
+              "C": "Paragraph 3",
+              "D": "None of them"
+            },
+            "answer": "C"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "instruction": "Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions from 9 to 18.",
+        "title": "RESTORING CORAL REEFS AND SUSTAINABLE COASTAL TOURISM",
+        "paragraphsHtml": [
+          "Across tropical coastlines, coral reefs form some of the most productive ecosystems on Earth. [I] In the Caribbean region alone, more than 100 million people live within 100 kilometres of the sea, and tourism contributes over 15 percent of regional GDP. [II] Reef-associated tourism generates more than 7.9 billion US dollars annually from over 11 million visitors. [III] Unfortunately, Caribbean coral reefs have declined sharply in recent decades due to both global warming and local human pressures. [IV]",
+          "When coral reefs degrade, both marine biodiversity and coastal economies suffer. Rising sea temperatures cause coral bleaching, while overfishing removes herbivorous fish that keep reefs clean of excess algae. Plastic waste and untreated wastewater from busy coastal resorts further weaken fragile coral colonies, disrupting the entire marine food chain.",
+          "To address these challenges, the United Nations Environment Programme (UNEP) partnered with conservationists and hotel associations to publish Coral Reef Restoration Guidelines. <u class=\"u-hl\">Involving local hotels and tour operators in reef conservation turns coastal businesses into active protectors of marine ecosystems.</u> Simple measures—such as installing mooring buoys so boat anchors do not crush coral, reducing single-use plastics, and funding coral nurseries—help damaged reefs recover.",
+          "Scientists emphasize that coral restoration works best when combined with strong climate action and responsible visitor behaviour. By educating travellers to choose reef-safe sunscreen and respect marine protected areas, coastal nations can preserve vibrant underwater habitats for future generations."
+        ],
+        "source": "(Adapted from UNEP, \"Coral Reef Restoration Guidelines for Tourism Sector\", unep.org)",
+        "questions": [
+          {
+            "number": 9,
+            "questionHtml": "Where in paragraph 1 does the following sentence best fit? <em>&quot;Yet this vital economic engine depends directly on the health of underwater ecosystems.&quot;</em>",
+            "options": {
+              "A": "[I]",
+              "B": "[II]",
+              "C": "[III]",
+              "D": "[IV]"
+            },
+            "answer": "C"
+          },
+          {
+            "number": 10,
+            "questionHtml": "The word <strong>&quot;fragile&quot;</strong> in paragraph 2 is OPPOSITE in meaning to _________.",
+            "options": {
+              "A": "delicate",
+              "B": "sturdy",
+              "C": "weak",
+              "D": "sensitive"
+            },
+            "answer": "B"
+          },
+          {
+            "number": 11,
+            "questionHtml": "The word <strong>&quot;that&quot;</strong> in paragraph 2 refers to _________.",
+            "options": {
+              "A": "coral reefs",
+              "B": "herbivorous fish",
+              "C": "sea temperatures",
+              "D": "busy resorts"
+            },
+            "answer": "B"
+          },
+          {
+            "number": 12,
+            "questionHtml": "Which of the following is NOT mentioned in paragraph 2 as a threat to coral reefs?",
+            "options": {
+              "A": "Rising sea temperatures",
+              "B": "Overfishing",
+              "C": "Plastic waste",
+              "D": "Underwater volcanoes"
+            },
+            "answer": "D"
+          },
+          {
+            "number": 13,
+            "questionHtml": "According to paragraph 3, why should coastal areas install mooring buoys?",
+            "options": {
+              "A": "To attract larger cruise ships",
+              "B": "To prevent boat anchors from crushing coral",
+              "C": "To catch more herbivorous fish",
+              "D": "To block sunlight from reaching reefs"
+            },
+            "answer": "B"
+          },
+          {
+            "number": 14,
+            "questionHtml": "Which of the following best paraphrases the underlined sentence in paragraph 3?",
+            "options": {
+              "A": "Engaging hotels and tour companies in conservation makes tourism businesses active reef guardians.",
+              "B": "Local hotels should close down completely to protect marine ecosystems.",
+              "C": "Only government scientists are allowed to restore damaged coral reefs.",
+              "D": "Tour operators have no influence on coastal environmental protection."
+            },
+            "answer": "A"
+          },
+          {
+            "number": 15,
+            "questionHtml": "How much does reef-associated tourism generate annually in the Caribbean?",
+            "options": {
+              "A": "Over 15 million US dollars",
+              "B": "Over 100 million US dollars",
+              "C": "Over 7.9 billion US dollars",
+              "D": "Over 11 billion US dollars"
+            },
+            "answer": "C"
+          },
+          {
+            "number": 16,
+            "questionHtml": "Which of the following is TRUE according to the passage?",
+            "options": {
+              "A": "Removing herbivorous fish allows excess algae to harm coral reefs.",
+              "B": "Coral restoration can succeed without any reduction in global warming.",
+              "C": "Caribbean coral reefs have grown steadily over the past thirty years.",
+              "D": "Tourists are encouraged to use any sunscreen inside marine parks."
+            },
+            "answer": "A"
+          },
+          {
+            "number": 17,
+            "questionHtml": "What can be inferred from the passage about coastal tourism and reef health?",
+            "options": {
+              "A": "Protecting coral reefs also protects millions of coastal jobs and local incomes.",
+              "B": "Tourism always destroys coral reefs even when eco-friendly rules are followed.",
+              "C": "Coral nurseries can completely replace natural oceans.",
+              "D": "Tourists prefer visiting polluted beaches without fish."
+            },
+            "answer": "A"
+          },
+          {
+            "number": 18,
+            "questionHtml": "Which of the following best summarizes the passage?",
+            "options": {
+              "A": "Coral reefs only exist in the Caribbean Sea and nowhere else.",
+              "B": "Although coral reefs face serious climate and human threats, sustainable tourism and restoration guidelines can help them recover.",
+              "C": "Overfishing is the only problem affecting tropical marine ecosystems.",
+              "D": "Hotels should stop offering diving tours to all visitors."
+            },
+            "answer": "B"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "tasks": [
+      {
+        "id": "task1",
+        "number": 1,
+        "meta": "Paragraph – 120–150 words",
+        "prompt": "Write a paragraph about why we should protect local ecosystems such as national parks or mangrove forests.",
+        "outline": "Suggested outline: Topic sentence -> Reason 1 (preserve biodiversity & endangered species) -> Reason 2 (natural protection from storms/floods & clean air/water) -> Reason 3 (support sustainable eco-tourism and future generations) -> Concluding sentence.",
+        "sample": "Protecting local ecosystems such as national parks and mangrove forests is essential for both nature and human communities. First, these habitats shelter rich biodiversity and endangered species, keeping natural food chains in balance. Second, healthy forests and wetlands provide vital environmental services: they purify air and water, absorb carbon, and shield coastal towns from floods and storms. Finally, conserved ecosystems support sustainable eco-tourism, creating jobs for local residents while educating young people. In conclusion, safeguarding local ecosystems today ensures a safer, greener planet for future generations."
+      },
+      {
+        "id": "task2",
+        "number": 2,
+        "meta": "Formal Proposal Email – 150–180 words",
+        "prompt": "Write an email (150–180 words) to your school Youth Union proposing a \"Green Ecosystem Day\" field trip and clean-up campaign.",
+        "outline": "Required structure: Salutation -> Purpose -> Planned activities (tree planting, plastic clean-up, wildlife talk) -> Expected outcomes -> Polite closing.",
+        "sample": "Dear Youth Union Executive Board, I am writing to propose organizing a \"Green Ecosystem Day\" for Grade 11 students next Saturday. Our goal is to raise practical awareness of biodiversity and habitat conservation. During the morning, students can plant native trees around the school garden and collect plastic waste along the nearby canal. In the afternoon, a local conservationist could give a short talk on protecting Viet Nam's wetlands and wildlife. This event will strengthen teamwork while making our local environment cleaner and greener. We look forward to your support. Best regards, Le Hoang Nam."
+      }
+    ]
+  },
+  "speaking": {
+    "topics": [
+      {
+        "number": 1,
+        "title": "Why biodiversity is important",
+        "ideas": [
+          "Every species plays a unique role in keeping the food chain balanced.",
+          "Forests and wetlands provide clean air, fresh water, and natural medicines.",
+          "Rich biodiversity makes ecosystems resilient against climate change."
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Protecting Viet Nam's national parks",
+        "ideas": [
+          "Follow marked trails and never litter or pick wild plants during visits.",
+          "Support eco-tourism programmes run by local rangers and communities.",
+          "Raise awareness among peers against buying illegal wildlife products."
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Threats to coastal and marine ecosystems",
+        "ideas": [
+          "Plastic waste and untreated sewage pollute coastal habitats.",
+          "Rising sea temperatures trigger coral bleaching.",
+          "Destructive fishing and mangrove clearing reduce fish populations."
+        ]
+      },
+      {
+        "number": 4,
+        "title": "How teenagers can help restore local nature",
+        "ideas": [
+          "Join weekend tree-planting or river clean-up campaigns.",
+          "Reduce single-use plastics by carrying reusable bottles and bags.",
+          "Share educational posts about native species on school channels."
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Ecotourism vs. mass tourism",
+        "ideas": [
+          "Ecotourism limits visitor numbers to avoid disturbing wildlife.",
+          "Part of eco-tourism income goes directly into habitat conservation.",
+          "Educating visitors encourages long-term respect for nature."
+        ]
+      }
+    ]
+  }
+}

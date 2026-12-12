@@ -1,0 +1,1213 @@
+{
+  "id": "g11-u07",
+  "grade": 11,
+  "unitNumber": 7,
+  "title": "EDUCATION OPTIONS FOR SCHOOL-LEAVERS",
+  "schoolInfo": "SỞ GD&ĐT THANH HÓA • TRƯỜNG THPT HÀM RỒNG • TỔ TIẾNG ANH",
+  "academicYear": "2026 – 2027",
+  "grammarTopic": "Perfect Gerunds & Perfect Participle Clauses (Having + V3/ed)",
+  "audioFile": "audio/grade11/Unit_7_Education_Options_for_School_Leavers_Listening_Complete.mp3",
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "academic",
+        "pos": "adj",
+        "ipa": "/ˌækəˈdemɪk/",
+        "meaning": "thuộc học thuật"
+      },
+      {
+        "word": "higher education",
+        "pos": "n",
+        "ipa": "/ˌhaɪər edʒuˈkeɪʃn/",
+        "meaning": "giáo dục đại học"
+      },
+      {
+        "word": "apprenticeship",
+        "pos": "n",
+        "ipa": "/əˈprentɪʃɪp/",
+        "meaning": "thời gian học nghề, thực tập nghề"
+      },
+      {
+        "word": "institution",
+        "pos": "n",
+        "ipa": "/ˌɪnstɪˈtjuːʃn/",
+        "meaning": "cơ sở đào tạo, học viện"
+      },
+      {
+        "word": "bachelor's degree",
+        "pos": "n",
+        "ipa": "/ˈbætʃələz dɪɡriː/",
+        "meaning": "bằng cử nhân"
+      },
+      {
+        "word": "mechanic",
+        "pos": "n",
+        "ipa": "/məˈkænɪk/",
+        "meaning": "thợ cơ khí"
+      },
+      {
+        "word": "brochure",
+        "pos": "n",
+        "ipa": "/ˈbrəʊʃə(r)/",
+        "meaning": "tờ gấp thông tin"
+      },
+      {
+        "word": "option",
+        "pos": "n",
+        "ipa": "/ˈɒpʃn/",
+        "meaning": "sự lựa chọn"
+      },
+      {
+        "word": "critical thinking",
+        "pos": "n",
+        "ipa": "/ˌkrɪtɪkl ˈθɪŋkɪŋ/",
+        "meaning": "tư duy phản biện"
+      },
+      {
+        "word": "pursue",
+        "pos": "v",
+        "ipa": "/pəˈsjuː/",
+        "meaning": "theo đuổi"
+      },
+      {
+        "word": "duration",
+        "pos": "n",
+        "ipa": "/djuˈreɪʃn/",
+        "meaning": "khoảng thời gian, thời lượng"
+      },
+      {
+        "word": "qualification",
+        "pos": "n",
+        "ipa": "/ˌkwɒlɪfɪˈkeɪʃn/",
+        "meaning": "bằng cấp, chứng chỉ"
+      },
+      {
+        "word": "education fair",
+        "pos": "n",
+        "ipa": "/ˌedʒuˈkeɪʃn feə(r)/",
+        "meaning": "hội chợ giáo dục"
+      },
+      {
+        "word": "school-leaver",
+        "pos": "n",
+        "ipa": "/ˈskuːl liːvə(r)/",
+        "meaning": "học sinh sắp/vừa tốt nghiệp THPT"
+      },
+      {
+        "word": "entrance exam",
+        "pos": "n",
+        "ipa": "/ˈentrəns ɪɡzæm/",
+        "meaning": "kỳ thi tuyển sinh"
+      },
+      {
+        "word": "trade",
+        "pos": "n",
+        "ipa": "/treɪd/",
+        "meaning": "nghề thủ công, nghề chuyên môn"
+      },
+      {
+        "word": "hands-on",
+        "pos": "adj",
+        "ipa": "/ˌhændz ˈɒn/",
+        "meaning": "thực hành, thực tế"
+      },
+      {
+        "word": "vocational school",
+        "pos": "n",
+        "ipa": "/vəʊˈkeɪʃənl skuːl/",
+        "meaning": "trường dạy nghề"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "word": "apply for",
+        "pos": "phr v",
+        "ipa": "/əˈplaɪ fɔː(r)/",
+        "meaning": "nộp đơn xin (học bổng, việc)"
+      },
+      {
+        "word": "carry out",
+        "pos": "phr v",
+        "ipa": "/ˈkæri aʊt/",
+        "meaning": "tiến hành, thực hiện"
+      },
+      {
+        "word": "drop out of",
+        "pos": "phr v",
+        "ipa": "/drɒp aʊt əv/",
+        "meaning": "bỏ học giữa chừng"
+      },
+      {
+        "word": "enrol in",
+        "pos": "phr v",
+        "ipa": "/ɪnˈrəʊl ɪn/",
+        "meaning": "đăng ký nhập học"
+      },
+      {
+        "word": "look forward to",
+        "pos": "phr v",
+        "ipa": "/lʊk ˈfɔːwəd tuː/",
+        "meaning": "mong đợi"
+      },
+      {
+        "word": "sign up for",
+        "pos": "phr v",
+        "ipa": "/saɪn ʌp fɔː(r)/",
+        "meaning": "đăng ký tham gia"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "word": "at one's own expense",
+        "pos": "phr",
+        "ipa": "/æt wʌnz əʊn ɪkˈspens/",
+        "meaning": "tự túc chi phí"
+      },
+      {
+        "word": "in demand",
+        "pos": "phr",
+        "ipa": "/ɪn dɪˈmɑːnd/",
+        "meaning": "đang có nhu cầu cao"
+      },
+      {
+        "word": "in the long run",
+        "pos": "phr",
+        "ipa": "/ɪn ðə lɒŋ rʌn/",
+        "meaning": "về lâu dài"
+      },
+      {
+        "word": "on campus",
+        "pos": "phr",
+        "ipa": "/ɒn ˈkæmpəs/",
+        "meaning": "trong khuôn viên trường"
+      },
+      {
+        "word": "on completion of",
+        "pos": "phr",
+        "ipa": "/ɒn kəmˈpliːʃn əv/",
+        "meaning": "khi hoàn thành"
+      },
+      {
+        "word": "with flying colours",
+        "pos": "phr",
+        "ipa": "/wɪð ˈflaɪɪŋ ˈkʌləz/",
+        "meaning": "với kết quả xuất sắc"
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "academy",
+        "rootPos": "n",
+        "rootRaw": "academy (n)",
+        "derivatives": [
+          {
+            "word": "academic",
+            "pos": "adj",
+            "ipa": "/ˌækəˈdemɪk/",
+            "raw": "academic (adj) /ˌækəˈdemɪk/"
+          },
+          {
+            "word": "academically",
+            "pos": "adv",
+            "ipa": "",
+            "raw": "academically (adv)"
+          }
+        ],
+        "pattern": "succeed in (passing): thành công trong"
+      },
+      {
+        "root": "apprentice",
+        "rootPos": "n",
+        "rootRaw": "apprentice (n)",
+        "derivatives": [
+          {
+            "word": "apprenticeship",
+            "pos": "n",
+            "ipa": "/əˈprentɪʃɪp/",
+            "raw": "apprenticeship (n) /əˈprentɪʃɪp/"
+          }
+        ],
+        "pattern": "prepare for (a career): chuẩn bị cho"
+      },
+      {
+        "root": "graduate",
+        "rootPos": "v/n",
+        "rootRaw": "graduate (v/n)",
+        "derivatives": [
+          {
+            "word": "graduation",
+            "pos": "n",
+            "ipa": "/ˌɡrædʒuˈeɪʃn/",
+            "raw": "graduation (n) /ˌɡrædʒuˈeɪʃn/"
+          }
+        ],
+        "pattern": "be suited to (practical work): phù hợp với"
+      },
+      {
+        "root": "manage",
+        "rootPos": "v",
+        "rootRaw": "manage (v)",
+        "derivatives": [
+          {
+            "word": "management",
+            "pos": "n",
+            "ipa": "/ˈmænɪdʒmənt/",
+            "raw": "management (n) /ˈmænɪdʒmənt/"
+          },
+          {
+            "word": "manager",
+            "pos": "n",
+            "ipa": "",
+            "raw": "manager (n)"
+          }
+        ],
+        "pattern": "gain experience in (sth): có kinh nghiệm về"
+      },
+      {
+        "root": "profession",
+        "rootPos": "n",
+        "rootRaw": "profession (n)",
+        "derivatives": [
+          {
+            "word": "professional",
+            "pos": "adj/n",
+            "ipa": "/prəˈfeʃənl/",
+            "raw": "professional (adj/n) /prəˈfeʃənl/"
+          }
+        ],
+        "pattern": "focus on (practical skills): tập trung vào"
+      },
+      {
+        "root": "qualify",
+        "rootPos": "v",
+        "rootRaw": "qualify (v)",
+        "derivatives": [
+          {
+            "word": "qualification",
+            "pos": "n",
+            "ipa": "/ˌkwɒlɪfɪˈkeɪʃn/",
+            "raw": "qualification (n) /ˌkwɒlɪfɪˈkeɪʃn/"
+          },
+          {
+            "word": "qualified",
+            "pos": "adj",
+            "ipa": "",
+            "raw": "qualified (adj)"
+          }
+        ],
+        "pattern": "regret (having done sth): hối tiếc vì đã"
+      },
+      {
+        "root": "sense",
+        "rootPos": "n",
+        "rootRaw": "sense (n)",
+        "derivatives": [
+          {
+            "word": "sensible",
+            "pos": "adj",
+            "ipa": "/ˈsensəbl/",
+            "raw": "sensible (adj) /ˈsensəbl/"
+          },
+          {
+            "word": "sensibly",
+            "pos": "adv",
+            "ipa": "",
+            "raw": "sensibly (adv)"
+          }
+        ],
+        "pattern": "earn a living (as a mechanic): kiếm sống"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "ex-a",
+        "letter": "A",
+        "title": "Complete using the words in the box: apprenticeship, vocational school, pursue, hands-on, entrance exam, qualification",
+        "type": "fill",
+        "wordBank": [
+          "apprenticeship",
+          "vocational school",
+          "pursue",
+          "hands-on",
+          "entrance exam",
+          "qualification"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Many students attend a ____________ to learn practical trades like car repair or baking.",
+            "cue": "",
+            "answer": "vocational school"
+          },
+          {
+            "number": 2,
+            "promptHtml": "Before entering university, Vietnamese students must pass the national ____________.",
+            "cue": "",
+            "answer": "entrance exam"
+          },
+          {
+            "number": 3,
+            "promptHtml": "An ____________ allows young people to earn a salary while learning a trade on the job.",
+            "cue": "",
+            "answer": "apprenticeship"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Minh decided to ____________ a career in software engineering after graduation.",
+            "cue": "",
+            "answer": "pursue"
+          },
+          {
+            "number": 5,
+            "promptHtml": "Employers value ____________ experience just as much as formal classroom theory.",
+            "cue": "",
+            "answer": "hands-on"
+          }
+        ]
+      },
+      {
+        "id": "ex-b",
+        "letter": "B",
+        "title": "Circle the correct phrasal verb.",
+        "type": "inline-choice",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Over 300 Grade 11 students (signed up for / carried out) the weekend career-guidance seminar.",
+            "choices": [
+              "signed up for",
+              "carried out"
+            ],
+            "answer": "signed up for"
+          },
+          {
+            "number": 2,
+            "promptHtml": "She hopes to (apply for / drop out of) a national scholarship to study biotechnology.",
+            "choices": [
+              "apply for",
+              "drop out of"
+            ],
+            "answer": "apply for"
+          },
+          {
+            "number": 3,
+            "promptHtml": "My cousin plans to (enrol in / look forward to) a six-month culinary arts course.",
+            "choices": [
+              "enrol in",
+              "look forward to"
+            ],
+            "answer": "enrol in"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Students should seek advice from teachers before deciding to (drop out of / carry out) a course.",
+            "choices": [
+              "drop out of",
+              "carry out"
+            ],
+            "answer": "drop out of"
+          },
+          {
+            "number": 5,
+            "promptHtml": "Career advisers (carried out / enrolled in) a survey on school-leavers&#x27; future plans.",
+            "choices": [
+              "carried out",
+              "enrolled in"
+            ],
+            "answer": "carried out"
+          }
+        ]
+      },
+      {
+        "id": "ex-c",
+        "letter": "C",
+        "title": "Complete each sentence using a prepositional phrase from Section A.2.",
+        "type": "fill",
+        "wordBank": [
+          "at one's own expense",
+          "in demand",
+          "in the long run",
+          "on campus",
+          "on completion of",
+          "with flying colours"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Skilled solar-panel technicians are currently ____________ across the green energy sector.",
+            "cue": "",
+            "answer": "in demand"
+          },
+          {
+            "number": 2,
+            "promptHtml": "Congratulations! Tuan passed his university entrance test ____________.",
+            "cue": "",
+            "answer": "with flying colours"
+          },
+          {
+            "number": 3,
+            "promptHtml": "____________ the two-year training programme, trainees receive an official trade certificate.",
+            "cue": "",
+            "answer": "On completion of"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Choosing a practical trade can offer strong job security ____________.",
+            "cue": "",
+            "answer": "in the long run"
+          },
+          {
+            "number": 5,
+            "promptHtml": "First-year students often live ____________ in university dormitories to save travel time.",
+            "cue": "",
+            "answer": "on campus"
+          }
+        ]
+      },
+      {
+        "id": "ex-d",
+        "letter": "D",
+        "title": "Use the word given in capitals to form a word that fits in the gap.",
+        "type": "fill",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Taking a gap year to volunteer was a very ____________ decision. (SENSE)",
+            "cue": "SENSE",
+            "answer": "sensible"
+          },
+          {
+            "number": 2,
+            "promptHtml": "After high school ____________, many teens choose between college and vocational training. (GRADUATE)",
+            "cue": "GRADUATE",
+            "answer": "graduation"
+          },
+          {
+            "number": 3,
+            "promptHtml": "A recognized ____________ helps applicants stand out in a competitive job market. (QUALIFY)",
+            "cue": "QUALIFY",
+            "answer": "qualification"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Apprenticeships give young trainees ____________ guidance from experienced mentors. (PROFESSION)",
+            "cue": "PROFESSION",
+            "answer": "professional"
+          },
+          {
+            "number": 5,
+            "promptHtml": "University courses develop strong ____________ writing and research abilities. (ACADEMY)",
+            "cue": "ACADEMY",
+            "answer": "academic"
+          }
+        ]
+      },
+      {
+        "id": "ex-e",
+        "letter": "E",
+        "title": "Complete each sentence with ONE suitable preposition.",
+        "type": "fill",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Vocational colleges focus ______ equipping learners with job-ready technical skills.",
+            "cue": "",
+            "answer": "on"
+          },
+          {
+            "number": 2,
+            "promptHtml": "Lan gained valuable experience ______ graphic design during her summer internship.",
+            "cue": "",
+            "answer": "in"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Practical nursing courses are well suited ______ students who enjoy helping people.",
+            "cue": "",
+            "answer": "to"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Career fairs help Grade 11 pupils prepare ______ life after secondary school.",
+            "cue": "",
+            "answer": "for"
+          },
+          {
+            "number": 5,
+            "promptHtml": "My brother succeeded ______ winning a place at the Polytechnic University.",
+            "cue": "",
+            "answer": "in"
+          }
+        ]
+      }
+    ]
+  },
+  "grammar": {
+    "topic": "Perfect Gerunds & Perfect Participle Clauses (Having + V3/ed)",
+    "referenceNotes": [
+      "<strong>Perfect Gerunds &amp; Perfect Participle Clauses (Having + V3/ed): 1. Perfect Gerund (Having + V3/ed): </strong>Dùng làm chủ ngữ hoặc tân ngữ (sau <em>regret, admit, deny, remember, apologize for, thank sb for...</em>) để nhấn mạnh hành động đã xảy ra <strong>trước</strong> thời điểm nói. VD: <em>He denied having broken the lab equipment.</em> <strong>2. Perfect Participle Clause (Having + V3/ed): </strong>Rút gọn mệnh đề trạng ngữ chỉ hành động đã hoàn thành <strong>trước</strong> hành động ở mệnh đề chính (cùng chủ ngữ; bị động dùng <em>Having been + V3/ed</em>). VD: <em>Having finished school, Mai enrolled in a culinary course.</em>"
+    ],
+    "referenceTable": null,
+    "exercises": [
+      {
+        "id": "ex-a",
+        "letter": "A",
+        "title": "Complete with the perfect gerund or perfect participle (Having + V3/ed).",
+        "type": "fill",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "____________ (attend) the education fair, Minh felt much clearer about his career options.",
+            "cue": "",
+            "answer": "Having attended"
+          },
+          {
+            "number": 2,
+            "promptHtml": "She apologized for ____________ (miss) the university application deadline.",
+            "cue": "",
+            "answer": "having missed"
+          },
+          {
+            "number": 3,
+            "promptHtml": "____________ (train) as an electrician for two years, Nam easily found a well-paid job.",
+            "cue": "",
+            "answer": "Having trained"
+          },
+          {
+            "number": 4,
+            "promptHtml": "Tuan admitted ____________ (not prepare) carefully enough for the entrance exam.",
+            "cue": "",
+            "answer": "not having prepared"
+          },
+          {
+            "number": 5,
+            "promptHtml": "____________ (award) a full scholarship, Hoa moved to Singapore for her degree.",
+            "cue": "",
+            "answer": "Having been awarded"
+          }
+        ]
+      },
+      {
+        "id": "ex-b",
+        "letter": "B",
+        "title": "Circle the correct option.",
+        "type": "inline-choice",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "(Having completed / Completing) his apprenticeship last month, he started working full-time.",
+            "choices": [
+              "Having completed",
+              "Completing"
+            ],
+            "answer": "Having completed"
+          },
+          {
+            "number": 2,
+            "promptHtml": "Lan thanked her homeroom teacher for (having written / write) a recommendation letter.",
+            "choices": [
+              "having written",
+              "write"
+            ],
+            "answer": "having written"
+          },
+          {
+            "number": 3,
+            "promptHtml": "(Having been rejected / Having rejected) by two colleges, he chose a practical IT course.",
+            "choices": [
+              "Having been rejected",
+              "Having rejected"
+            ],
+            "answer": "Having been rejected"
+          },
+          {
+            "number": 4,
+            "promptHtml": "My sister regrets (not having applied / not to apply) for the exchange programme earlier.",
+            "choices": [
+              "not having applied",
+              "not to apply"
+            ],
+            "answer": "not having applied"
+          },
+          {
+            "number": 5,
+            "promptHtml": "(Having read / Reading) the university brochure carefully, we listed five questions for the adviser.",
+            "choices": [
+              "Having read",
+              "Reading"
+            ],
+            "answer": "Having read"
+          }
+        ]
+      },
+      {
+        "id": "ex-c",
+        "letter": "C",
+        "title": "Find and correct the ONE mistake in each sentence.",
+        "type": "mistake",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "Have finished secondary school, my brother decided to study hospitality.  -&gt; _______________________",
+            "answer": "Have -> Having"
+          },
+          {
+            "number": 2,
+            "promptHtml": "She denied having take the career brochure from the library desk.  -&gt; _______________________",
+            "answer": "take -> taken"
+          },
+          {
+            "number": 3,
+            "promptHtml": "Having been study hard for six months, Tuan passed the entrance exam.  -&gt; _______________________",
+            "answer": "study -> studied"
+          },
+          {
+            "number": 4,
+            "promptHtml": "I remember to having visited this vocational college two years ago.  -&gt; _______________________",
+            "answer": "to having -> having"
+          },
+          {
+            "number": 5,
+            "promptHtml": "Not having receive a reply yet, we emailed the admissions office again.  -&gt; _______________________",
+            "answer": "receive -> received"
+          }
+        ]
+      },
+      {
+        "id": "ex-d",
+        "letter": "D",
+        "title": "Rewrite each sentence using a perfect gerund or perfect participle clause.",
+        "type": "rewrite",
+        "wordBank": [],
+        "items": [
+          {
+            "number": 1,
+            "promptHtml": "After Mai graduated from high school, she enrolled in a tourism college.",
+            "starter": "Having",
+            "answer": "...graduated from high school, Mai enrolled in a tourism college."
+          },
+          {
+            "number": 2,
+            "promptHtml": "Nam regretted that he hadn&#x27;t visited the career fair last weekend.",
+            "starter": "Nam regretted",
+            "answer": "...not having visited the career fair last weekend."
+          },
+          {
+            "number": 3,
+            "promptHtml": "Because Hoa had completed an internship, she felt confident at the interview.",
+            "starter": "Having",
+            "answer": "...completed an internship, Hoa felt confident at the interview."
+          },
+          {
+            "number": 4,
+            "promptHtml": "Minh admitted that he had copied part of his personal statement from a website.",
+            "starter": "Minh admitted",
+            "answer": "...having copied part of his personal statement from a website."
+          },
+          {
+            "number": 5,
+            "promptHtml": "After the students were given clear brochures, they compared five degree courses.",
+            "starter": "Having been",
+            "answer": "...given clear brochures, the students compared five degree courses."
+          },
+          {
+            "number": 6,
+            "promptHtml": "Tuan thanked his mentor because he had guided him through the apprenticeship.",
+            "starter": "Tuan thanked his mentor for",
+            "answer": "...having guided him through the apprenticeship."
+          },
+          {
+            "number": 7,
+            "promptHtml": "Since my cousin hadn&#x27;t saved enough money, he chose a part-time vocational course.",
+            "starter": "Not having",
+            "answer": "...saved enough money, my cousin chose a part-time vocational course."
+          },
+          {
+            "number": 8,
+            "promptHtml": "She denied that she had dropped out of the nursing programme.",
+            "starter": "She denied",
+            "answer": "...having dropped out of the nursing programme."
+          },
+          {
+            "number": 9,
+            "promptHtml": "After we compared tuition fees, we decided to apply to a local university.",
+            "starter": "Having",
+            "answer": "...compared tuition fees, we decided to apply to a local university."
+          },
+          {
+            "number": 10,
+            "promptHtml": "He apologized because he hadn&#x27;t submitted his scholarship form on time.",
+            "starter": "He apologized for",
+            "answer": "...not having submitted his scholarship form on time."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "audioFile": "audio/grade11/Unit_7_Education_Options_for_School_Leavers_Listening_Complete.mp3",
+    "instructions": [
+      "Do NOT open or begin answering the listening tasks until you are told to do so.",
+      "Answer ALL questions (1–15) while you are listening; you will hear each recording ONCE only.",
+      "Before each section, you will be given time to read the questions and check your answers afterwards.",
+      "Write your answers clearly in the spaces provided on this question paper. Spelling counts for completion tasks."
+    ],
+    "section1": {
+      "title": "Section 1 • Questions 1–5",
+      "prompt": "You will hear a conversation between a Grade 11 student and a college admissions officer at an education fair. First, you have 30 seconds to look at questions 1 to 5. Complete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "items": [
+        {
+          "text": "College Name: Central Vocational & Technical College",
+          "questionNumber": null,
+          "answer": ""
+        },
+        {
+          "text": "Course of interest: Renewable (1) ____________________ Engineering",
+          "questionNumber": 1,
+          "answer": "Energy"
+        },
+        {
+          "text": "Course duration: (2) ____________________ years (including internship)",
+          "questionNumber": 2,
+          "answer": "3 / three"
+        },
+        {
+          "text": "Next Open Day: Saturday, (3) ____________________ May",
+          "questionNumber": 3,
+          "answer": "16th"
+        },
+        {
+          "text": "Required entrance document: Grade 11–12 (4) ____________________ report",
+          "questionNumber": 4,
+          "answer": "academic"
+        },
+        {
+          "text": "Admissions email: info@(5) ____________________.edu.vn",
+          "questionNumber": 5,
+          "answer": "techcollege"
+        }
+      ]
+    },
+    "section2": {
+      "title": "Section 2 • Questions 6–10",
+      "prompt": "You will hear a career counsellor speaking to school-leavers about choosing between university and vocational apprenticeships. First, you have 30 seconds to look at questions 6 to 10. Choose the correct letter, A, B, or C.",
+      "questions": [
+        {
+          "number": 6,
+          "question": "What is the main advantage of an apprenticeship according to the speaker?",
+          "options": {
+            "A": "Trainees earn a wage while gaining real workplace skills.",
+            "B": "Apprentices never have to take any practical assessments.",
+            "C": "It takes ten years longer than a university degree."
+          },
+          "answer": "A"
+        },
+        {
+          "number": 7,
+          "question": "Who is best suited to a traditional university degree?",
+          "options": {
+            "A": "Someone who dislikes reading and research",
+            "B": "Someone aiming for academic professions like medicine or law",
+            "C": "Someone wanting to start full-time factory work immediately"
+          },
+          "answer": "B"
+        },
+        {
+          "number": 8,
+          "question": "What mistake do many Grade 12 students make when choosing a major?",
+          "options": {
+            "A": "Reading course modules carefully",
+            "B": "Choosing a popular field just because friends pick it",
+            "C": "Talking to graduates about daily job tasks"
+          },
+          "answer": "B"
+        },
+        {
+          "number": 9,
+          "question": "How can students test whether a career suits them before applying?",
+          "options": {
+            "A": "Do short job shadowing or weekend volunteering",
+            "B": "Guess based on television dramas",
+            "C": "Ignore salary and working hours completely"
+          },
+          "answer": "A"
+        },
+        {
+          "number": 10,
+          "question": "Where can students book a one-to-one career session next week?",
+          "options": {
+            "A": "In the school canteen",
+            "B": "At the Student Guidance Office",
+            "C": "On the sports field"
+          },
+          "answer": "B"
+        }
+      ]
+    },
+    "section3": {
+      "title": "Section 3 • Questions 11–15",
+      "prompt": "You will hear two friends, Binh and Rachel, discussing their plans after finishing high school. First, you have 30 seconds to look at questions 11 to 15. Complete the summary below. Write ONE WORD ONLY for each answer.",
+      "summary": "Binh and Rachel are comparing their post-school options. Binh wants to apply for a bachelor's degree in (11) ____________ science because he enjoys coding and mathematics. Meanwhile, Rachel prefers a hands-on culinary (12) ____________ at a local hotel so she can earn money right away. Both agree that attending the school's annual education (13) ____________ helped them compare course durations and fees. Rachel plans to take a short (14) ____________ course on food safety first, and they promise to stay in (15) ____________ no matter which path they choose.",
+      "answers": {
+        "11": "computer",
+        "12": "apprenticeship",
+        "13": "fair",
+        "14": "online",
+        "15": "touch"
+      }
+    },
+    "tapescripts": {
+      "section1": {
+        "narrator": "Narrator: You will hear a conversation between a Grade 11 student and a college admissions officer at an education fair. First, you have 30 seconds to look at questions 1 to 5. Now listen carefully and answer questions 1 to 5.",
+        "dialogue": [
+          {
+            "speaker": "Officer",
+            "text": "Welcome to Central Vocational & Technical College!"
+          },
+          {
+            "speaker": "Student",
+            "text": "Hi, I'm interested in Renewable Energy Engineering. How long is it?"
+          },
+          {
+            "speaker": "Officer",
+            "text": "It lasts three years, including a paid internship. Our next Open Day is Saturday, the 16th of May. To apply, you just need your Grade 11–12 academic report. Feel free to email info@techcollege.edu.vn."
+          }
+        ]
+      },
+      "section2": {
+        "narrator": "Narrator: You will hear a career counsellor speaking to school-leavers about choosing between university and vocational apprenticeships. First, you have 30 seconds to look at questions 6 to 10. Now listen and choose the correct letter, A, B, or C.",
+        "dialogue": [
+          {
+            "speaker": "Counsellor",
+            "text": "Many school-leavers wonder whether to choose university or an apprenticeship. An apprenticeship lets you earn a wage while gaining real workplace skills. Meanwhile, university suits students aiming for academic professions like medicine or law. Never pick a major just because your friends choose it! Before applying, test a career through short job shadowing or weekend volunteering. You can book a one-to-one career session next week at the Student Guidance Office."
+          }
+        ]
+      },
+      "section3": {
+        "narrator": "Narrator: You will hear two friends, Binh and Rachel, discussing their plans after finishing high school. First, you have 30 seconds to look at questions 11 to 15. Now listen carefully and complete the summary below.",
+        "dialogue": [
+          {
+            "speaker": "Rachel",
+            "text": "Binh, have you decided on your major yet?"
+          },
+          {
+            "speaker": "Binh",
+            "text": "Yes, I'm applying for computer science. What about you?"
+          },
+          {
+            "speaker": "Rachel",
+            "text": "I'm doing a culinary apprenticeship at a local hotel. That education fair last month really helped us compare costs! I'll take a short online food-safety course first."
+          },
+          {
+            "speaker": "Binh",
+            "text": "Let's definitely stay in touch after graduation!"
+          }
+        ]
+      }
+    }
+  },
+  "reading": {
+    "passages": [
+      {
+        "number": 1,
+        "instruction": "Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions from 1 to 8.",
+        "title": "APPRENTICESHIPS: A VITAL GATEWAY FOR SCHOOL-LEAVERS",
+        "paragraphsHtml": [
+          "For the roughly 64% of young people in England who do not attend university, apprenticeships serve as vital gateways into skilled employment. Yet in recent years, funding intended for new young recruits has increasingly flowed toward older existing workers. A 2026 review of youth employment warned that this shift has contributed to a sharp rise in the number of young adults not in education or work.",
+          "When a national apprenticeship levy was introduced for large employers in 2017, companies were given wide freedom over how to spend <strong>it</strong>. Rather than reserving budgets for school-leavers, many firms used the fund to retrain existing staff—sometimes at degree level. Consequently, apprenticeship starts among 16- to 24-year-olds <strong>plunged</strong> by 40% over a decade, and by 2024–2025, 43% of new apprentices had already worked for their employer for a year or more.",
+          "In response, Skills Minister Jacqui Smith announced an ambition to create 50,000 additional young apprentices each year by March 2029, alongside a £2,000 payment for employers who hire an apprentice aged 16 to 24. <strong><u class=\"u-hl\">Strengthening entry-level training is essential so young people who choose non-academic routes can build independent careers.</u></strong> Combining regional training plans with <strong>targeted</strong> employer incentives aims to turn apprenticeships back into genuine stepping stones for school-leavers."
+        ],
+        "source": "(Adapted from The Guardian Editorial, \"The Guardian view on apprenticeships: young people need help getting started at work\", 2026)",
+        "questions": [
+          {
+            "number": 1,
+            "questionHtml": "Which of the following is NOT mentioned in paragraph 3 as part of the government&#x27;s new plan?",
+            "options": {
+              "A": "Creating 50,000 more young apprentices yearly by 2029",
+              "B": "Paying employers £2,000 per young apprentice hired",
+              "C": "Linking regional training plans with employer incentives",
+              "D": "Making university degrees free for all adults"
+            },
+            "answer": "D"
+          },
+          {
+            "number": 2,
+            "questionHtml": "The word <strong>&quot;it&quot;</strong> in paragraph 2 refers to _______.",
+            "options": {
+              "A": "a decade",
+              "B": "the apprenticeship levy",
+              "C": "degree level",
+              "D": "the review"
+            },
+            "answer": "B"
+          },
+          {
+            "number": 3,
+            "questionHtml": "The word <strong>&quot;plunged&quot;</strong> in paragraph 2 is closest in meaning to _______.",
+            "options": {
+              "A": "dropped sharply",
+              "B": "rose steadily",
+              "C": "stayed stable",
+              "D": "doubled"
+            },
+            "answer": "A"
+          },
+          {
+            "number": 4,
+            "questionHtml": "The word <strong>&quot;targeted&quot;</strong> in paragraph 3 is OPPOSITE in meaning to _______.",
+            "options": {
+              "A": "focused",
+              "B": "random",
+              "C": "careful",
+              "D": "direct"
+            },
+            "answer": "B"
+          },
+          {
+            "number": 5,
+            "questionHtml": "Which of the following best paraphrases the underlined sentence in paragraph 3?",
+            "options": {
+              "A": "Improving practical workplace training helps non-university youth launch stable, independent careers.",
+              "B": "Entry-level training is only useful for students who already hold a master's degree.",
+              "C": "Young people should avoid apprenticeships until they finish three years of university.",
+              "D": "Employers must stop hiring 16- to 24-year-olds for technical roles."
+            },
+            "answer": "A"
+          },
+          {
+            "number": 6,
+            "questionHtml": "According to paragraph 2, why did apprenticeship starts among 16- to 24-year-olds drop by 40%?",
+            "options": {
+              "A": "Teenagers lost interest in earning a salary.",
+              "B": "Large firms spent apprenticeship funds on training existing staff.",
+              "C": "All vocational colleges closed down in 2017.",
+              "D": "The government banned employers from hiring trainees."
+            },
+            "answer": "B"
+          },
+          {
+            "number": 7,
+            "questionHtml": "Which of the following is TRUE according to the passage?",
+            "options": {
+              "A": "Roughly 64% of young people in England do not go to university.",
+              "B": "In 2024–2025, zero apprentices had worked for their employer before.",
+              "C": "Jacqui Smith plans to cut the number of young apprentices by 50,000.",
+              "D": "Apprenticeships are legally restricted to people aged 40 and over."
+            },
+            "answer": "A"
+          },
+          {
+            "number": 8,
+            "questionHtml": "In which paragraph does the writer mention the 2017 apprenticeship levy?",
+            "options": {
+              "A": "Paragraph 1",
+              "B": "Paragraph 2",
+              "C": "Paragraph 3",
+              "D": "None of them"
+            },
+            "answer": "B"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "instruction": "Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the best answer to each of the following questions from 9 to 18.",
+        "title": "VOCATIONAL SKILLS AND DIGITAL FUTURES FOR YOUTH",
+        "paragraphsHtml": [
+          "Across the globe, 267 million young people aged 15 to 24 are not in any form of employment, education, or training. [I] To address this gap, UNESCO promotes Technical and Vocational Education and Training (TVET) as a bridge between schooling and decent work. [II] Supporting both Sustainable Development Goal 4 (quality education) and Goal 8 (decent work), TVET equips youth with practical, digital, and green skills needed for modern economies. [III] Far from being a second-best choice, vocational training empowers school-leavers to move smoothly from learning to earning. [IV]",
+          "As artificial intelligence (AI) reshapes workplaces, TVET institutions must modernize <strong>their</strong> curricula. AI tools can personalize lessons through intelligent tutoring, simulate hazardous workshops safely using virtual reality (VR), and align training with real-time labour market needs. <strong><u class=\"u-hl\">Such innovations help trainees practise complex technical tasks before stepping onto a real factory floor.</u></strong>",
+          "However, UNESCO-UNEVOC warns that rapid digitalization brings serious challenges if not managed <strong>equitably</strong>. Many vocational schools lack the budgets for software licenses and modern hardware, while teachers often need training to use AI tools confidently. Furthermore, over-reliance on automated screens risks <strong>weakening</strong> essential human elements such as mentorship, teamwork, and workshop guidance.",
+          "Ultimately, building an inclusive TVET system requires public–private partnerships that combine modern digital tools with hands-on human coaching—ensuring every school-leaver has a fair pathway to a sustainable career."
+        ],
+        "source": "(Adapted from UNESCO & UNESCO-UNEVOC, \"TVET & World Youth Skills Day 2025\", unesco.org, 2025–2026)",
+        "questions": [
+          {
+            "number": 9,
+            "questionHtml": "Where in paragraph 1 does the following sentence best fit?<br/>&quot;In addition, it builds confidence and lifelong learning habits among young adults.&quot;",
+            "options": {
+              "A": "[I]",
+              "B": "[II]",
+              "C": "[III]",
+              "D": "[IV]"
+            },
+            "answer": "D"
+          },
+          {
+            "number": 10,
+            "questionHtml": "The word <strong>&quot;their&quot;</strong> in paragraph 2 refers to _______.",
+            "options": {
+              "A": "workplaces'",
+              "B": "TVET institutions'",
+              "C": "AI tools'",
+              "D": "real-time needs'"
+            },
+            "answer": "B"
+          },
+          {
+            "number": 11,
+            "questionHtml": "The word <strong>&quot;equitably&quot;</strong> in paragraph 3 is closest in meaning to _______.",
+            "options": {
+              "A": "unfairly",
+              "B": "fairly",
+              "C": "secretly",
+              "D": "expensively"
+            },
+            "answer": "B"
+          },
+          {
+            "number": 12,
+            "questionHtml": "The word <strong>&quot;weakening&quot;</strong> in paragraph 3 is OPPOSITE in meaning to _______.",
+            "options": {
+              "A": "reducing",
+              "B": "strengthening",
+              "C": "damaging",
+              "D": "ignoring"
+            },
+            "answer": "B"
+          },
+          {
+            "number": 13,
+            "questionHtml": "Which of the following is NOT mentioned in paragraph 2 as a way AI is changing TVET?",
+            "options": {
+              "A": "Personalizing learning",
+              "B": "Using virtual reality for safe simulations",
+              "C": "Matching curricula to job market needs",
+              "D": "Eliminating all human jobs by 2026"
+            },
+            "answer": "D"
+          },
+          {
+            "number": 14,
+            "questionHtml": "Which of the following best paraphrases the underlined sentence in paragraph 2?",
+            "options": {
+              "A": "Virtual training lets students master difficult technical skills safely prior to real workplace practice.",
+              "B": "Factory floors are safer than virtual reality classrooms for new trainees.",
+              "C": "Trainees must work in real factories before they are allowed to use VR tools.",
+              "D": "Technical tasks are too simple to require any digital simulation."
+            },
+            "answer": "A"
+          },
+          {
+            "number": 15,
+            "questionHtml": "According to paragraph 1, how many young people aged 15–24 worldwide are not in employment, education, or training?",
+            "options": {
+              "A": "15 million",
+              "B": "24 million",
+              "C": "267 million",
+              "D": "500 million"
+            },
+            "answer": "C"
+          },
+          {
+            "number": 16,
+            "questionHtml": "Which of the following best summarizes paragraph 3?",
+            "options": {
+              "A": "Costly equipment, teacher readiness, and loss of human mentorship pose risks to AI-driven TVET.",
+              "B": "Every vocational school already owns advanced VR headsets and free software.",
+              "C": "Teachers prefer automated screens over mentoring students in workshops.",
+              "D": "Teamwork is no longer needed in modern vocational careers."
+            },
+            "answer": "A"
+          },
+          {
+            "number": 17,
+            "questionHtml": "What can be inferred from paragraph 4 about the future of vocational training?",
+            "options": {
+              "A": "Technology works best alongside real human mentors and employer partnerships.",
+              "B": "Governments should close private partnerships and rely only on online apps.",
+              "C": "School-leavers do not need hands-on coaching if they study online.",
+              "D": "Sustainable careers are only open to university professors."
+            },
+            "answer": "A"
+          },
+          {
+            "number": 18,
+            "questionHtml": "Which of the following best serves as the title for the passage?",
+            "options": {
+              "A": "Why University Is the Only Path to Success",
+              "B": "Modernizing Vocational Education for Young School-Leavers",
+              "C": "How to Build Virtual Reality Games at Home",
+              "D": "The Decline of Sustainable Development Goals"
+            },
+            "answer": "B"
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "tasks": [
+      {
+        "id": "task1",
+        "number": 1,
+        "meta": "Paragraph Writing – 120–150 words",
+        "prompt": "Write a paragraph about the advantages of attending a vocational school after graduating from high school.",
+        "outline": "Suggested outline: (1) Topic sentence introducing vocational training as a smart option; (2) Two or three key benefits (shorter duration & lower cost, hands-on job skills, faster employment); (3) Concluding sentence.",
+        "sample": "Attending a vocational school after high school offers practical advantages for many school-leavers. First, vocational courses are usually shorter and more affordable than four-year university degrees, reducing financial pressure on families. Second, students spend most of their time developing hands-on skills in real workshops rather than memorizing abstract theory. Finally, because skilled technicians, mechanics, and chefs are always in high demand, vocational graduates often enter the workforce faster and earn a steady income sooner. In conclusion, vocational education is a sensible, rewarding pathway for students who prefer practical learning."
+      },
+      {
+        "id": "task2",
+        "number": 2,
+        "meta": "Formal Request Letter – 150–180 words",
+        "prompt": "Write a formal letter to a vocational college admissions office requesting information about their one-year Graphic Design & Digital Media course.",
+        "outline": "Required structure: Salutation -> Paragraph 1 (Reason for writing & your background) -> Paragraph 2 (Specific questions: course duration, tuition fees, internship support, entrance requirements) -> Paragraph 3 (Polite closing & sign-off).",
+        "sample": "Dear Admissions Officer, I am a Grade 11 student at Ham Rong High School writing to request more information about your one-year Graphic Design and Digital Media course. Having read your brochure at our recent education fair, I am very keen on pursuing a creative career after graduation. Could you please let me know the exact tuition fees, the application deadline, and whether students receive internship placement support upon completion of the course? I would also appreciate knowing if an art portfolio is required for entry. Thank you very much for your assistance. Yours faithfully, Do Minh Tuan."
+      }
+    ]
+  },
+  "speaking": {
+    "topics": [
+      {
+        "number": 1,
+        "title": "Higher education (university) vs. Vocational training",
+        "ideas": [
+          "Idea 1 – University strengths: Deep academic research, critical thinking, and broader degree options.",
+          "Idea 2 – Vocational strengths: Shorter duration, lower fees, and practical hands-on skills.",
+          "Idea 3 – Personal fit: The best choice depends on your strengths, budget, and career goal."
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Benefits of doing an apprenticeship",
+        "ideas": [
+          "Idea 1 – Earn while you learn: Receive a monthly salary instead of accumulating student debt.",
+          "Idea 2 – Real mentorship: Learn directly from experienced professionals on the job.",
+          "Idea 3 – High employability: Many companies hire their apprentices full-time after training."
+        ]
+      },
+      {
+        "number": 3,
+        "title": "How to choose the right career path after high school",
+        "ideas": [
+          "Idea 1 – Self-reflection: Identify your strongest school subjects and daily interests.",
+          "Idea 2 – Research & fairs: Attend education fairs, read brochures, and talk to graduates.",
+          "Idea 3 – Job shadowing: Try short volunteering or part-time work to test real conditions."
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Why lifelong learning matters in the AI era",
+        "ideas": [
+          "Idea 1 – Changing job market: New technologies require workers to update skills continuously.",
+          "Idea 2 – Flexible courses: Online certificates and short workshops help adults adapt quickly.",
+          "Idea 3 – Career growth: Continuous learning opens doors to promotions and new trades."
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Your personal plan after graduating from high school",
+        "ideas": [
+          "Idea 1 – Chosen pathway: State whether you plan to enter university or a technical college.",
+          "Idea 2 – Reasons: Explain how this choice matches your passion and local job demand.",
+          "Idea 3 – Preparation steps: Mention improving English, study habits, and saving for tuition."
+        ]
+      }
+    ]
+  }
+}

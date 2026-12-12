@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hệ Thống Học Tiếng Anh Global Success — Trường THPT Hàm Rồng</title>
+  <meta name="description" content="Cổng học liệu và luyện tập Tiếng Anh Global Success Khối 10, 11, 12 — Trường THPT Hàm Rồng, Thanh Hóa. Đầy đủ 6 kỹ năng, từ vựng IPA kèm phát âm US/UK/chậm và âm thanh luyện nghe MP3 chuẩn." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <!-- Subtle indigenous background architecture (Sông Mã wave & Hàm Rồng bridge arc, zero floating particles) -->
+  <div class="ambient-architecture" aria-hidden="true">
+    <svg class="ambient-wave-svg" viewBox="0 0 1440 360" fill="none" preserveAspectRatio="none">
+      <path d="M-40 280 C 240 180, 520 340, 860 220 C 1120 130, 1300 240, 1480 170" stroke="rgba(15, 41, 74, 0.055)" stroke-width="1.5" />
+      <path d="M-40 310 C 300 220, 620 350, 960 250 C 1180 185, 1340 270, 1480 215" stroke="rgba(29, 78, 216, 0.05)" stroke-width="1.2" />
+      <path d="M 180 340 Q 720 120 1260 340" stroke="rgba(180, 83, 9, 0.05)" stroke-width="1.2" stroke-dasharray="6 8" />
+    </svg>
+  </div>
+
+  <!-- FIXED HEADER (h-16 / 64px — Luật 7 & Luật 14) -->
+  <header class="top-header" id="topHeader">
+    <div class="top-accent-line"></div>
+    <div class="header-inner">
+      <a href="#top" class="brand-group" id="btnBrandHome">
+        <div class="brand-crest" aria-hidden="true">HR</div>
+        <div class="brand-text">
+          <span class="brand-title">TRƯỜNG THPT HÀM RỒNG</span>
+          <span class="brand-sub">Tổ Tiếng Anh • Global Success 10 · 11 · 12</span>
+        </div>
+      </a>
+
+      <!-- Island Pill Navigation -->
+      <nav class="header-pill-nav" id="headerNav" aria-label="Điều hướng chính">
+        <button type="button" class="pill-nav-link active" data-nav="stage">Chuyên đề</button>
+        <button type="button" class="pill-nav-link" data-nav="grade11">Khối 11</button>
+        <button type="button" class="pill-nav-link" data-nav="overview">Cấu trúc 6 kỹ năng</button>
+        <button type="button" class="pill-nav-link" data-nav="progress">Tiến độ</button>
+      </nav>
+
+      <!-- Account / Role Action -->
+      <div class="header-actions">
+        <button type="button" class="btn-header-account" id="btnOpenAuth">
+          <span id="headerAccountLabel">Đăng nhập</span>
+          <span class="arrow-char" aria-hidden="true">→</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN WORKSPACE (pt-20 / 80px offset for fixed header) -->
+  <main class="app-main" id="top">
+    <!-- ================================================================
+         VIEW 1: MASTER COMMAND STAGE (Showcase & Direct Entry — Luật 5, 6, 8)
+         ================================================================ -->
+    <section class="view-section" id="viewStage">
+      <div class="stage-container">
+        <!-- Compact First-Fold Header -->
+        <div class="stage-hero">
+          <div class="stage-kicker">
+            <span class="chunk">SỞ GD&amp;ĐT THANH HÓA</span>
+            <span class="kicker-sep">•</span>
+            <span class="chunk">NĂM HỌC 2026 – 2027</span>
+            <span class="kicker-sep">•</span>
+            <span class="chunk">GLOBAL SUCCESS</span>
+          </div>
+
+          <h1 class="stage-title">
+            <span class="title-line-1">
+              <span class="chunk">Hệ Thống Học</span>
+              <span class="chunk">Tiếng Anh 6 Kỹ Năng</span>
+            </span>
+            <span class="title-line-2">
+              <span class="chunk">Trường THPT</span>
+              <span class="chunk">Hàm Rồng</span>
+            </span>
+          </h1>
+
+          <p class="stage-lead">
+            <span class="chunk">Luyện tập đồng bộ</span>
+            <span class="chunk">Từ vựng chuẩn IPA</span>
+            <span class="chunk">có phát âm US · UK · Chậm,</span>
+            <span class="chunk">Ngữ pháp,</span>
+            <span class="chunk">Nghe MP3 phòng thi,</span>
+            <span class="chunk">Đọc hiểu, Viết &amp; Nói</span>
+            <span class="chunk">theo chương trình</span>
+            <span class="chunk">Global Success.</span>
+          </p>
+
+          <!-- Grade Switcher Command Bar + Quick Action -->
+          <div class="command-toolbar" id="curriculumSection">
+            <div class="grade-tabs" id="gradeTabs" role="tablist" aria-label="Chọn khối lớp">
+              <!-- Populated dynamically from data/grades.json -->
+            </div>
+            <div class="command-right">
+              <div class="search-box">
+                <svg class="search-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M13.5 13.5L17 17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                </svg>
+                <input type="search" id="unitSearchInput" placeholder="Tìm nhanh Unit, chủ đề ngữ pháp..." autocomplete="off" />
+              </div>
+              <button type="button" class="btn-primary btn-continue hidden" id="btnResumeUnit">
+                Tiếp tục học →
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- LIVE UNIT COMMAND GRID (Immediately visible inside first fold!) -->
+        <div class="unit-grid-wrap" id="unitGridWrap">
+          <div class="unit-grid" id="unitGrid">
+            <!-- Unit cards rendered dynamically -->
+          </div>
+        </div>
+
+        <!-- TYPOGRAPHIC SPEC STRIP (Zero decorative icons — Luật 1) -->
+        <div class="spec-strip" id="specStrip">
+          <div class="spec-card">
+            <div class="spec-num" id="statUnits">07</div>
+            <div class="spec-label">Chuyên đề Khối 11 sẵn sàng</div>
+          </div>
+          <div class="spec-card">
+            <div class="spec-num" id="statVocab">210</div>
+            <div class="spec-label">Từ vựng &amp; cụm từ chuẩn IPA</div>
+          </div>
+          <div class="spec-card">
+            <div class="spec-num" id="statListening">105</div>
+            <div class="spec-label">Câu luyện nghe kèm 7 file MP3</div>
+          </div>
+          <div class="spec-card">
+            <div class="spec-num" id="statReading">126</div>
+            <div class="spec-label">Câu đọc hiểu học thuật 2 đoạn</div>
+          </div>
+        </div>
+
+        <!-- 6-SKILL ACADEMIC ARCHITECTURE OVERVIEW -->
+        <section class="architecture-section" id="overviewSection">
+          <div class="section-head">
+            <div>
+              <span class="section-kicker">CHUẨN HÓA CHƯƠNG TRÌNH GLOBAL SUCCESS</span>
+              <h2 class="section-title">
+                <span class="chunk">Cấu trúc 6 kỹ năng</span>
+                <span class="chunk">trong mỗi chuyên đề</span>
+              </h2>
+            </div>
+            <p class="section-note">
+              <span class="chunk">Kiến trúc dữ liệu mở</span>
+              <span class="chunk">dễ dàng bổ sung thêm</span>
+              <span class="chunk">Khối 10, Unit 1–3 Khối 11</span>
+              <span class="chunk">và Khối 12.</span>
+            </p>
+          </div>
+
+          <div class="skill-overview-grid">
+            <article class="skill-overview-card">
+              <div class="skill-idx">01</div>
+              <h3>Từ vựng &amp; Phát âm IPA</h3>
+              <p>30 từ &amp; cụm từ trọng tâm kèm phiên âm IPA, đọc mẫu giọng Mỹ (US), giọng Anh (UK), tốc độ chậm 0.72x, thẻ Flashcard lật 3D và 5 bài tập tự chấm.</p>
+            </article>
+            <article class="skill-overview-card">
+              <div class="skill-idx">02</div>
+              <h3>Ngữ pháp trọng tâm</h3>
+              <p>Bảng hệ thống lý thuyết súc tích kèm 4 dạng bài thực hành (điền từ, trắc nghiệm, sửa lỗi sai, viết lại 10 câu giữ nguyên nghĩa).</p>
+            </article>
+            <article class="skill-overview-card">
+              <div class="skill-idx">03</div>
+              <h3>Luyện nghe MP3 chuẩn</h3>
+              <p>Trình phát MP3 tích hợp sẵn hướng dẫn thí sinh và khoảng chờ 30 giây, gồm 3 phần (15 câu) kèm Tapescript đối chiếu từng lượt thoại.</p>
+            </article>
+            <article class="skill-overview-card">
+              <div class="skill-idx">04</div>
+              <h3>Đọc hiểu học thuật</h3>
+              <p>Hai bài đọc chuẩn định dạng THPT (18 câu MCQ) hiển thị song song văn bản – câu hỏi, giữ nguyên câu gạch chân và vị trí điền câu [I]–[IV].</p>
+            </article>
+            <article class="skill-overview-card">
+              <div class="skill-idx">05</div>
+              <h3>Kỹ năng Viết</h3>
+              <p>Hai nhiệm vụ (Đoạn văn 120–150 từ &amp; Thư trang trọng 150–180 từ) có bộ đếm từ thời gian thực, tự động lưu nháp và bài mẫu kèm phát âm.</p>
+            </article>
+            <article class="skill-overview-card">
+              <div class="skill-idx">06</div>
+              <h3>Kỹ năng Nói</h3>
+              <p>Năm chủ đề kèm dàn ý học thuật, nút nghe phát âm mẫu từng ý, đồng hồ đếm ngược 1–2 phút và trình ghi âm giọng nói tự kiểm tra.</p>
+            </article>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         VIEW 2: 6-SKILL LEARNING STUDIO (Active Unit Workspace)
+         ================================================================ -->
+    <section class="view-section hidden" id="viewStudio">
+      <!-- Sticky Unit Command Sub-bar -->
+      <div class="studio-subbar">
+        <div class="studio-subbar-inner">
+          <div class="studio-left">
+            <button type="button" class="btn-back-stage" id="btnBackToStage">← Danh sách Unit</button>
+            <div class="studio-unit-meta">
+              <span class="studio-grade-tag" id="studioGradeTag">TIẾNG ANH 11</span>
+              <select class="studio-unit-select" id="studioUnitSelect" aria-label="Chuyển nhanh chuyên đề"></select>
+            </div>
+          </div>
+          <div class="studio-right">
+            <div class="teacher-badge hidden" id="studioTeacherBadge">Chế độ Giáo viên</div>
+            <div class="studio-progress-pill" id="studioUnitProgress">Tiến độ: 0%</div>
+          </div>
+        </div>
+
+        <!-- 6-Skill Navigation Tabs -->
+        <div class="skill-tabs-wrap">
+          <div class="skill-tabs" id="skillTabs" role="tablist" aria-label="6 kỹ năng học tập">
+            <button type="button" class="skill-tab active" data-skill="vocabulary" role="tab">01 • Từ vựng &amp; IPA</button>
+            <button type="button" class="skill-tab" data-skill="grammar" role="tab">02 • Ngữ pháp</button>
+            <button type="button" class="skill-tab" data-skill="listening" role="tab">03 • Nghe MP3</button>
+            <button type="button" class="skill-tab" data-skill="reading" role="tab">04 • Đọc hiểu</button>
+            <button type="button" class="skill-tab" data-skill="writing" role="tab">05 • Viết</button>
+            <button type="button" class="skill-tab" data-skill="speaking" role="tab">06 • Nói</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Studio Dynamic Content Mount -->
+      <div class="studio-container">
+        <div class="studio-unit-banner" id="studioUnitBanner">
+          <!-- Unit title, grammar summary & quick audio/teacher controls -->
+        </div>
+        <div class="skill-stage" id="skillStage">
+          <!-- Active skill workspace renders here -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================================================================
+       MODAL 1: 3D FLY-IN AUTH MODAL (Học Sinh vs Giáo Viên — Luật 10, 11, 13)
+       ================================================================ -->
+  <div class="modal-backdrop hidden" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <span class="modal-kicker">XÁC THỰC TÀI KHOẢN</span>
+          <h2 class="modal-title" id="authModalTitle">Hồ sơ học tập Hàm Rồng</h2>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="authModal" aria-label="Đóng">×</button>
+      </div>
+
+      <!-- Explicit Role Separation: Học Sinh vs Giáo Viên -->
+      <div class="role-tabs" role="tablist">
+        <button type="button" class="role-tab active" data-role="student">Học sinh</button>
+        <button type="button" class="role-tab" data-role="teacher">Giáo viên (BGH cấp)</button>
+      </div>
+
+      <!-- Student Login / Free Registration Form -->
+      <form id="studentAuthForm" class="auth-form" novalidate>
+        <div class="form-field">
+          <label for="stName">Họ và tên học sinh <span class="req">*</span></label>
+          <input type="text" id="stName" placeholder="Ví dụ: Nguyễn Minh Anh" required autocomplete="name" />
+        </div>
+        <div class="form-row-2">
+          <div class="form-field">
+            <label for="stClass">Lớp <span class="req">*</span></label>
+            <input type="text" id="stClass" placeholder="Ví dụ: 11B15" required />
+          </div>
+          <div class="form-field">
+            <label for="stId">SBD hoặc Số điện thoại <span class="req">*</span></label>
+            <input type="text" id="stId" placeholder="Ví dụ: 0912345678" required />
+          </div>
+        </div>
+        <p class="form-error hidden" id="studentAuthError"></p>
+        <div class="modal-footer">
+          <button type="button" class="btn-outline hidden" id="btnLogoutStudent">Đăng xuất</button>
+          <button type="submit" class="btn-primary">Lưu hồ sơ &amp; Vào học →</button>
+        </div>
+      </form>
+
+      <!-- Teacher Internal Login Form (NO public self-registration — Luật 10) -->
+      <form id="teacherAuthForm" class="auth-form hidden" novalidate>
+        <div class="form-field">
+          <label for="tcName">Họ tên giáo viên <span class="req">*</span></label>
+          <input type="text" id="tcName" placeholder="Ví dụ: Thầy/Cô Nguyễn Văn A" required />
+        </div>
+        <div class="form-field">
+          <label for="tcCode">Mã truy cập nội bộ Tổ Tiếng Anh <span class="req">*</span></label>
+          <input type="password" id="tcCode" placeholder="Nhập mã BGH / Tổ chuyên môn cấp" required />
+        </div>
+        <p class="form-error hidden" id="teacherAuthError"></p>
+        <div class="modal-footer">
+          <button type="button" class="btn-outline hidden" id="btnLogoutTeacher">Đăng xuất</button>
+          <button type="submit" class="btn-primary">Vào chế độ Giáo viên →</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ================================================================
+       MODAL 2: 3D FLY-IN PROGRESS OVERVIEW MODAL
+       ================================================================ -->
+  <div class="modal-backdrop hidden" id="progressModal" role="dialog" aria-modal="true" aria-labelledby="progressModalTitle">
+    <div class="modal-card modal-lg">
+      <div class="modal-header">
+        <div>
+          <span class="modal-kicker">THEO DÕI HỌC TẬP CÁ NHÂN</span>
+          <h2 class="modal-title" id="progressModalTitle">Bảng tiến độ chuyên đề</h2>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="progressModal" aria-label="Đóng">×</button>
+      </div>
+      <div class="progress-modal-body" id="progressModalBody">
+        <!-- Populated dynamically -->
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn-outline" id="btnResetProgress">Đặt lại dữ liệu học</button>
+        <button type="button" class="btn-primary" data-close-modal="progressModal">Đóng</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================================================================
+       4-COLUMN ACADEMIC FOOTER (Luật 14)
+       ================================================================ -->
+  <footer class="site-footer" id="siteFooter">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <div class="footer-brand-row">
+          <div class="brand-crest crest-sm" aria-hidden="true">HR</div>
+          <div>
+            <div class="footer-brand">TRƯỜNG THPT HÀM RỒNG</div>
+            <div class="footer-sub">Tổ Tiếng Anh • Chương trình Global Success</div>
+          </div>
+        </div>
+        <p class="footer-desc">
+          Hệ thống học liệu số và luyện tập 6 kỹ năng Tiếng Anh THPT chuẩn hóa cho Khối 10, Khối 11 và Khối 12.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-heading">Đơn vị chủ quản &amp; Cơ sở</div>
+        <p class="footer-desc">
+          Sở Giáo dục và Đào tạo Thanh Hóa<br />
+          Trường THPT Hàm Rồng<br />
+          13 Chu Văn An, phường Hạc Thành, tỉnh Thanh Hóa
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-heading">Điều hướng nhanh</div>
+        <ul class="footer-links">
+          <li><button type="button" class="footer-link-btn" data-scroll-target="#curriculumSection">Danh mục Khối 10 · 11 · 12</button></li>
+          <li><button type="button" class="footer-link-btn" data-scroll-target="#overviewSection">Cấu trúc 6 kỹ năng</button></li>
+          <li><button type="button" class="footer-link-btn" id="btnFooterProgress">Xem tiến độ cá nhân</button></li>
+          <li><button type="button" class="footer-link-btn" id="btnFooterAuth">Tài khoản Học sinh / Giáo viên</button></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-col-right">
+        <div class="footer-heading">Học liệu chuẩn hóa</div>
+        <p class="footer-desc">
+          Năm học 2026 – 2027<br />
+          Từ vựng IPA • US / UK / 0.72x • 7 MP3 chuẩn
+        </p>
+        <button type="button" class="btn-back-top" id="btnBackTop">Về đầu trang ↑</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast notification -->
+  <div class="toast-host" id="toastHost" aria-live="polite"></div>
+
+  <!-- GSAP + ScrollToPlugin for glide scrolling (Luật 13) -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollToPlugin.min.js" defer></script>
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>
